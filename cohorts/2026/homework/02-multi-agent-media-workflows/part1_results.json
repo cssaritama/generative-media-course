@@ -1,0 +1,11 @@
+{
+  "q1_tool_calls": 3,
+  "q1_calls_list": [
+    "start_endpoint",
+    "generate_image",
+    "stop_endpoint"
+  ],
+  "q2_len_options": 4,
+  "q3_seconds": 221.23,
+  "q3_cost_per_image_usd": 0.0318
+}
