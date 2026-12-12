@@ -1,49 +1,40 @@
 # Production AI Agents for Generative Media
 
-Coursework, homework implementations, and multimodal agent pipelines for [DataTalks.Club's Production AI Agents for Generative Media](https://github.com/DataTalksClub/production-ai-agents-for-media-generation) course (Cohort 2026).
+Production engineering implementations, FinOps unit economics benchmarks, and multimodal agent pipelines for [DataTalks.Club's Production AI Agents for Generative Media](https://github.com/DataTalksClub/production-ai-agents-for-media-generation) (Cohort 2026).
 
-**Student:** Carlos Saritama  
-**Platform Infrastructure:** Nebius AI Cloud (Serverless GPUs) & Nebius Token Factory (LLM APIs)  
-**Cost Constraint:** $0.00 Out-of-Pocket (Strict sequential provisioning funded via Nebius promotional balance)
+**Author:** Carlos Saritama  
+**Infrastructure:** Nebius AI Cloud (Serverless GPUs & Object Storage) · Nebius Token Factory (OpenAI-compatible LLM Inference)  
+**Cost Governance:** $0.00 Out-of-Pocket (Strict ephemeral provisioning & programmatic teardown)
 
 ---
 
-## Course Navigation & Submissions
+## Course Architecture & Deliverables
 
-| Module | Title | Deliverable Link | Primary Stack | Status |
+| Module | Scope | Deliverable | Key Engineering Patterns | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **01** | **Consistent Media Generation on Serverless GPUs** | [Homework 1](cohorts/2026/homework/01-consistent-media-generation-on-serverless-gpus/) | Sana 1.6B (fp16), NVIDIA® L40S spot, REST client | **SUBMITTED** |
-| **02** | **Multi-Agent Media Workflows & Video Generation** | [Homework 2](cohorts/2026/homework/02-multi-agent-media-workflows/) | PydanticAI, Gemma 3 27B Vision Judge, Wan2.2-I2V (H100) | **READY / COMPLETED** |
-| **03** | **Batch Workflows & Video Evaluation** | *Planned* | 10 Parallel Spot Jobs, Slurm/Job API | Planned |
-| **Capstone** | **Autonomous Myth & Media Factory** | [Proposal Draft](cohorts/2026/homework/01-consistent-media-generation-on-serverless-gpus/) | Multi-agent orchestrated media pipeline | Planned |
+| **01** | **Serverless GPU Unit Economics** | [Homework 1](cohorts/2026/homework/01-consistent-media-generation-on-serverless-gpus/) | Sana 1.6B (fp16) on L40S spot, latency telemetry, breakeven analysis ($N \ge 14$) | **SUBMITTED** |
+| **02** | **Autonomous GPU Tools & Quality Gates** | [Homework 2](cohorts/2026/homework/02-multi-agent-media-workflows/) | PydanticAI ephemeral Endpoints/Jobs (`nebius-serverless`), `ModelRetry` guardrails, LLM-as-a-Judge consistency | **SUBMITTED** |
+| **03** | **Batch Scaling & Spot Resilience** | *Upcoming (Dec 14)* | 10 parallel spot Jobs (200 records), preemption recovery, resume idempotency | **Planned** |
+| **Capstone** | **Production Multimodal Factory** | *In Preparation* | 100-record multimodal pipeline, human-vs-judge evals, `p95` observability & SLOs | **Planned** |
 
 ---
 
-## Module 2 Showcase: The Initiatic Mahabharata (Lesson 1)
+## Module 2 Highlights: Ephemeral GPU Orchestration & Quality Gates
 
-An autonomous multi-agent media generation and review loop implementing **Lacanian Structural Psychoanalysis** and **José Luis Parise's 6 Master Keys**:
+* **Ephemeral Lifecycle (`03-gpu-tools`)**: PydanticAI agent managing Serverless GPU Endpoints (`start_endpoint` → `generate_image` → `stop_endpoint`) with `finally` teardown guarantees (`0` idle GPU cost).
+* **Batch Job Economics**: Single-load multi-prompt execution (`MAX_OPTIONS = 4` enforced via `ModelRetry`) on H100 spot (`$2.07/h`), achieving **`$0.0318` / image** across 4 options (`221.23s` total).
+* **Multimodal Judge & Gate (`04-judge-loop`)**: Typed Pydantic `Review` verdicts (`zai-org/GLM-5.3-Flash`) achieving **14/15 consistency** against reference labels, paired with deterministic `gate()` enforcement preventing video generation without `PASS`.
 
-![Keyframe: Dhritarashtra & Bhishma](cohorts/2026/homework/02-multi-agent-media-workflows/keyframe.png)
-
-* **Keyframe Image Generation**: Sana 1.6B on NVIDIA® L40S spot ($0.79/h; 5.94s generation time; $0.00130 USD).
-* **Multimodal Vision Judge**: `google/gemma-3-27b-it` on Nebius Token Factory (Score: **1.0 / PASS**; tokens: 953 in, 382 out; $0.00030 USD).
-* **Video Generation**: Wan2.2-I2V-A14B on NVIDIA® H100 SXM 80GB spot ($0.84/h; 57.42s generation time; $0.01340 USD).
-* **Marginal Cost per Video**: **$0.0151 USD**.
-* **Trace Verification**: Strict JSONL tracing validated with **0 contract violations** via `check_trace.py`.
-
-For full answers to Questions 1–10 and video assets, see [Homework 2 README](cohorts/2026/homework/02-multi-agent-media-workflows/README.md).
+For reproducible scripts and empirical answers (Q1–Q6), see [Homework 2 README](cohorts/2026/homework/02-multi-agent-media-workflows/README.md).
 
 ---
 
-## Module 1 Showcase: The 10 Celestial Archetypes
+## Module 1 Highlights: Serverless GPU Benchmark
 
-An empirical benchmark evaluating generation latency and marginal compute costs on **NVIDIA® L40S** spot ($0.79/h):
+Empirical latency and unit-cost study on **NVIDIA® L40S spot** (`$0.79/h`) generating 1024×1024 PNG assets (`Efficient-Large-Model/Sana_1600M_1024px_diffusers`):
 
-![Arc 01 - The Sovereign Sun](cohorts/2026/homework/01-consistent-media-generation-on-serverless-gpus/assets/arc01.png)
-
-* **Model**: `Efficient-Large-Model/Sana_1600M_1024px_diffusers` (1024x1024 PNG)
 * **Median Generation Latency**: **3.74 seconds**
-* **Projected Unit Cost at N = 1000**: **$0.0009 USD**
-* **Breakeven vs Commercial APIs (Fal.ai @ $0.0050)**: Cheaper starting at **$N \ge 14$ assets** (over 82% cost reduction in production).
+* **Projected Unit Cost ($N = 1000$)**: **$0.0009 USD**
+* **Breakeven vs Managed APIs (Fal.ai @ $0.0050)**: Cheaper starting at **$N \ge 14$ assets** (>82% cost reduction at scale).
 
-For complete technical methodology, full image gallery, and question-by-question submission details, see [Homework 1 README](cohorts/2026/homework/01-consistent-media-generation-on-serverless-gpus/README.md).
+For full methodology and benchmarks, see [Homework 1 README](cohorts/2026/homework/01-consistent-media-generation-on-serverless-gpus/README.md).
