@@ -14,7 +14,7 @@ Production engineering implementations, FinOps unit economics benchmarks, and mu
 | :--- | :--- | :--- | :--- | :--- |
 | **01** | **Serverless GPU Unit Economics** | [Homework 1](cohorts/2026/homework/01-consistent-media-generation-on-serverless-gpus/) | Sana 1.6B (fp16) on L40S spot, latency telemetry, breakeven analysis ($N \ge 14$) | **SUBMITTED** |
 | **02** | **Autonomous GPU Tools & Quality Gates** | [Homework 2](cohorts/2026/homework/02-multi-agent-media-workflows/) | PydanticAI ephemeral Endpoints/Jobs (`nebius-serverless`), `ModelRetry` guardrails, LLM-as-a-Judge consistency | **SUBMITTED** |
-| **03** | **Batch Scaling & Spot Resilience** | *Upcoming (Dec 14)* | 10 parallel spot Jobs (200 records), preemption recovery, resume idempotency | **Planned** |
+| **03** | **Batch Scaling & Spot Resilience** | [Homework 3](cohorts/2026/homework/03-batch-media-generation-at-scale/) | 8 parallel Spot H100 Jobs (200 records), interrupt/resume (`0` redrawn), `summary.json` (`$2.1587`) | **COMPLETED** |
 | **Capstone** | **Production Multimodal Factory** | *In Preparation* | 100-record multimodal pipeline, human-vs-judge evals, `p95` observability & SLOs | **Planned** |
 
 ---
