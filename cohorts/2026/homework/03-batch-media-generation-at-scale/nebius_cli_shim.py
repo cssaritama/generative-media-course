@@ -28,8 +28,8 @@ def get_sdk() -> SDK:
         with open(certifi.where(), "rb") as f:
             root_certs = f.read()
         _sdk = SDK(
-            service_account_id="serviceaccount-e00x3kzj57117b2rca",
-            service_account_public_key_id="publickey-e00ab438316edkcadr",
+            service_account_id=os.environ["NEBIUS_SA_ID"],
+            service_account_public_key_id=os.environ["NEBIUS_PUBLIC_KEY_ID"],
             service_account_private_key_file_name=str(REPO_ROOT / ".nebius-sa-private.pem"),
             parent_id=PROJECT_ID,
             user_agent_prefix="hw3-mediagen/1.0",

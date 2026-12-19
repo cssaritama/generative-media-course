@@ -26,14 +26,14 @@ with open(certifi.where(), "rb") as f:
     root_certs = f.read()
 
 sdk = SDK(
-    service_account_id="serviceaccount-e00x3kzj57117b2rca",
-    service_account_public_key_id="publickey-e00ab438316edkcadr",
+    service_account_id=os.environ["NEBIUS_SA_ID"],
+    service_account_public_key_id=os.environ["NEBIUS_PUBLIC_KEY_ID"],
     service_account_private_key_file_name=str(CODE.parent / ".nebius-sa-private.pem"),
-    parent_id="project-e00f199cpr00bvzej2mgrt",
+    parent_id=os.environ["NEBIUS_PROJECT_ID"],
     user_agent_prefix="hw2-mediagen/1.0",
     tls_credentials=grpc.ssl_channel_credentials(root_certificates=root_certs),
 )
-ns.configure(sdk=sdk, project="project-e00f199cpr00bvzej2mgrt", region="eu-north1")
+ns.configure(sdk=sdk, project=os.environ["NEBIUS_PROJECT_ID"], region=os.environ.get("NEBIUS_REGION", "eu-north1"))
 
 s3_client = boto3.client(
     "s3",
