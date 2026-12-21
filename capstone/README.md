@@ -1,0 +1,141 @@
+# Enterprise Multimodal Media Factory
+
+**Track:** Standard (22-point rubric) · **Live Run ID:** `cap-live-20261221-220833` · **License:** [MIT](LICENSE)  
+**Infrastructure:** Nebius AI Cloud (Serverless Spot H100 GPUs & S3-compatible Object Storage) · Nebius Token Factory (`google/gemma-3-27b-it`)  
+**Total Live Run Cost:** **`$2.5685 USD`** (`$0.00` out-of-pocket, promotional credits only; `0` idle GPUs left running)
+
+Production multimodal pipeline built for [DataTalks.Club's Production AI Agents for Generative Media](https://github.com/DataTalksClub/production-ai-agents-for-media-generation) (Cohort 2026). It converts 100 structured B2B campaign briefs (`data/campaigns_100.csv`) into governed 3-modality media bundles—keyframe PNG, spoken voiceover WAV, and 5-second motion MP4—enforcing SHA-256 checkpoint resume, automated vision quality gating, `p95` latency and unit-cost telemetry, and an honest SLO release decision.
+
+---
+
+## Live Run Snapshot (`cap-live-20261221-220833`)
+
+| Modality / Stage | Model (License) | Count | `p50` Latency | `p95` Latency | Total Cost | Unit Cost |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **Image** | `Efficient-Large-Model/Sana_1600M_1024px_diffusers` (Apache-2.0) | `100` PNGs | `0.752s` | `0.789s` | `$0.7687` | **`$0.00769`** / img |
+| **Judge** | `google/gemma-3-27b-it` (Token Factory) | `100` reviews | — | — | `$0.0065` | `$0.000065` / review |
+| **Audio** | `hexgrad/Kokoro-82M` (Apache-2.0) | `100` WAVs | `0.064s` | `0.119s` | `$0.1443` | **`$0.00144`** / wav |
+| **Video (warm Endpoint)** | `Wan-AI/Wan2.2-I2V-A14B-Diffusers` (Apache-2.0, `vllm/vllm-omni:v0.24.0`) | `10` MP4s | `64.39s` | `66.33s` | `$0.8696` | **`$0.0870`** / clip |
+| **Video (incl. failed 100Gi Job)** | `vid-s01` (`santa-worker:v0.1.0`, `disk=100Gi`) | — | — | — | `$1.6490` | `$0.1649` / clip |
+| **Total Run** | — | **210 assets** | — | — | **`$2.5685`** | — |
+
+> **SLO Decision: `NO-GO` (`5/6 PASS`)** — Infrastructure latency, unit cost, and Spot interrupt/resume reliability all passed; the vision judge held the release gate at `36%` first-pass acceptance (`>= 90%` required) after catching real brand-safety and prompt-alignment defects. Full scorecard in [`evidence/slo_report.json`](evidence/slo_report.json) and [`evidence/dashboard.html`](evidence/dashboard.html).
+
+---
+
+## SLO Evaluation
+
+| Check | Target | Measured | Result |
+| :--- | :---: | :---: | :---: |
+| `image_success_rate` | `>= 0.90` | **`0.36`** | FAIL |
+| `p95_image_time_s` | `<= 15.0s` | **`0.789s`** | PASS |
+| `p95_speech_time_s` | `<= 10.0s` | **`0.119s`** | PASS |
+| `cost_per_accepted_image_usd` | `<= $0.025` | **`$0.02153`** | PASS |
+| `cost_per_video_usd` | `<= $0.35` | **`$0.0870`** | PASS |
+| `regenerated_on_resume` | `<= 0` | **`0`** | PASS |
+
+---
+
+## Sample Output Bundle (`cmp_029` — Smart Manufacturing)
+
+Judge verdict: **`PASS`** (`problems: []`, `tokens_in: 406`, `tokens_out: 16`) · Image: `0.73s` (`$0.00765`) · Audio: `0.062s` (`$0.00144`) · Video: `66.33s` (`$0.0870`, 832×480 @ 16 fps)
+
+![cmp_029 generated keyframe](evidence/samples/cmp_029.png)
+
+- Keyframe PNG: [`evidence/samples/cmp_029.png`](evidence/samples/cmp_029.png) (303,876 bytes)
+- Voiceover WAV: [`evidence/samples/cmp_029.wav`](evidence/samples/cmp_029.wav) (475,244 bytes)
+- Motion Clip MP4: [`evidence/samples/cmp_029.mp4`](evidence/samples/cmp_029.mp4) (1,399,646 bytes)
+
+---
+
+## Quality Judge Findings (`google/gemma-3-27b-it`)
+
+Zero-retry first-pass audit across all 100 keyframes (`40,910` input + `7,989` output tokens, **`36 PASS / 64 RETRY`**, full outputs in [`evidence/judge_results.json`](evidence/judge_results.json)):
+
+- **Real brand-safety catches:**
+  - `cmp_007` (AI Developer Tools): *"The laptop has an Apple logo, which is a forbidden logo."*
+  - `cmp_002` (Financial Analytics): *"The chart appears to have readable x-axis labels (numbers). There is a faint line of text visible on the desk surface."*
+- **Pass rate by sector (10 campaigns each):**
+
+| Sector | `PASS` | `RETRY` | Pattern Observed |
+| :--- | :---: | :---: | :--- |
+| Renewable Energy | `10` | `0` | Concrete outdoor scene; zero text/logo drift |
+| AI Developer Tools | `7` | `3` | Occasional laptop branding (`cmp_007`) |
+| Smart Manufacturing | `6` | `4` | Clean physical hardware (`cmp_029`) |
+| Enterprise Sustainability | `5` | `5` | Occasional glare/composition variance |
+| Cloud Infrastructure | `4` | `6` | Rack lights / signage drift |
+| Autonomous Logistics | `3` | `7` | Harsh lighting or obscured shuttles (`cmp_006`) |
+| Biotech & Health | `1` | `9` | Glass vessel geometry mismatch (`cmp_005`) |
+| Cybersecurity | `0` | `10` | Too abstract; missing network-shield cues (`cmp_004`) |
+| Digital Payments | `0` | `10` | Generic geometric object instead of terminal (`cmp_008`) |
+| Financial Analytics | `0` | `10` | Leaked axis numbers / desk text (`cmp_002`) |
+
+> **Engineering takeaway:** Physical subjects hit `60–100%` first-pass approval without retries, whereas abstract security metaphors and text-prone UI subjects fail strict unbranded rules. Moving from `NO-GO` to `GO` requires wiring `judge.fix` into a bounded 1–2 retry loop with sector-specific negative prompts—not relaxing the quality gate.
+
+> **Human golden set:** `data/golden_set_with_judge.csv` contains 15 judge-scored items (`cmp_001`–`cmp_015`) with `human_label` intentionally left blank (zero fabricated labels). Once labeled by a human reviewer, run `python evaluate_capstone.py` to compute exact agreement rate and confusion matrix.
+
+---
+
+## Architecture & Spot Reliability
+
+```mermaid
+flowchart LR
+    CSV["campaigns_100.csv (100 briefs)"] --> A["PydanticAI Orchestrator (run_capstone.py)"]
+    A --> IMG["Spot H100 Shards x2 (Sana 1.6B)"]
+    IMG --> S3["S3 Receipts & SHA-256 (before_resume.json)"]
+    S3 --> J["Multimodal Judge (google/gemma-3-27b-it)"]
+    S3 --> SPC["Spot H100 Batch (Kokoro-82M)"]
+    J --> VID["vllm-omni Spot H100 Endpoint (Wan2.2-I2V, 500Gi)"]
+    IMG & SPC & VID & J --> OBS["events.jsonl · summary.json · slo_report.json · dashboard.html"]
+```
+
+- **Live interrupt & resume proof:** Shard `img-s01` (`aijob-e00hk1rc72k7yz9r94`) was cancelled mid-run after writing `24` PNGs (`cmp_001`–`cmp_024`, snapshotted in [`evidence/before_resume.json`](evidence/before_resume.json)). Resume shard `img-s01-resume` (`aijob-e00d5j7sawc5qqr3v5`) processed strictly the remaining `26` IDs (`cmp_025`–`cmp_050`), achieving **`regenerated_count = 0`**.
+- **Video infrastructure pivot (documented failure):** Initial `vid-s01` Job (`aijob-e00pehmz8sype7t8q5`, `disk=100Gi`) failed after `1355.5s` (`$0.7794`). Switching to `vllm/vllm-omni:v0.24.0` on a Spot H100 Endpoint with `disk="500Gi"` and `shm="16Gi"` (`aiendpoint-e00vp6wgwt64k9yp2e`, deleted in `finally`) generated `10/10` MP4s (`64.39s` `p50`). Both costs are reported transparently in [`evidence/summary.json`](evidence/summary.json).
+- **Large CSV handling:** Because `nebius_serverless` caps `inject_files` at `64 KiB`, `finish_capstone_live.py` stages shard CSVs on S3 (`/data/...`) and writes outputs via local tempfile before copying to S3 FUSE.
+- **Post-run GPU verification:** `0` active Endpoints and `0` non-terminal Jobs verified via Nebius SDK after teardown.
+
+---
+
+## Standard Track Rubric Mapping (22-Point Rubric)
+
+| Criterion | Evidence File(s) |
+| :--- | :--- |
+| **1. Problem framing** | [`evidence/capstone_brief.md`](evidence/capstone_brief.md), [`slo.yaml`](slo.yaml), [`data/campaigns_100.csv`](data/campaigns_100.csv) |
+| **2. System design** | [`run_capstone.py`](run_capstone.py), [`worker_capstone.py`](worker_capstone.py), [`run_capstone_videos.py`](run_capstone_videos.py) |
+| **3. Agent orchestration** | PydanticAI orchestrator with 3 async GPU tools + persisted [`evidence/tickets.json`](evidence/tickets.json) & [`evidence/state.json`](evidence/state.json) |
+| **4. Image modality (100)** | `100` Sana 1.6B PNGs, `$0.00769`/img, [`evidence/summary.json`](evidence/summary.json), [`evidence/samples/cmp_029.png`](evidence/samples/cmp_029.png) |
+| **5. Audio modality (100)** | `100` Kokoro-82M WAVs, `$0.00144`/wav, [`evidence/summary.json`](evidence/summary.json), [`evidence/samples/cmp_029.wav`](evidence/samples/cmp_029.wav) |
+| **6. Video modality (10)** | `10` Wan2.2-I2V MP4s, `$0.0870`/clip warm, [`evidence/summary.json`](evidence/summary.json), [`evidence/samples/cmp_029.mp4`](evidence/samples/cmp_029.mp4) |
+| **7. Cost & unit economics** | [`evidence/summary.json`](evidence/summary.json) (`$2.5685` total incl. failed attempt), [`evidence/slo_report.json`](evidence/slo_report.json) |
+| **8. Reliability & recovery** | [`evidence/before_resume.json`](evidence/before_resume.json), [`evidence/tickets.json`](evidence/tickets.json) (`regenerated_count = 0`) |
+| **9. Observability & SLOs** | [`evidence/events.jsonl`](evidence/events.jsonl), [`evidence/judge_results.json`](evidence/judge_results.json), [`evidence/dashboard.html`](evidence/dashboard.html), [`evidence/readiness.md`](evidence/readiness.md) |
+| **10. Reproducibility & MIT** | [`LICENSE`](LICENSE), [`requirements.txt`](requirements.txt), [`.env.example`](.env.example), [`tests/test_capstone.py`](tests/test_capstone.py) |
+| **11. Presentation / Sharing** | Optional public write-up not yet published (max without social post: `20/22`) |
+
+---
+
+## Reproducibility
+
+1. Install dependencies (Python 3.11+):
+   ```bash
+   pip install -r requirements.txt
+   ```
+2. Run offline verification (zero GPU spend):
+   ```bash
+   python -m pytest tests -v
+   python run_capstone.py --mode fake --interrupt-test
+   ```
+3. Run live on Nebius Serverless AI (copy `.env.example` to `.env` with your own credentials first; never commit `.env`):
+   ```bash
+   python run_capstone_live.py
+   python finish_capstone_live.py
+   python run_capstone_videos.py
+   ```
+4. Score human golden-set labels after filling `human_label` in `data/golden_set_with_judge.csv`:
+   ```bash
+   python evaluate_capstone.py
+   ```
+
+## License
+
+Released under the [MIT License](LICENSE). All generated models (`Sana 1.6B`, `Kokoro-82M`, `Wan2.2-I2V-A14B`) are Apache-2.0 licensed.

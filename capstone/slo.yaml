@@ -1,0 +1,26 @@
+# Per-run SLO targets for Enterprise Multimodal Media Factory (Capstone Standard Track).
+# All thresholds must hold for a GO decision; any miss yields NO-GO or GO WITH CONDITIONS.
+
+image_success_rate:
+  min: 0.90
+  why: Only judge-accepted keyframes proceed to downstream channels or video; below 90%, manual review exceeds 10 items per 100-record campaign.
+
+p95_image_time_s:
+  max: 15.0
+  why: At <= 15s p95 per image on warm GPU workers, 100 images across 4 parallel shards finish in under 10 minutes including startup.
+
+p95_speech_time_s:
+  max: 10.0
+  why: Kokoro-82M voiceover generation stays near real-time; >10s p95 indicates worker contention or misconfiguration.
+
+cost_per_accepted_image_usd:
+  max: 0.025
+  why: Keeps still-image campaign generation under $25 per 1,000 accepted assets including Spot startup and judge tokens.
+
+cost_per_video_usd:
+  max: 0.35
+  why: Caps 5-second Wan2.2-I2V hero clips well below commercial manual/API alternatives ($5-$150/clip).
+
+regenerated_on_resume:
+  max: 0
+  why: Idempotent checkpointing must guarantee zero duplicate GPU billing after Spot preemption or manual cancellation.

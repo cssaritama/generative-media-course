@@ -15,7 +15,17 @@ Production engineering implementations, FinOps unit economics benchmarks, and mu
 | **01** | **Serverless GPU Unit Economics** | [Homework 1](cohorts/2026/homework/01-consistent-media-generation-on-serverless-gpus/) | Sana 1.6B (fp16) on L40S spot, latency telemetry, breakeven analysis ($N \ge 14$) | **SUBMITTED** |
 | **02** | **Autonomous GPU Tools & Quality Gates** | [Homework 2](cohorts/2026/homework/02-multi-agent-media-workflows/) | PydanticAI ephemeral Endpoints/Jobs (`nebius-serverless`), `ModelRetry` guardrails, LLM-as-a-Judge consistency | **SUBMITTED** |
 | **03** | **Batch Scaling & Spot Resilience** | [Homework 3](cohorts/2026/homework/03-batch-media-generation-at-scale/) | 8 parallel Spot H100 Jobs (200 records), interrupt/resume (`0` redrawn), `summary.json` (`$2.1587`) | **COMPLETED** |
-| **Capstone** | **Production Multimodal Factory** | *In Preparation* | 100-record multimodal pipeline, human-vs-judge evals, `p95` observability & SLOs | **Planned** |
+| **Capstone** | **Production Multimodal Factory** | [Capstone (Standard)](capstone/) | 100 Sana PNGs + 100 Kokoro WAVs + 10 Wan2.2 MP4s, Gemma 3 judge (`NO-GO` @ 36%), `0` redrawn (`$2.5685`) | **COMPLETED** |
+
+---
+
+## Capstone Highlights: Enterprise Multimodal Media Factory
+
+* **3-Modality Live Execution (`cap-live-20261221-220833`)**: `100` Sana 1.6B keyframes (`$0.00769`/img, `0.789s` `p95`), `100` Kokoro-82M voiceovers (`$0.00144`/wav, `0.119s` `p95`), and `10` Wan2.2-I2V-A14B motion clips (`$0.0870`/clip warm on `vllm/vllm-omni:v0.24.0`, `66.33s` `p95`; `$1.6490` total incl. an earlier failed `100Gi` attempt). Total spend: **`$2.5685 USD`** (`$0.00` out-of-pocket, `0` idle GPUs).
+* **Spot Resilience**: Live cancellation of shard `img-s01` after `24` PNGs followed by checkpointed resume of `26` missing IDs with **`regenerated_count = 0`**.
+* **Honest Quality Gate (`NO-GO`, 5/6 SLOs PASS)**: `google/gemma-3-27b-it` caught real brand-safety issues (`cmp_007` Apple logo, `cmp_002` chart axis numbers) and exposed a sharp sector split (`Renewable Energy 10/10` vs `Cybersecurity/Payments/Financials 0/10`).
+
+For architecture, MIT license, rubric mapping, and sample bundle (`cmp_029`), see [Capstone README](capstone/README.md).
 
 ---
 

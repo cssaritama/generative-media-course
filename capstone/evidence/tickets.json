@@ -1,0 +1,29 @@
+{
+  "img-s01": {
+    "modality": "image",
+    "workload_id": "aijob-e00hk1rc72k7yz9r94",
+    "state": "CANCELLED"
+  },
+  "img-s02": {
+    "modality": "image",
+    "workload_id": "aijob-e00rv81bf749595w95",
+    "state": "COMPLETED"
+  },
+  "img-s01-resume": {
+    "modality": "image",
+    "workload_id": "aijob-e00d5j7sawc5qqr3v5",
+    "state": "COMPLETED"
+  },
+  "spc-s01": {
+    "modality": "speech",
+    "workload_id": "aijob-e00wh7n06r13qwn2hm",
+    "records": 100,
+    "state": "COMPLETED"
+  },
+  "vid-s01": {
+    "modality": "video",
+    "workload_id": "aijob-e00pehmz8sype7t8q5",
+    "records": 10,
+    "state": "FAILED"
+  }
+}

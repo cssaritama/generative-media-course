@@ -1,0 +1,40 @@
+{
+  "run_id": "cap-live-20261221-220833",
+  "jobs": {
+    "img-s01": {
+      "id": "aijob-e00hk1rc72k7yz9r94",
+      "name": "cap-live-20261221-220833-img-s01",
+      "state": "CANCELLED",
+      "created_at": "2026-12-21T23:08:38.097571+01:00",
+      "finished_at": null
+    },
+    "img-s02": {
+      "id": "aijob-e00rv81bf749595w95",
+      "name": "cap-live-20261221-220833-img-s02",
+      "state": "COMPLETED",
+      "created_at": "2026-12-21T23:08:45.200925+01:00",
+      "finished_at": "2026-12-21T23:15:51.784865+01:00"
+    },
+    "img-s01-resume": {
+      "id": "aijob-e00d5j7sawc5qqr3v5",
+      "name": "cap-live-20261221-220833-img-s01-resume",
+      "state": "COMPLETED",
+      "created_at": "2026-12-21T23:16:55.988142+01:00",
+      "finished_at": "2026-12-21T23:23:48.904323+01:00"
+    },
+    "spc-s01": {
+      "id": "aijob-e00wh7n06r13qwn2hm",
+      "name": "cap-live-20261221-220833-spc-s01",
+      "state": "COMPLETED",
+      "created_at": "2026-12-21T23:27:30.748307+01:00",
+      "finished_at": "2026-12-21T23:31:41.733987+01:00"
+    },
+    "vid-s01": {
+      "id": "aijob-e00pehmz8sype7t8q5",
+      "name": "cap-live-20261221-220833-vid-s01",
+      "state": "FAILED",
+      "created_at": "2026-12-21T23:32:13.026389+01:00",
+      "finished_at": "2026-12-21T23:54:48.533207+01:00"
+    }
+  }
+}

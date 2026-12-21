@@ -16,7 +16,7 @@ CODE_DIR = Path(__file__).resolve().parent
 REPO_ROOT = CODE_DIR.parents[1]
 dotenv.load_dotenv(REPO_ROOT / "hw2_v2" / ".env", override=True)
 
-PROJECT_ID = os.environ.get("NEBIUS_PROJECT_ID", "project-e00f199cpr00bvzej2mgrt")
+PROJECT_ID = os.environ["NEBIUS_PROJECT_ID"]
 REGION = os.environ.get("NEBIUS_REGION", "eu-north1")
 
 _sdk: SDK | None = None

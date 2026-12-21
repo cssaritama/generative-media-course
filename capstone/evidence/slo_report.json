@@ -1,0 +1,35 @@
+{
+  "decision": "NO-GO",
+  "checks": {
+    "image_success_rate": {
+      "target": ">= 0.9",
+      "measured": 0.36,
+      "pass": false
+    },
+    "p95_image_time_s": {
+      "target": "<= 15.0s",
+      "measured": 0.789,
+      "pass": true
+    },
+    "p95_speech_time_s": {
+      "target": "<= 10.0s",
+      "measured": 0.119,
+      "pass": true
+    },
+    "cost_per_accepted_image_usd": {
+      "target": "<= $0.025",
+      "measured": 0.02153,
+      "pass": true
+    },
+    "cost_per_video_usd": {
+      "target": "<= $0.35",
+      "measured": 0.087,
+      "pass": true
+    },
+    "regenerated_on_resume": {
+      "target": "<= 0",
+      "measured": 0,
+      "pass": true
+    }
+  }
+}

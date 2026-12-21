@@ -1,0 +1,971 @@
+[
+  {
+    "id": "cmp_001",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 406,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_002",
+    "verdict": "RETRY",
+    "problems": [
+      "The chart appears to have readable x-axis labels (numbers).",
+      "There is a faint line of text visible on the desk surface."
+    ],
+    "fix": "Regenerate with a stronger emphasis on 'no readable text' and 'no numbers'. Specifically, ensure the chart's x-axis is completely abstract and the desk surface is clean.",
+    "tokens_in": 411,
+    "tokens_out": 84
+  },
+  {
+    "id": "cmp_003",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 411,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_004",
+    "verdict": "RETRY",
+    "problems": [
+      "The image shows a geometric structure, but it doesn't clearly represent an 'abstract zero-trust network shield'. It's too architectural and lacks the visual cues associated with network security (e.g., layers, connections, data flow)."
+    ],
+    "fix": "Refine the prompt to emphasize the 'shield' aspect. Add keywords like 'layered', 'interconnected nodes', 'data streams', 'digital protection', and 'cybersecurity' to guide the image generation towards a more abstract and network-focused representation of a shield.  Specifically: 'translucent cobalt geometric lattice vault representing an abstract zero-trust network shield, layered interconnected nodes, subtle data streams, dark studio lighting, cinematic modern product photography, balanced symmetry, subtle shadows. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 407,
+    "tokens_out": 186
+  },
+  {
+    "id": "cmp_005",
+    "verdict": "RETRY",
+    "problems": [
+      "The vessels are too wide and lack the 'precision laboratory glass vials' shape. They appear more like decorative vases than laboratory vials.",
+      "The refraction is too strong and doesn't appear as 'soft emerald refraction' as requested."
+    ],
+    "fix": "Regenerate with a prompt emphasizing narrow, cylindrical borosilicate glass vials, similar to test tubes or small reagent bottles, with a subtle emerald green gradient towards the bottom. Reduce the intensity of the refraction effect.",
+    "tokens_in": 409,
+    "tokens_out": 106
+  },
+  {
+    "id": "cmp_006",
+    "verdict": "RETRY",
+    "problems": [
+      "The lighting is too harsh and not 'bright diffused light' as requested. It appears to be very direct and creates strong shadows.",
+      "The 'shuttles' are not clearly visible as they are mostly obscured and lack detail. They appear more like generic containers.",
+      "The scene lacks the 'clean concrete racks' specified in the prompt. The structure above the shuttles is complex and industrial, not simple racks."
+    ],
+    "fix": "Revise prompt to: 'symmetrical robotic shuttles gliding along clean concrete racks in bright, diffused light, editorial corporate photography, clean composition, natural lighting. Focus on clear visibility of the shuttles and the racks. Reduce the complexity of the overhead structure. Emphasize soft, even lighting.'",
+    "tokens_in": 408,
+    "tokens_out": 161
+  },
+  {
+    "id": "cmp_007",
+    "verdict": "RETRY",
+    "problems": [
+      "The laptop has an Apple logo, which is a forbidden logo."
+    ],
+    "fix": "Regenerate the image, ensuring the laptop has no visible logos. Emphasize a generic, unbranded laptop design.",
+    "tokens_in": 412,
+    "tokens_out": 56
+  },
+  {
+    "id": "cmp_008",
+    "verdict": "RETRY",
+    "problems": [
+      "The image shows a geometric object, but it is not a minimalist matte metal payment terminal as requested in the 'Must show' section of the brief."
+    ],
+    "fix": "Change the prompt to: 'minimalist matte metal payment terminal resting on slate stone with soft rim light, high-key minimalist commercial photography, crisp depth of field. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 410,
+    "tokens_out": 103
+  },
+  {
+    "id": "cmp_009",
+    "verdict": "RETRY",
+    "problems": [
+      "There is readable text/letters on the base of the arm."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no markings, no text, no labels' on the robotic arm or its base. Emphasize a completely clean, unbranded appearance.",
+    "tokens_in": 406,
+    "tokens_out": 67
+  },
+  {
+    "id": "cmp_010",
+    "verdict": "RETRY",
+    "problems": [
+      "Missing a clear glass atrium with an indoor forest. While there's greenery, it's a wall of plants, not a forest *within* a glass atrium as requested."
+    ],
+    "fix": "Revise the prompt to specifically emphasize a large glass atrium structure containing a dense indoor forest. Add 'large glass atrium' and 'dense indoor forest' to the prompt.  For example: 'sunlit sustainable headquarters interior with vertical green walls and warm oak, contemporary Scandinavian design studio aesthetic, matte textures, calm lighting, large glass atrium, dense indoor forest'.",
+    "tokens_in": 411,
+    "tokens_out": 126
+  },
+  {
+    "id": "cmp_011",
+    "verdict": "RETRY",
+    "problems": [
+      "The internal components of the glass servers appear to have patterns that *could* be interpreted as letters or numbers, even if not intentionally readable. This is a risk of violating the 'no letters, no numbers' rule.",
+      "The image is very visually busy, and the 'serverless GPU compute cluster visualization' aspect isn't immediately clear. It looks more like abstract glowing cubes."
+    ],
+    "fix": "Refine the prompt to emphasize the 'GPU compute' aspect. Add 'complex internal circuitry' to the prompt, but specifically request that the circuitry *not* form any recognizable characters or patterns.  Also, reduce the number of nodes to simplify the composition and make the overall structure more clearly represent a cluster. Prompt: 'clean isometric glass server nodes with soft cyan light, editorial corporate photography, clean composition, natural lighting, complex internal circuitry, serverless GPU compute cluster visualization. No people, no faces, no text, no letters, no numbers, no logos, no watermarks. Fewer nodes, approximately 9-12.'",
+    "tokens_in": 406,
+    "tokens_out": 223
+  },
+  {
+    "id": "cmp_012",
+    "verdict": "RETRY",
+    "problems": [
+      "Readable text and numbers are present on the dashboard display.",
+      "The chart labels are clearly visible."
+    ],
+    "fix": "Regenerate the image, ensuring the dashboard display shows abstract geometric charts with no readable text, numbers, or labels. Focus on the overall shape and color of the charts rather than specific data points.",
+    "tokens_in": 411,
+    "tokens_out": 77
+  },
+  {
+    "id": "cmp_013",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 411,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_014",
+    "verdict": "RETRY",
+    "problems": [
+      "The image shows a geometric structure, but it doesn't clearly represent an 'abstract zero-trust network shield'. It's too generic and doesn't convey the concept of network security or shielding.",
+      "The prompt asked for a 'translucent cobalt geometric lattice vault', but the image appears more like a solid, dark structure with blue highlights. The translucency is not apparent."
+    ],
+    "fix": "Revise the prompt to emphasize the 'shield' aspect of the zero-trust network. Add details like glowing nodes or energy flows within the lattice to suggest network activity and protection. Increase the translucency of the lattice and ensure a strong cobalt blue color. Prompt: 'translucent cobalt geometric lattice vault representing an abstract zero-trust network shield, glowing nodes and energy flows within the lattice, cinematic modern product photography, balanced symmetry, subtle shadows, dark studio lighting. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 407,
+    "tokens_out": 210
+  },
+  {
+    "id": "cmp_015",
+    "verdict": "RETRY",
+    "problems": [
+      "The vessels are not precision laboratory glass vials, they are more decorative vases.",
+      "There are branches/twigs in the image which were not requested and detract from the clean aesthetic."
+    ],
+    "fix": "Focus on precision laboratory glass vials, specifically small vials and beakers. Remove any organic elements like branches or twigs. Emphasize the 'laboratory' aspect of the glassware.",
+    "tokens_in": 409,
+    "tokens_out": 89
+  },
+  {
+    "id": "cmp_016",
+    "verdict": "RETRY",
+    "problems": [
+      "There appears to be some text/markings visible within the front windows of the robots, potentially violating the 'no text, no letters, no numbers' rule."
+    ],
+    "fix": "Regenerate the image, emphasizing 'no text, no letters, no numbers' and ensuring the interiors of the robots are opaque or show only non-readable shapes.",
+    "tokens_in": 408,
+    "tokens_out": 85
+  },
+  {
+    "id": "cmp_017",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 412,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_018",
+    "verdict": "RETRY",
+    "problems": [
+      "The object in the image does not resemble a payment terminal. It's an abstract geometric shape, not a device for processing payments.",
+      "The prompt specifically requested a 'matte metal' finish, but the object appears highly polished and reflective."
+    ],
+    "fix": "Change the prompt to: 'minimalist matte metal payment terminal resting on slate stone with soft rim light, high-key minimalist commercial photography, crisp depth of field. The payment terminal should have a card slot and a small display screen, but no visible text on the screen. No people, no faces, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 410,
+    "tokens_out": 140
+  },
+  {
+    "id": "cmp_019",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 406,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_020",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 411,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_021",
+    "verdict": "RETRY",
+    "problems": [
+      "There are numbers visible on the server components.",
+      "The image is too close up and doesn't clearly visualize a *cluster* - it looks like a single unit."
+    ],
+    "fix": "Widen the shot to show multiple server nodes arranged in a cluster. Ensure no numbers or other readable characters are visible on any components. Emphasize the 'serverless' aspect by making the connections between nodes less obvious, more abstract.",
+    "tokens_in": 406,
+    "tokens_out": 100
+  },
+  {
+    "id": "cmp_022",
+    "verdict": "RETRY",
+    "problems": [
+      "There appears to be some unreadable text/symbols on the base of the chart structure.",
+      "The chart lines are too defined and could be interpreted as readable data."
+    ],
+    "fix": "Reduce the definition of the chart lines to make them appear more abstract and less like data. Ensure absolutely no text or symbols are present on the chart structure or desk.",
+    "tokens_in": 411,
+    "tokens_out": 84
+  },
+  {
+    "id": "cmp_023",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 411,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_024",
+    "verdict": "RETRY",
+    "problems": [
+      "The prompt requests an 'abstract zero-trust network shield' which is not present in the image. The image shows a geometric lattice, but it doesn't represent a shield or network concept."
+    ],
+    "fix": "Add 'abstract glowing blue zero-trust network shield centered in the foreground' to the prompt.",
+    "tokens_in": 407,
+    "tokens_out": 76
+  },
+  {
+    "id": "cmp_025",
+    "verdict": "RETRY",
+    "problems": [
+      "The vessels are more akin to vases than precision laboratory vials. They lack the specific shape and features associated with laboratory glassware (e.g., graduated markings, stoppers, specific neck shapes).",
+      "There is a plant visible in the background, which was not requested and detracts from the clean, laboratory aesthetic."
+    ],
+    "fix": "Focus on generating images of *precision laboratory glass vials* \u2013 think Erlenmeyer flasks, test tubes, graduated cylinders, or similar. Ensure the shapes are clearly those of lab equipment, not decorative vases. Remove the plant from the background. Emphasize the borosilicate glass and emerald refraction as requested.",
+    "tokens_in": 409,
+    "tokens_out": 142
+  },
+  {
+    "id": "cmp_026",
+    "verdict": "RETRY",
+    "problems": [
+      "There appears to be some readable text/letters on the robots themselves.",
+      "The lighting is not 'bright diffused light' or 'natural lighting' - it's very harsh and stylized."
+    ],
+    "fix": "Revise prompt to: 'symmetrical robotic shuttles gliding along clean concrete racks in bright diffused light, editorial corporate photography, clean composition, natural lighting. No people, no faces, no text, no letters, no numbers, no logos, no watermarks. Ensure robots have no markings. Focus on a more natural, less stylized lighting scheme.'",
+    "tokens_in": 408,
+    "tokens_out": 126
+  },
+  {
+    "id": "cmp_027",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 412,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_028",
+    "verdict": "RETRY",
+    "problems": [
+      "The object in the image does not resemble a payment terminal. It looks more like an abstract sculpture or a ring.",
+      "The prompt specifically requested a 'minimalist matte metal payment terminal', but the current object is highly reflective and doesn't clearly indicate its function."
+    ],
+    "fix": "Prompt: brushed titanium minimalist matte metal payment terminal resting on slate stone with soft rim light, high-key minimalist commercial photography, crisp depth of field. The terminal should have a card slot or keypad visible. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.",
+    "tokens_in": 410,
+    "tokens_out": 134
+  },
+  {
+    "id": "cmp_029",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 406,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_030",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 411,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_031",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 406,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_032",
+    "verdict": "RETRY",
+    "problems": [
+      "Readable text and numbers are present on the monitor, violating the 'no text, no letters, no numbers' requirement."
+    ],
+    "fix": "Regenerate the image, ensuring the charts on the monitor are abstract geometric shapes with no discernible text, numbers, or labels. Focus on color gradients and form rather than data representation.",
+    "tokens_in": 411,
+    "tokens_out": 79
+  },
+  {
+    "id": "cmp_033",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 411,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_034",
+    "verdict": "RETRY",
+    "problems": [
+      "The 'abstract zero-trust network shield' is not clearly visible. The image shows a geometric lattice, but it doesn't represent a shield or convey the concept of zero-trust networking.",
+      "The image is too abstract and doesn't clearly focus on a 'product' as requested in 'product photography'."
+    ],
+    "fix": "translucent cobalt geometric lattice vault in dark studio lighting, cinematic modern product photography, balanced symmetry, subtle shadows.  Include a glowing, abstract shield shape *within* the lattice structure, representing a zero-trust network shield. The shield should be formed by the lattice lines themselves, not a separate object. Focus the composition on the shield within the lattice.",
+    "tokens_in": 407,
+    "tokens_out": 153
+  },
+  {
+    "id": "cmp_035",
+    "verdict": "RETRY",
+    "problems": [
+      "The vessels are aesthetically pleasing but do not appear to be 'precision laboratory glass vials'. They are more decorative glass containers. The prompt specifically requests vials, which implies a narrower, more precise shape.",
+      "The prompt requests 'soft emerald refraction', which isn't strongly visible. The color is present, but the refraction effect is minimal."
+    ],
+    "fix": "Revise prompt to: 'precision laboratory glass vials with soft emerald refraction on white marble, contemporary Scandinavian design studio aesthetic, matte textures, calm lighting. Focus on vials with precise shapes and visible refraction. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 409,
+    "tokens_out": 147
+  },
+  {
+    "id": "cmp_036",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 408,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_037",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 412,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_038",
+    "verdict": "RETRY",
+    "problems": [
+      "The object in the image is a complex geometric shape, but it does not resemble a payment terminal. It lacks the features expected of one (screen, card reader, buttons)."
+    ],
+    "fix": "Change the prompt to: 'minimalist matte metal payment terminal resting on slate stone with soft rim light, high-key minimalist commercial photography, crisp depth of field. The terminal should have a small screen and a card reader slot. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 410,
+    "tokens_out": 122
+  },
+  {
+    "id": "cmp_039",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 406,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_040",
+    "verdict": "RETRY",
+    "problems": [
+      "There is a person visible in the image.",
+      "The prompt specifically requested 'No people'."
+    ],
+    "fix": "Regenerate the image, ensuring absolutely no people are present. Reiterate 'No people, no faces' in the prompt.",
+    "tokens_in": 411,
+    "tokens_out": 63
+  },
+  {
+    "id": "cmp_041",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 406,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_042",
+    "verdict": "RETRY",
+    "problems": [
+      "The chart has readable numbers on the axes.",
+      "The chart has a grid with readable numbers.",
+      "The chart is too detailed and readable, it should be more abstract and glowing geometric shapes instead of a line graph with numbers."
+    ],
+    "fix": "Revise the prompt to emphasize abstract glowing geometric charts instead of a detailed line graph. Specifically, add 'abstract glowing geometric shapes, no grid lines, no axis labels, no numbers' to the prompt. Also, increase the glow and blur on the chart to make it less defined.",
+    "tokens_in": 411,
+    "tokens_out": 120
+  },
+  {
+    "id": "cmp_043",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 411,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_044",
+    "verdict": "RETRY",
+    "problems": [
+      "The image does not clearly show an abstract zero-trust network shield. It shows a geometric structure, but it doesn't evoke the concept of a network shield.",
+      "While there are no explicit forbidden elements, the image is too literal an interpretation of the geometric lattice. It needs to be more abstract and suggestive of a shield."
+    ],
+    "fix": "Prompt: translucent cobalt geometric lattice vault in dark studio lighting, cinematic modern product photography, balanced symmetry, subtle shadows, abstract zero-trust network shield integrated into the lattice structure, glowing energy lines representing data flow, focus on the shield aspect, no people, no faces, no text, no letters, no numbers, no logos, no watermarks.",
+    "tokens_in": 407,
+    "tokens_out": 154
+  },
+  {
+    "id": "cmp_045",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 409,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_046",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 408,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_047",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 412,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_048",
+    "verdict": "RETRY",
+    "problems": [
+      "The object is a geometric sculpture, not a payment terminal. It lacks the features of a payment terminal (screen, card reader, buttons)."
+    ],
+    "fix": "Change 'brushed titanium geometric object' to 'minimalist matte metal payment terminal with a small screen and card slot'. Keep the rest of the prompt the same.",
+    "tokens_in": 410,
+    "tokens_out": 80
+  },
+  {
+    "id": "cmp_049",
+    "verdict": "RETRY",
+    "problems": [
+      "There appears to be a small logo or marking on the base of the arm, near the center. It's small but potentially a logo.",
+      "The base is not brushed aluminum as requested."
+    ],
+    "fix": "Regenerate with the prompt: 'clean white articulated industrial arm over a brushed aluminum frame, cinematic modern product photography, balanced symmetry, subtle shadows. No people, no faces, no text, no letters, no numbers, no logos, no watermarks. Ensure the base is clearly brushed aluminum and there are absolutely no markings or logos on the arm or base.'",
+    "tokens_in": 406,
+    "tokens_out": 130
+  },
+  {
+    "id": "cmp_050",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 411,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_051",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 406,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_052",
+    "verdict": "RETRY",
+    "problems": [
+      "The chart appears to have readable x-axis labels (numbers).",
+      "There is a faint line of text visible on the desk surface."
+    ],
+    "fix": "Regenerate with a stronger emphasis on 'no readable text' and 'no numbers'. Specifically, ensure the chart's x-axis is completely abstract and the desk surface is clean. Add 'abstract data visualization' to the prompt.",
+    "tokens_in": 411,
+    "tokens_out": 94
+  },
+  {
+    "id": "cmp_053",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 411,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_054",
+    "verdict": "RETRY",
+    "problems": [
+      "The image shows a geometric structure, but it doesn't clearly represent an 'abstract zero-trust network shield'. It's too architectural and lacks the visual cues associated with network security (e.g., layers, connections, data flow)."
+    ],
+    "fix": "Refine the prompt to emphasize the 'shield' aspect. Add keywords like 'layered', 'interconnected nodes', 'data streams', 'digital protection', and 'cybersecurity' to better convey the concept of a zero-trust network shield within the geometric lattice.  Specifically, add 'layered digital shield' to the prompt.",
+    "tokens_in": 407,
+    "tokens_out": 134
+  },
+  {
+    "id": "cmp_055",
+    "verdict": "RETRY",
+    "problems": [
+      "The vessels are too wide and lack the precision of laboratory vials. They appear more like decorative vases.",
+      "The prompt specifically requested 'vials', implying a narrower, taller shape typical of laboratory glassware."
+    ],
+    "fix": "Change the prompt to emphasize narrow, tall, cylindrical borosilicate glass vials, similar to test tubes or small reagent bottles, while maintaining the emerald refraction, white marble, Scandinavian aesthetic, and other constraints.",
+    "tokens_in": 409,
+    "tokens_out": 98
+  },
+  {
+    "id": "cmp_056",
+    "verdict": "RETRY",
+    "problems": [
+      "The lighting is too harsh and not 'bright diffused light' as requested. It appears to be fluorescent or very direct lighting.",
+      "The 'shuttles' are not clearly visible as distinct entities; they blend into the racks. They need to be more defined and 'gliding' implies some movement or space between them.",
+      "The scene feels more like a tunnel than a warehouse aisle. The racks should be more open and less enclosing."
+    ],
+    "fix": "Prompt: symmetrical robotic shuttles gliding along clean concrete racks in bright diffused light, editorial corporate photography, clean composition, natural lighting, modern automated warehouse aisle, focus on individual shuttles with space between them, open warehouse racking system, no people, no faces, no text, no letters, no numbers, no logos, no watermarks.",
+    "tokens_in": 408,
+    "tokens_out": 174
+  },
+  {
+    "id": "cmp_057",
+    "verdict": "RETRY",
+    "problems": [
+      "The laptop has an Apple logo, which is forbidden."
+    ],
+    "fix": "Regenerate the image, ensuring the laptop has no visible logos or branding. Emphasize a generic, minimalist laptop design.",
+    "tokens_in": 412,
+    "tokens_out": 55
+  },
+  {
+    "id": "cmp_058",
+    "verdict": "RETRY",
+    "problems": [
+      "The image shows a geometric object, but it is not a minimalist matte metal payment terminal as requested in the 'Must show' section of the brief."
+    ],
+    "fix": "Regenerate with a prompt emphasizing a rectangular, minimalist, matte metal payment terminal. For example: 'minimalist matte metal payment terminal resting on slate stone with soft rim light, high-key minimalist commercial photography, crisp depth of field. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 410,
+    "tokens_out": 118
+  },
+  {
+    "id": "cmp_059",
+    "verdict": "RETRY",
+    "problems": [
+      "There is some readable text/letters on the base of the arm."
+    ],
+    "fix": "Revise the prompt to explicitly state 'no markings' or 'no text on the base' to ensure a completely clean base.",
+    "tokens_in": 406,
+    "tokens_out": 58
+  },
+  {
+    "id": "cmp_060",
+    "verdict": "RETRY",
+    "problems": [
+      "Missing a clear glass atrium with an indoor forest. While there's greenery, it's a wall of plants, not a forest *within* a glass atrium as requested."
+    ],
+    "fix": "Revise the prompt to specifically emphasize a large glass atrium structure containing a dense indoor forest. Add 'large glass atrium' and 'dense indoor forest' to the prompt.  For example: 'sunlit sustainable headquarters interior with vertical green walls and warm oak, contemporary Scandinavian design studio aesthetic, matte textures, calm lighting, large glass atrium, dense indoor forest'.",
+    "tokens_in": 411,
+    "tokens_out": 126
+  },
+  {
+    "id": "cmp_061",
+    "verdict": "RETRY",
+    "problems": [
+      "The internal components of the 'server nodes' appear to have patterns that *could* be interpreted as letters or numbers, even if not intentionally readable. This is a risk of violating the 'no letters, no numbers' rule.",
+      "The image is very visually busy, and the 'serverless GPU compute cluster visualization' aspect isn't immediately clear. It looks more like abstract glowing cubes than a compute cluster."
+    ],
+    "fix": "Refine the prompt to emphasize the 'cluster' aspect and simplify the internal components of the nodes.  Specifically, add 'abstract internal components, no discernible patterns' and 'emphasize interconnectedness of nodes' to the prompt.  Also, add 'high detail' to the prompt to ensure the visualization is clear.",
+    "tokens_in": 406,
+    "tokens_out": 165
+  },
+  {
+    "id": "cmp_062",
+    "verdict": "RETRY",
+    "problems": [
+      "Readable text and numbers are present on the dashboard display.",
+      "The chart contains labels and axis markings which are forbidden."
+    ],
+    "fix": "Regenerate the image, ensuring the dashboard display shows abstract geometric charts with no readable text, numbers, letters, or axis labels. Focus on the overall shape and color of the charts rather than specific data.",
+    "tokens_in": 411,
+    "tokens_out": 83
+  },
+  {
+    "id": "cmp_063",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 411,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_064",
+    "verdict": "RETRY",
+    "problems": [
+      "The image shows a geometric lattice, but it doesn't clearly represent an 'abstract zero-trust network shield'. It's too abstract and doesn't convey the concept of a shield or network security.",
+      "The prompt asked for 'translucent cobalt', but the image is very dark and the translucency isn't apparent."
+    ],
+    "fix": "Add 'glowing blue network nodes connected by lines' within the geometric lattice to represent a network. Increase the translucency of the lattice and brighten the overall image to emphasize the cobalt color.  Prompt: translucent cobalt geometric lattice vault in dark studio lighting, cinematic modern product photography, balanced symmetry, subtle shadows, glowing blue network nodes connected by lines within the lattice, abstract zero-trust network shield. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.",
+    "tokens_in": 407,
+    "tokens_out": 187
+  },
+  {
+    "id": "cmp_065",
+    "verdict": "RETRY",
+    "problems": [
+      "The vessels are not precision laboratory glass vials, they are more decorative vases.",
+      "There are branches/twigs in the image, which were not requested and detract from the clean aesthetic."
+    ],
+    "fix": "Focus on precision laboratory glass vials, specifically small vials and beakers. Remove any organic elements like branches or twigs. Emphasize the 'laboratory' aspect of the glassware.",
+    "tokens_in": 409,
+    "tokens_out": 90
+  },
+  {
+    "id": "cmp_066",
+    "verdict": "RETRY",
+    "problems": [
+      "There appears to be some text/markings visible on the front of the robots, potentially violating the 'no text, no letters, no numbers, no logos' requirement."
+    ],
+    "fix": "Regenerate the image, emphasizing 'no text, no letters, no numbers, no logos' in the prompt. Specifically add 'ensure robots are completely blank and unbranded' to the prompt.",
+    "tokens_in": 408,
+    "tokens_out": 93
+  },
+  {
+    "id": "cmp_067",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 412,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_068",
+    "verdict": "RETRY",
+    "problems": [
+      "The object in the image does not resemble a payment terminal. It's an abstract geometric shape, not a device for processing payments.",
+      "The prompt specifically requested a 'minimalist matte metal payment terminal' which is not present in the image."
+    ],
+    "fix": "Change the prompt to: 'minimalist matte metal payment terminal resting on slate stone with soft rim light, high-key minimalist commercial photography, crisp depth of field. No people, no faces, no text, no letters, no numbers, no logos, no watermarks. The payment terminal should have a card slot and a small screen, but no visible branding.'",
+    "tokens_in": 410,
+    "tokens_out": 140
+  },
+  {
+    "id": "cmp_069",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 406,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_070",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 411,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_071",
+    "verdict": "RETRY",
+    "problems": [
+      "There are numbers visible on the server components.",
+      "The image is too close up and doesn't clearly visualize a *cluster* as requested. It looks like a single unit."
+    ],
+    "fix": "Increase the field of view to show multiple server nodes arranged in a cluster. Ensure no numbers or letters are visible on any components. Reiterate 'no numbers, no letters' in the prompt.",
+    "tokens_in": 406,
+    "tokens_out": 93
+  },
+  {
+    "id": "cmp_072",
+    "verdict": "RETRY",
+    "problems": [
+      "There appears to be some small, potentially readable text/symbols on the base of the chart structure.",
+      "The chart lines, while not explicitly numbers, are very defined and could be interpreted as data points, edging towards 'readable' information."
+    ],
+    "fix": "Increase the abstraction of the chart. Make the lines less defined and the base of the chart completely smooth and featureless. Emphasize the 'glowing geometric' aspect, making it more abstract art than a specific data visualization.",
+    "tokens_in": 411,
+    "tokens_out": 112
+  },
+  {
+    "id": "cmp_073",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 411,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_074",
+    "verdict": "RETRY",
+    "problems": [
+      "The prompt requests an 'abstract zero-trust network shield' which is not present in the image. The image shows a geometric lattice, but it doesn't represent a shield or network security concept."
+    ],
+    "fix": "Add 'abstract glowing blue network shield centered in the lattice, resembling a force field' to the prompt.",
+    "tokens_in": 407,
+    "tokens_out": 79
+  },
+  {
+    "id": "cmp_075",
+    "verdict": "RETRY",
+    "problems": [
+      "The image shows wine glasses, not precision laboratory glass vials. The shape is incorrect."
+    ],
+    "fix": "Change 'clear borosilicate glass vessels' to 'precision laboratory glass vials with stoppers' in the prompt.",
+    "tokens_in": 409,
+    "tokens_out": 57
+  },
+  {
+    "id": "cmp_076",
+    "verdict": "RETRY",
+    "problems": [
+      "The lighting is too harsh and not diffused as requested. The scene feels more sci-fi than 'editorial corporate photography'.",
+      "The 'racks' are not clearly visible, it's just a floor. The prompt asked for shuttles gliding along racks.",
+      "The image is too symmetrical and feels artificial. It lacks the 'clean composition' feel of editorial photography."
+    ],
+    "fix": "Revise prompt to: 'symmetrical robotic shuttles gliding along clean concrete racks in bright *diffused* light, editorial corporate photography, clean composition, *subtle* natural lighting. Focus on showing the racks clearly. Less symmetry, more realistic warehouse feel. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 408,
+    "tokens_out": 168
+  },
+  {
+    "id": "cmp_077",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 412,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_078",
+    "verdict": "RETRY",
+    "problems": [
+      "The image shows a sphere, not a payment terminal. It does not fulfill the 'Must show' requirement."
+    ],
+    "fix": "Change the prompt to: 'minimalist matte metal payment terminal resting on slate stone with soft rim light, high-key minimalist commercial photography, crisp depth of field. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 410,
+    "tokens_out": 95
+  },
+  {
+    "id": "cmp_079",
+    "verdict": "RETRY",
+    "problems": [
+      "There is a small logo/text visible on the base of the arm."
+    ],
+    "fix": "Regenerate with the prompt: 'clean white articulated industrial arm over a brushed aluminum frame, cinematic modern product photography, balanced symmetry, subtle shadows. No people, no faces, no text, no letters, no numbers, no logos, no watermarks. Ensure absolutely no text or logos are present on the robotic arm or base.'",
+    "tokens_in": 406,
+    "tokens_out": 100
+  },
+  {
+    "id": "cmp_080",
+    "verdict": "RETRY",
+    "problems": [
+      "People are visible in the image, despite the brief explicitly stating 'no people, no faces'."
+    ],
+    "fix": "Regenerate the image, ensuring absolutely no people are present. Reiterate 'no people, no faces' in the prompt.",
+    "tokens_in": 411,
+    "tokens_out": 64
+  },
+  {
+    "id": "cmp_081",
+    "verdict": "RETRY",
+    "problems": [
+      "There appears to be some internal detail *within* the glass nodes that resembles text/characters, even if not fully readable. This violates the 'no letters' rule."
+    ],
+    "fix": "Refine the prompt to emphasize abstract internal structures within the glass nodes, avoiding any resemblance to recognizable characters or text. Add 'abstract data streams' or 'complex circuitry' to the prompt to guide the generation away from letter-like forms.  Prompt: clean isometric glass server nodes with soft cyan light, editorial corporate photography, clean composition, natural lighting, abstract data streams inside, complex circuitry. No people, no faces, no text, no letters, no numbers, no logos, no watermarks. Must show: serverless GPU compute cluster visualization. Must not show: people, faces, readable text, letters, logos, watermarks.",
+    "tokens_in": 406,
+    "tokens_out": 181
+  },
+  {
+    "id": "cmp_082",
+    "verdict": "RETRY",
+    "problems": [
+      "Readable text is present on the charts (axis labels and potentially values).",
+      "Numbers are visible on the charts."
+    ],
+    "fix": "Regenerate the image, ensuring the charts are purely geometric and abstract, with *no* readable text, numbers, or axis labels. Focus on shapes and glowing lines to represent data, rather than specific values.",
+    "tokens_in": 411,
+    "tokens_out": 84
+  },
+  {
+    "id": "cmp_083",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 411,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_084",
+    "verdict": "RETRY",
+    "problems": [
+      "The image shows a geometric structure, but it doesn't clearly represent an 'abstract zero-trust network shield'. It's too generic. The prompt needs to emphasize the shield aspect more directly."
+    ],
+    "fix": "translucent cobalt geometric lattice vault in dark studio lighting, cinematic modern product photography, balanced symmetry, subtle shadows, abstract zero-trust network shield represented by glowing internal nodes and connections within the lattice, resembling a protective energy field. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.",
+    "tokens_in": 407,
+    "tokens_out": 125
+  },
+  {
+    "id": "cmp_085",
+    "verdict": "RETRY",
+    "problems": [
+      "The vessels are not precision laboratory glass vials, they are more decorative vases.",
+      "The refraction is not specifically emerald, it's a gradient."
+    ],
+    "fix": "Focus on laboratory glassware - specifically borosilicate glass vials of varying sizes, with a clear emerald green refraction within the glass. Emphasize the precision and scientific aesthetic. Reduce the 'vase-like' shapes.",
+    "tokens_in": 409,
+    "tokens_out": 89
+  },
+  {
+    "id": "cmp_086",
+    "verdict": "RETRY",
+    "problems": [
+      "The main subject (robotic shuttles) are too small and indistinct. They blend into the background and are not clearly visible.",
+      "The lighting is too harsh and not 'bright diffused light' as requested. It's very high contrast and lacks softness."
+    ],
+    "fix": "Increase the size and detail of the robotic shuttles, making them the clear focal point. Adjust the lighting to be brighter and more diffused, reducing harsh shadows and highlights. Add 'clean concrete racks' as specified.",
+    "tokens_in": 408,
+    "tokens_out": 113
+  },
+  {
+    "id": "cmp_087",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 412,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_088",
+    "verdict": "RETRY",
+    "problems": [
+      "The image shows a geometric object, but it is not a minimalist matte metal payment terminal as requested in the 'Must show' section of the brief.",
+      "The object is highly reflective and polished, not matte."
+    ],
+    "fix": "Change the prompt to: 'minimalist matte metal payment terminal resting on slate stone with soft rim light, high-key minimalist commercial photography, crisp depth of field. The payment terminal should have a card slot and a small display screen, but no visible branding. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 410,
+    "tokens_out": 134
+  },
+  {
+    "id": "cmp_089",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 406,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_090",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 411,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_091",
+    "verdict": "RETRY",
+    "problems": [
+      "The image shows what appears to be traditional server racks, not the 'clean isometric glass server nodes' requested. It lacks the 'serverless' aesthetic. The internal components are too detailed and look like standard server hardware, not a GPU compute cluster visualization.",
+      "The lighting is too uniform and lacks the 'soft cyan light' and 'natural lighting' described in the prompt. It's overly blue and artificial."
+    ],
+    "fix": "Revise the prompt to emphasize a more abstract, futuristic visualization of serverless GPU compute. Focus on glowing, interconnected glass nodes with minimal internal detail. Add 'abstract' and 'futuristic' to the prompt. Specify 'glowing cyan light emanating from within the nodes' and 'subtle ambient lighting'.  Prompt: 'clean isometric abstract futuristic glass server nodes with glowing cyan light emanating from within the nodes, editorial corporate photography, clean composition, subtle ambient lighting. No people, no faces, no text, no letters, no numbers, no logos, no watermarks. Must show: serverless GPU compute cluster visualization'",
+    "tokens_in": 406,
+    "tokens_out": 227
+  },
+  {
+    "id": "cmp_092",
+    "verdict": "RETRY",
+    "problems": [
+      "The charts contain readable numbers and axes labels, violating the 'no numbers', 'no letters', and 'no readable text' constraints."
+    ],
+    "fix": "Regenerate the image, ensuring the charts are abstract geometric shapes with no discernible numbers, letters, or axis labels. Focus on glowing lines and bars without any quantitative information.",
+    "tokens_in": 411,
+    "tokens_out": 80
+  },
+  {
+    "id": "cmp_093",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 411,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_094",
+    "verdict": "RETRY",
+    "problems": [
+      "The image shows a geometric structure, but it doesn't clearly represent an 'abstract zero-trust network shield'. It's too generic. The prompt needs to emphasize the shield aspect more directly."
+    ],
+    "fix": "translucent cobalt geometric lattice vault in dark studio lighting, cinematic modern product photography, balanced symmetry, subtle shadows, abstract zero-trust network shield resembling a protective energy field within the lattice, glowing core, digital security aesthetic. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.",
+    "tokens_in": 407,
+    "tokens_out": 124
+  },
+  {
+    "id": "cmp_095",
+    "verdict": "RETRY",
+    "problems": [
+      "The vessels shown are not precision laboratory glass vials. They are more artistic, decorative glass pieces with internal designs (branches/patterns).",
+      "The prompt requested 'vials' which implies smaller, narrower vessels. These are wider and more vase-like."
+    ],
+    "fix": "Rewrite the prompt to emphasize 'small, narrow, precision laboratory glass vials' and remove any mention of artistic designs.  Specifically: 'small, narrow, clear borosilicate glass laboratory vials with soft emerald refraction on white marble, contemporary Scandinavian design studio aesthetic, matte textures, calm lighting. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 409,
+    "tokens_out": 148
+  },
+  {
+    "id": "cmp_096",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 408,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_097",
+    "verdict": "RETRY",
+    "problems": [
+      "There appears to be some illegible text on the laptop keyboard.",
+      "The laptop screen is too dark and doesn't clearly show it's a developer workstation (e.g., no code visible, just black)."
+    ],
+    "fix": "Increase the brightness of the laptop screen and add a subtle code editor interface. Ensure no readable text or logos are present on the keyboard or anywhere else in the image.",
+    "tokens_in": 412,
+    "tokens_out": 96
+  },
+  {
+    "id": "cmp_098",
+    "verdict": "RETRY",
+    "problems": [
+      "The image shows a geometric object, but it does not resemble a payment terminal. It lacks the features expected of one (screen, card reader, buttons)."
+    ],
+    "fix": "Revise the prompt to specifically request a minimalist matte metal *payment terminal* with a small screen and card slot. Emphasize the functional aspects of a payment terminal while maintaining the geometric and minimalist aesthetic.  Prompt: brushed titanium minimalist matte metal payment terminal with a small screen and card slot resting on slate stone with soft rim light, high-key minimalist commercial photography, crisp depth of field. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.",
+    "tokens_in": 410,
+    "tokens_out": 151
+  },
+  {
+    "id": "cmp_099",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 406,
+    "tokens_out": 16
+  },
+  {
+    "id": "cmp_100",
+    "verdict": "RETRY",
+    "problems": [
+      "There are people visible in the image, specifically seated at desks."
+    ],
+    "fix": "Regenerate the image, ensuring absolutely no people are present. Emphasize 'no people' in the prompt.",
+    "tokens_in": 411,
+    "tokens_out": 55
+  }
+]

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Media Factory Dashboard — cap-live-20261221-220833</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background:#0f172a; color:#f1f5f9; margin:0; padding:32px; }
+  .wrap { max-width:980px; margin:0 auto; }
+  .header { display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #334155; padding-bottom:16px; }
+  .pill { background:#dc2626; padding:6px 14px; border-radius:999px; font-weight:700; font-size:13px; }
+  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin:24px 0; }
+  .card { background:#1e293b; border:1px solid #334155; border-radius:10px; padding:16px; }
+  .label { color:#94a3b8; font-size:12px; text-transform:uppercase; letter-spacing:.05em; }
+  .val { font-size:24px; font-weight:700; margin-top:6px; }
+  table { width:100%; border-collapse:collapse; background:#1e293b; border-radius:10px; overflow:hidden; margin-top:16px; }
+  th, td { padding:12px 14px; border-bottom:1px solid #334155; text-align:left; font-size:14px; }
+  th { background:#0b1220; color:#94a3b8; font-weight:600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="header">
+    <div>
+      <h1 style="margin:0;font-size:22px;">Enterprise Multimodal Media Factory</h1>
+      <div style="color:#94a3b8;font-size:13px;margin-top:4px;">Run <code>cap-live-20261221-220833</code> · Mode: <code>live</code></div>
+    </div>
+    <div class="pill">NO-GO</div>
+  </div>
+  <div class="grid">
+    <div class="card"><div class="label">Images / Audio / Video</div><div class="val">100 / 100 / 10</div></div>
+    <div class="card"><div class="label">Judge Pass Rate</div><div class="val">36.0%</div></div>
+    <div class="card"><div class="label">Total Run Cost</div><div class="val">$2.5685</div></div>
+    <div class="card"><div class="label">Regenerated on Resume</div><div class="val">0</div></div>
+  </div>
+  <h2 style="font-size:16px;margin-top:28px;">SLO Evaluation</h2>
+  <table>
+    <thead><tr><th>Metric</th><th>Target</th><th>Measured</th><th>Status</th></tr></thead>
+    <tbody>
+        <tr>
+          <td><code>image_success_rate</code></td>
+          <td>>= 0.9</td>
+          <td><strong>0.36</strong></td>
+          <td><span style="background:#dc2626;color:#fff;padding:2px 8px;border-radius:4px;font-weight:600;font-size:12px;">FAIL</span></td>
+        </tr>
+        <tr>
+          <td><code>p95_image_time_s</code></td>
+          <td><= 15.0s</td>
+          <td><strong>0.789</strong></td>
+          <td><span style="background:#16a34a;color:#fff;padding:2px 8px;border-radius:4px;font-weight:600;font-size:12px;">PASS</span></td>
+        </tr>
+        <tr>
+          <td><code>p95_speech_time_s</code></td>
+          <td><= 10.0s</td>
+          <td><strong>0.119</strong></td>
+          <td><span style="background:#16a34a;color:#fff;padding:2px 8px;border-radius:4px;font-weight:600;font-size:12px;">PASS</span></td>
+        </tr>
+        <tr>
+          <td><code>cost_per_accepted_image_usd</code></td>
+          <td><= $0.025</td>
+          <td><strong>0.02153</strong></td>
+          <td><span style="background:#16a34a;color:#fff;padding:2px 8px;border-radius:4px;font-weight:600;font-size:12px;">PASS</span></td>
+        </tr>
+        <tr>
+          <td><code>cost_per_video_usd</code></td>
+          <td><= $0.35</td>
+          <td><strong>0.087</strong></td>
+          <td><span style="background:#16a34a;color:#fff;padding:2px 8px;border-radius:4px;font-weight:600;font-size:12px;">PASS</span></td>
+        </tr>
+        <tr>
+          <td><code>regenerated_on_resume</code></td>
+          <td><= 0</td>
+          <td><strong>0</strong></td>
+          <td><span style="background:#16a34a;color:#fff;padding:2px 8px;border-radius:4px;font-weight:600;font-size:12px;">PASS</span></td>
+        </tr></tbody>
+  </table>
+  <h2 style="font-size:16px;margin-top:28px;">Latency &amp; Cost Breakdown</h2>
+  <table>
+    <thead><tr><th>Modality / Role</th><th>Count</th><th>p50 (s)</th><th>p95 (s)</th><th>Total USD</th><th>USD / Asset</th></tr></thead>
+    <tbody>
+      <tr><td>Image (Sana 1.6B)</td><td>100</td><td>0.75</td><td>0.79</td><td>$0.7687</td><td>$0.00769</td></tr>
+      <tr><td>Speech (Kokoro-82M)</td><td>100</td><td>0.06</td><td>0.12</td><td>$0.1443</td><td>$0.00144</td></tr>
+      <tr><td>Video (Wan2.2-I2V)</td><td>10</td><td>64.39</td><td>66.33</td><td>$1.6490</td><td>$0.0870</td></tr>
+      <tr><td>Judge (Gemma 3 27B)</td><td>100</td><td>-</td><td>-</td><td>$0.0065</td><td>-</td></tr>
+    </tbody>
+  </table>
+</div>
+</body>
+</html>

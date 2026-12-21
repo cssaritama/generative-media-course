@@ -1,0 +1,16 @@
+id,sector,must_show,must_not_show,human_label,judge_verdict
+cmp_001,Cloud Infrastructure,serverless GPU compute cluster visualization,"people, faces, readable text, letters, logos, watermarks",,PASS
+cmp_002,Financial Analytics,executive financial dashboard workspace,"people, faces, readable text, letters, logos, watermarks",,RETRY
+cmp_003,Renewable Energy,offshore wind turbine array at sunrise,"people, faces, readable text, letters, logos, watermarks",,PASS
+cmp_004,Cybersecurity,abstract zero-trust network shield,"people, faces, readable text, letters, logos, watermarks",,RETRY
+cmp_005,Biotech & Health,precision laboratory glass vials,"people, faces, readable text, letters, logos, watermarks",,RETRY
+cmp_006,Autonomous Logistics,modern automated warehouse aisle,"people, faces, readable text, letters, logos, watermarks",,RETRY
+cmp_007,AI Developer Tools,minimalist developer workstation,"people, faces, readable text, letters, logos, watermarks",,RETRY
+cmp_008,Digital Payments,minimalist matte metal payment terminal,"people, faces, readable text, letters, logos, watermarks",,RETRY
+cmp_009,Smart Manufacturing,precision robotic assembly arm,"people, faces, readable text, letters, logos, watermarks",,RETRY
+cmp_010,Enterprise Sustainability,modern glass atrium with indoor forest,"people, faces, readable text, letters, logos, watermarks",,RETRY
+cmp_011,Cloud Infrastructure,serverless GPU compute cluster visualization,"people, faces, readable text, letters, logos, watermarks",,RETRY
+cmp_012,Financial Analytics,executive financial dashboard workspace,"people, faces, readable text, letters, logos, watermarks",,RETRY
+cmp_013,Renewable Energy,offshore wind turbine array at sunrise,"people, faces, readable text, letters, logos, watermarks",,PASS
+cmp_014,Cybersecurity,abstract zero-trust network shield,"people, faces, readable text, letters, logos, watermarks",,RETRY
+cmp_015,Biotech & Health,precision laboratory glass vials,"people, faces, readable text, letters, logos, watermarks",,RETRY
