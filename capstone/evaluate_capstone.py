@@ -62,5 +62,5 @@ def evaluate_golden_csv(csv_path: Path, out_json: Path | None = None) -> dict[st
 
 if __name__ == "__main__":
     base = Path(__file__).resolve().parent
-    res = evaluate_golden_csv(base / "data" / "golden_set_template.csv", base / "data" / "eval_report.json")
+    res = evaluate_golden_csv(base / "data" / "golden_set_with_judge.csv", base / "evidence" / "eval_report.json")
     print(json.dumps(res, indent=2))

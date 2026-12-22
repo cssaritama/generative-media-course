@@ -8,6 +8,14 @@ Production multimodal pipeline built for [DataTalks.Club's Production AI Agents 
 
 ---
 
+## Problem & Intended Users
+
+- **Who needs the media:** Enterprise B2B marketing, creative operations, and brand-governance teams that produce high-volume multi-sector campaign kits under strict unbranded guidelines (no unintended logos, faces, or unreadable chart text).
+- **What each run produces:** `100` 832×480 PNG keyframes, `100` spoken WAV voiceovers, `10` 5-second MP4 hero motion clips, `100` structured vision-judge audits, per-request cost/latency traces (`events.jsonl`), and an automated `GO` / `NO-GO` release brief (`capstone_brief.md`, `dashboard.html`).
+- **What it helps them do:** Ship governed campaign assets in minutes at predictable Spot GPU unit economics (`$2.5685` total per live run, `$0.00769`/image, `$0.00144`/audio, `$0.0870`/warm video clip) while automatically blocking off-brand images before expensive video rendering or publication.
+
+---
+
 ## Live Run Snapshot (`cap-live-20261221-220833`)
 
 | Modality / Stage | Model (License) | Count | `p50` Latency | `p95` Latency | Total Cost | Unit Cost |
@@ -45,6 +53,13 @@ Judge verdict: **`PASS`** (`problems: []`, `tokens_in: 406`, `tokens_out: 16`) �
 - Keyframe PNG: [`evidence/samples/cmp_029.png`](evidence/samples/cmp_029.png) (303,876 bytes)
 - Voiceover WAV: [`evidence/samples/cmp_029.wav`](evidence/samples/cmp_029.wav) (475,244 bytes)
 - Motion Clip MP4: [`evidence/samples/cmp_029.mp4`](evidence/samples/cmp_029.mp4) (1,399,646 bytes)
+
+### Judge-Rejected Samples (`RETRY`)
+
+| `cmp_007` — Forbidden Logo Caught | `cmp_002` — Borderline Chart Axis Ticks |
+| :---: | :---: |
+| ![cmp_007 rejected](evidence/samples/cmp_007_rejected.png) | ![cmp_002 rejected](evidence/samples/cmp_002_rejected.png) |
+| Judge caught a real Apple logo centered on the laptop lid (forbidden under unbranded B2B rules). | Judge flagged *"readable x-axis labels (numbers)"* — visually faint/unreadable smudges; highlights why human golden-set calibration matters. |
 
 ---
 
@@ -89,7 +104,9 @@ flowchart LR
     IMG & SPC & VID & J --> OBS["events.jsonl · summary.json · slo_report.json · dashboard.html"]
 ```
 
+- **Orchestrator vs live execution runners (transparency note):** `run_capstone.py` implements the PydanticAI agent (`dispatch_image_batch`, `dispatch_speech_batch`, `dispatch_video_batch`) with persisted `tickets.json` and `state.json`, verified end-to-end offline via `pytest` (`--mode fake --interrupt-test`). The live Nebius run (`cap-live-20261221-220833`) executed via the companion SDK helpers (`run_capstone_live.py`, `finish_capstone_live.py`, `run_capstone_videos.py`) to handle Windows gRPC TLS certificates, the `64 KiB` `inject_files` cap, and the `500Gi` `vllm-omni` video pivot.
 - **Live interrupt & resume proof:** Shard `img-s01` (`aijob-e00hk1rc72k7yz9r94`) was cancelled mid-run after writing `24` PNGs (`cmp_001`–`cmp_024`, snapshotted in [`evidence/before_resume.json`](evidence/before_resume.json)). Resume shard `img-s01-resume` (`aijob-e00d5j7sawc5qqr3v5`) processed strictly the remaining `26` IDs (`cmp_025`–`cmp_050`), achieving **`regenerated_count = 0`**.
+- **Per-request observability (`events.jsonl`):** `310` JSONL records covering `image_gen` (`100`), `judge` (`100`, backfilled from `judge_results.json` with exact `tokens_in`/`tokens_out` and token cost; phase timestamp approximate), `speech_gen` (`100`), and `video_gen` (`10`).
 - **Video infrastructure pivot (documented failure):** Initial `vid-s01` Job (`aijob-e00pehmz8sype7t8q5`, `disk=100Gi`) failed after `1355.5s` (`$0.7794`). Switching to `vllm/vllm-omni:v0.24.0` on a Spot H100 Endpoint with `disk="500Gi"` and `shm="16Gi"` (`aiendpoint-e00vp6wgwt64k9yp2e`, deleted in `finally`) generated `10/10` MP4s (`64.39s` `p50`). Both costs are reported transparently in [`evidence/summary.json`](evidence/summary.json).
 - **Large CSV handling:** Because `nebius_serverless` caps `inject_files` at `64 KiB`, `finish_capstone_live.py` stages shard CSVs on S3 (`/data/...`) and writes outputs via local tempfile before copying to S3 FUSE.
 - **Post-run GPU verification:** `0` active Endpoints and `0` non-terminal Jobs verified via Nebius SDK after teardown.
@@ -131,7 +148,7 @@ flowchart LR
    python finish_capstone_live.py
    python run_capstone_videos.py
    ```
-4. Score human golden-set labels after filling `human_label` in `data/golden_set_with_judge.csv`:
+4. Score human golden-set labels after filling `human_label` in `data/golden_set_with_judge.csv` (outputs `evidence/eval_report.json`):
    ```bash
    python evaluate_capstone.py
    ```
