@@ -2,87 +2,246 @@
 <html lang="en">
 <head>
 <meta charset="utf-8"/>
-<title>Media Factory Dashboard — cap-live-20261221-220833</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Enterprise Multimodal Media Factory — Executive Demo (v1 → v2)</title>
 <style>
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background:#0f172a; color:#f1f5f9; margin:0; padding:32px; }
-  .wrap { max-width:980px; margin:0 auto; }
-  .header { display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #334155; padding-bottom:16px; }
-  .pill { background:#dc2626; padding:6px 14px; border-radius:999px; font-weight:700; font-size:13px; }
-  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin:24px 0; }
-  .card { background:#1e293b; border:1px solid #334155; border-radius:10px; padding:16px; }
-  .label { color:#94a3b8; font-size:12px; text-transform:uppercase; letter-spacing:.05em; }
-  .val { font-size:24px; font-weight:700; margin-top:6px; }
-  table { width:100%; border-collapse:collapse; background:#1e293b; border-radius:10px; overflow:hidden; margin-top:16px; }
-  th, td { padding:12px 14px; border-bottom:1px solid #334155; text-align:left; font-size:14px; }
-  th { background:#0b1220; color:#94a3b8; font-weight:600; }
+  :root {
+    --bg: #0b1120; --surface: #131c31; --card: #1a2640; --border: #2a3a5c;
+    --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; --green: #22c55e;
+    --amber: #f59e0b; --red: #ef4444; --purple: #a78bfa;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 16px; border-bottom: 1px solid var(--border); padding-bottom: 20px; }
+  h1 { margin: 0; font-size: 26px; letter-spacing: -.02em; }
+  h2 { margin: 36px 0 12px; font-size: 18px; letter-spacing: -.01em; border-left: 3px solid var(--accent); padding-left: 10px; }
+  .sub { color: var(--muted); font-size: 13px; margin-top: 6px; }
+  .pill { display: inline-block; padding: 6px 14px; border-radius: 999px; font-weight: 700; font-size: 12px; letter-spacing: .04em; }
+  .pill-nogo { background: rgba(239,68,68,.18); color: #fca5a5; border: 1px solid rgba(239,68,68,.45); }
+  .pill-ok { background: rgba(34,197,94,.16); color: #86efac; border: 1px solid rgba(34,197,94,.4); }
+  .pill-info { background: rgba(56,189,248,.14); color: #7dd3fc; border: 1px solid rgba(56,189,248,.35); }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin: 22px 0; }
+  .kpi { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px; }
+  .kpi .lbl { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
+  .kpi .val { font-size: 24px; font-weight: 700; margin-top: 6px; }
+  .kpi .note { font-size: 12px; color: var(--muted); margin-top: 4px; }
+  .alert { background: rgba(245,158,11,.10); border: 1px solid rgba(245,158,11,.35); border-radius: 10px; padding: 12px 16px; font-size: 13px; color: #fde68a; margin: 16px 0; }
+  .panel { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px; overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { padding: 10px 12px; border-bottom: 1px solid var(--border); text-align: left; }
+  th { color: var(--muted); font-size: 11px; text-transform: uppercase; letter-spacing: .05em; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; }
+  .b-pass { background: rgba(34,197,94,.2); color: #86efac; }
+  .b-fail { background: rgba(239,68,68,.2); color: #fca5a5; }
+  .b-warn { background: rgba(245,158,11,.2); color: #fcd34d; }
+  .bar-row { display: grid; grid-template-columns: 195px 1fr 120px; align-items: center; gap: 12px; margin: 9px 0; font-size: 13px; }
+  .bar-track { background: #0f172a; border: 1px solid var(--border); height: 14px; border-radius: 999px; overflow: hidden; position: relative; }
+  .bar-fill { height: 100%; border-radius: 999px; transition: width .25s ease; }
+  .filter-bar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+  button.tab { background: var(--card); color: var(--text); border: 1px solid var(--border); border-radius: 8px; padding: 6px 12px; font-size: 12px; cursor: pointer; }
+  button.tab.active { background: var(--accent); color: #082f49; border-color: var(--accent); font-weight: 700; }
+  .pairs { display: grid; grid-template-columns: repeat(auto-fit, minmax(460px, 1fr)); gap: 16px; }
+  .pair { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+  .pair-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 8px; }
+  .pair figure { margin: 0; }
+  .pair img { width: 100%; border-radius: 8px; border: 1px solid var(--border); display: block; aspect-ratio: 832/480; object-fit: cover; }
+  .pair figcaption { font-size: 11px; color: var(--muted); margin-top: 5px; }
+  .bundle { display: grid; grid-template-columns: 1.1fr 1fr; gap: 18px; align-items: start; }
+  @media (max-width: 780px) { .bundle, .pairs { grid-template-columns: 1fr; } .bar-row { grid-template-columns: 135px 1fr 90px; } }
+  .media-box img, .media-box video { width: 100%; border-radius: 10px; border: 1px solid var(--border); }
+  .media-box audio { width: 100%; margin-top: 8px; }
+  .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; align-items: end; }
+  input[type=range] { width: 100%; accent-color: var(--accent); }
+  .calc-out { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-top: 16px; }
+  .calc-box { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 12px; }
+  .calc-box .big { font-size: 22px; font-weight: 700; color: var(--accent); margin-top: 4px; }
+  footer { margin-top: 42px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 12px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+  code { background: rgba(148,163,184,.14); padding: 1px 5px; border-radius: 4px; font-size: 12px; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="header">
+  <header>
     <div>
-      <h1 style="margin:0;font-size:22px;">Enterprise Multimodal Media Factory</h1>
-      <div style="color:#94a3b8;font-size:13px;margin-top:4px;">Run <code>cap-live-20261221-220833</code> · Mode: <code>live</code></div>
+      <h1>Enterprise Multimodal Media Factory</h1>
+      <div class="sub">
+        Standard Track (22-pt rubric) · Live Runs: <code>cap-live-20261221-220833</code> (v1) + <code>cap-v2-retry-20261225-205824</code> (v2 closed-loop) · MIT License
+      </div>
+      <div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap;">
+        <span class="pill pill-nogo">SLO GATE: NO-GO (5/6 PASS)</span>
+        <span class="pill pill-ok">0 ACTIVE GPUs · $0.00 OUT-OF-POCKET</span>
+        <span class="pill pill-info">164/164 AUDIT TRACES VERIFIED</span>
+      </div>
     </div>
-    <div class="pill">NO-GO</div>
+    <div style="text-align:right;">
+      <div class="lbl" style="color:var(--muted);font-size:11px;text-transform:uppercase;">Combined Live Run Cost</div>
+      <div style="font-size:32px;font-weight:800;">$2.8427</div>
+      <div class="sub">v1 ($2.5685) + v2 retry ($0.2742)</div>
+    </div>
+  </header>
+
+  <div class="kpis">
+    <div class="kpi"><div class="lbl">Generated Assets</div><div class="val">100 / 100 / 10</div><div class="note">PNG + WAV + MP4 (+64 v2 retries)</div></div>
+    <div class="kpi"><div class="lbl">Closed-Loop Lift (GLM)</div><div class="val">55% → 63%</div><div class="note">73% best-of-2 · +12.5 pp on 64 retried</div></div>
+    <div class="kpi"><div class="lbl">Inter-Judge Agreement</div><div class="val">73.0%</div><div class="note">Gemma 3 vs GLM-5.3-Flash (100/100 v1)</div></div>
+    <div class="kpi"><div class="lbl">Cost / Accepted Img</div><div class="val">$0.01666</div><div class="note">Blended v1+v2 (SLO ≤ $0.025 PASS)</div></div>
+    <div class="kpi"><div class="lbl">Spot Interrupt Recovery</div><div class="val">0 redrawn</div><div class="note">24 pre-cancel · 26 resumed · SHA-256</div></div>
   </div>
-  <div class="grid">
-    <div class="card"><div class="label">Images / Audio / Video</div><div class="val">100 / 100 / 10</div></div>
-    <div class="card"><div class="label">Judge Pass Rate</div><div class="val">36.0%</div></div>
-    <div class="card"><div class="label">Total Run Cost</div><div class="val">$2.5685</div></div>
-    <div class="card"><div class="label">Regenerated on Resume</div><div class="val">0</div></div>
+
+  <div class="alert">
+    <strong>Production Failover Event (25 Dec 2026):</strong> <code>google/gemma-3-27b-it</code> returned <code>HTTP 404</code> on Nebius Token Factory (retired between 21 and 25 Dec). The audit pipeline failed over cleanly to <code>zai-org/GLM-5.3-Flash</code> and re-scored all <code>100</code> v1 + <code>64</code> v2 images under one controlled judge (<code>0</code> unparseable).
   </div>
-  <h2 style="font-size:16px;margin-top:28px;">SLO Evaluation</h2>
-  <table>
-    <thead><tr><th>Metric</th><th>Target</th><th>Measured</th><th>Status</th></tr></thead>
-    <tbody>
-        <tr>
-          <td><code>image_success_rate</code></td>
-          <td>>= 0.9</td>
-          <td><strong>0.36</strong></td>
-          <td><span style="background:#dc2626;color:#fff;padding:2px 8px;border-radius:4px;font-weight:600;font-size:12px;">FAIL</span></td>
-        </tr>
-        <tr>
-          <td><code>p95_image_time_s</code></td>
-          <td><= 15.0s</td>
-          <td><strong>0.789</strong></td>
-          <td><span style="background:#16a34a;color:#fff;padding:2px 8px;border-radius:4px;font-weight:600;font-size:12px;">PASS</span></td>
-        </tr>
-        <tr>
-          <td><code>p95_speech_time_s</code></td>
-          <td><= 10.0s</td>
-          <td><strong>0.119</strong></td>
-          <td><span style="background:#16a34a;color:#fff;padding:2px 8px;border-radius:4px;font-weight:600;font-size:12px;">PASS</span></td>
-        </tr>
-        <tr>
-          <td><code>cost_per_accepted_image_usd</code></td>
-          <td><= $0.025</td>
-          <td><strong>0.02153</strong></td>
-          <td><span style="background:#16a34a;color:#fff;padding:2px 8px;border-radius:4px;font-weight:600;font-size:12px;">PASS</span></td>
-        </tr>
-        <tr>
-          <td><code>cost_per_video_usd</code></td>
-          <td><= $0.35</td>
-          <td><strong>0.087</strong></td>
-          <td><span style="background:#16a34a;color:#fff;padding:2px 8px;border-radius:4px;font-weight:600;font-size:12px;">PASS</span></td>
-        </tr>
-        <tr>
-          <td><code>regenerated_on_resume</code></td>
-          <td><= 0</td>
-          <td><strong>0</strong></td>
-          <td><span style="background:#16a34a;color:#fff;padding:2px 8px;border-radius:4px;font-weight:600;font-size:12px;">PASS</span></td>
-        </tr></tbody>
-  </table>
-  <h2 style="font-size:16px;margin-top:28px;">Latency &amp; Cost Breakdown</h2>
-  <table>
-    <thead><tr><th>Modality / Role</th><th>Count</th><th>p50 (s)</th><th>p95 (s)</th><th>Total USD</th><th>USD / Asset</th></tr></thead>
-    <tbody>
-      <tr><td>Image (Sana 1.6B)</td><td>100</td><td>0.75</td><td>0.79</td><td>$0.7687</td><td>$0.00769</td></tr>
-      <tr><td>Speech (Kokoro-82M)</td><td>100</td><td>0.06</td><td>0.12</td><td>$0.1443</td><td>$0.00144</td></tr>
-      <tr><td>Video (Wan2.2-I2V)</td><td>10</td><td>64.39</td><td>66.33</td><td>$1.6490</td><td>$0.0870</td></tr>
-      <tr><td>Judge (Gemma 3 27B)</td><td>100</td><td>-</td><td>-</td><td>$0.0065</td><td>-</td></tr>
-    </tbody>
-  </table>
+
+  <h2>Sector Readiness Matrix (v1 vs v2 Closed-Loop)</h2>
+  <div class="panel">
+    <div class="filter-bar">
+      <button class="tab active" data-mode="best_of_two_glm">Best-of-2 (73/100)</button>
+      <button class="tab" data-mode="combined_glm_pass">v2 Replaced (63/100)</button>
+      <button class="tab" data-mode="v1_glm_pass">v1 Baseline · GLM (55/100)</button>
+      <button class="tab" data-mode="v1_gemma_pass">v1 Baseline · Gemma 3 (36/100)</button>
+    </div>
+    <div id="sector-bars"></div>
+    <div class="sub" style="margin-top:10px;">
+      Key takeaway: <strong>8 non-UI sectors reach 85% (68/80)</strong> under best-of-2. <code>Digital Payments</code> (garbled keypad icons) and <code>Financial Analytics</code> (screen gibberish) hit a hard diffusion-model ceiling and should use programmatic graphic overlays rather than more retries.
+    </div>
+  </div>
+
+  <h2>Visual Proof: v1 Rejected vs v2 Regenerated</h2>
+  <div class="pairs">
+    <div class="pair">
+      <strong><code>cmp_007</code> — AI Developer Tools (Brand Safety)</strong>
+      <div class="pair-grid">
+        <figure><img src="samples/cmp_007_rejected.png" alt="cmp_007 v1"/><figcaption><span class="badge b-fail">v1 RETRY</span> Gemma &amp; GLM caught Apple logo</figcaption></figure>
+        <figure><img src="samples/cmp_007_v2.png" alt="cmp_007 v2"/><figcaption><span class="badge b-pass">v2 PASS</span> Unbranded blank lid (GLM verified)</figcaption></figure>
+      </div>
+    </div>
+    <div class="pair">
+      <strong><code>cmp_005</code> — Biotech &amp; Health (Object Fidelity)</strong>
+      <div class="pair-grid">
+        <figure><img src="samples/cmp_005_v1.png" alt="cmp_005 v1"/><figcaption><span class="badge b-fail">v1 RETRY</span> Decorative vases, not vials</figcaption></figure>
+        <figure><img src="samples/cmp_005_v2.png" alt="cmp_005 v2"/><figcaption><span class="badge b-pass">v2 PASS</span> Borosilicate lab vials in rack (+80 pp sector)</figcaption></figure>
+      </div>
+    </div>
+    <div class="pair">
+      <strong><code>cmp_004</code> — Cybersecurity (Domain Cues)</strong>
+      <div class="pair-grid">
+        <figure><img src="samples/cmp_004_v1.png" alt="cmp_004 v1"/><figcaption><span class="badge b-fail">v1 RETRY (Gemma)</span> Truss tunnel, weak shield cue</figcaption></figure>
+        <figure><img src="samples/cmp_004_v2.png" alt="cmp_004 v2"/><figcaption><span class="badge b-pass">v2 PASS</span> Hexagonal shield (10/10 sector)</figcaption></figure>
+      </div>
+    </div>
+    <div class="pair">
+      <strong><code>cmp_008</code> &amp; <code>cmp_002</code> — Diffusion-Model Limits</strong>
+      <div class="pair-grid">
+        <figure><img src="samples/cmp_008_v2.png" alt="cmp_008 v2"/><figcaption><span class="badge b-fail">v2 RETRY</span> Real terminal shape, garbled button icons</figcaption></figure>
+        <figure><img src="samples/cmp_002_v2.png" alt="cmp_002 v2"/><figcaption><span class="badge b-fail">v2 RETRY</span> Screen still leaks faint text/numerals</figcaption></figure>
+      </div>
+    </div>
+  </div>
+
+  <h2>SLO Scorecard (v1 vs v2 Closed-Loop)</h2>
+  <div class="panel">
+    <table>
+      <thead><tr><th>SLO Check</th><th>Target</th><th>v1 Measured</th><th>v2 Measured</th><th>Status</th></tr></thead>
+      <tbody>
+        <tr><td><code>image_success_rate</code></td><td>≥ 0.90</td><td>0.36 (Gemma) / 0.55 (GLM)</td><td><strong>0.63</strong> (0.73 best-of-2)</td><td><span class="badge b-fail">FAIL</span></td></tr>
+        <tr><td><code>p95_image_time_s</code></td><td>≤ 15.0s</td><td>0.789s</td><td><strong>0.764s</strong> (v2 batch)</td><td><span class="badge b-pass">PASS</span></td></tr>
+        <tr><td><code>p95_speech_time_s</code></td><td>≤ 10.0s</td><td>0.119s</td><td>0.119s (unchanged)</td><td><span class="badge b-pass">PASS</span></td></tr>
+        <tr><td><code>cost_per_accepted_image_usd</code></td><td>≤ $0.025</td><td>$0.02153</td><td><strong>$0.01666</strong> (blended v1+v2)</td><td><span class="badge b-pass">PASS</span></td></tr>
+        <tr><td><code>cost_per_video_usd</code></td><td>≤ $0.35</td><td>$0.0870 warm ($0.1649 incl. failed)</td><td>$0.0870 warm</td><td><span class="badge b-pass">PASS</span></td></tr>
+        <tr><td><code>regenerated_on_resume</code></td><td>≤ 0</td><td>0</td><td>0</td><td><span class="badge b-pass">PASS</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2>3-Modality Sample Bundle (<code>cmp_029</code> — Smart Manufacturing)</h2>
+  <div class="panel bundle">
+    <div class="media-box">
+      <video controls poster="samples/cmp_029.png" src="samples/cmp_029.mp4"></video>
+      <div class="sub">Wan2.2-I2V-A14B (<code>vllm/vllm-omni:v0.24.0</code>, 832×480 @ 16 fps, 66.33s, <strong>$0.0870</strong>)</div>
+    </div>
+    <div class="media-box">
+      <img src="samples/cmp_029.png" alt="cmp_029 keyframe"/>
+      <div class="sub">Sana 1.6B keyframe (0.73s, <strong>$0.00765</strong>) · Judge verdict: <span class="badge b-pass">PASS</span></div>
+      <audio controls src="samples/cmp_029.wav"></audio>
+      <div class="sub">Kokoro-82M voiceover (0.062s, <strong>$0.00144</strong>)</div>
+    </div>
+  </div>
+
+  <h2>Interactive FinOps &amp; Agency-Savings Calculator</h2>
+  <div class="panel">
+    <div class="calc-grid">
+      <label>Monthly Campaigns: <strong id="c-n-val">1,000</strong><input id="c-n" type="range" min="100" max="10000" step="100" value="1000"/></label>
+      <label>Hero Video Share: <strong id="c-v-val">10%</strong><input id="c-v" type="range" min="0" max="30" step="5" value="10"/></label>
+      <label>Manual / Agency Cost per Bundle: <strong id="c-a-val">$50</strong><input id="c-a" type="range" min="15" max="150" step="5" value="50"/></label>
+    </div>
+    <div class="calc-out">
+      <div class="calc-box"><div class="lbl">Est. Compute + Judge</div><div class="big" id="out-gpu">$0</div><div class="note">Uses measured blended unit costs</div></div>
+      <div class="calc-box"><div class="lbl">Manual / Agency Baseline</div><div class="big" id="out-ag" style="color:var(--muted);">$0</div><div class="note">Campaigns × manual cost</div></div>
+      <div class="calc-box"><div class="lbl">Estimated Savings</div><div class="big" id="out-sav" style="color:var(--green);">$0</div><div class="note" id="out-pct">0% reduction</div></div>
+    </div>
+    <div class="sub" style="margin-top:8px;">Unit rates from live telemetry: accepted image <code>$0.01666</code> (blended v1+v2 + judges), speech <code>$0.00144</code>, warm video clip <code>$0.0870</code> (excludes one-time engineering/orchestration labor and failed exploration runs).</div>
+  </div>
+
+  <footer>
+    <span>Carlos Saritama · Enterprise Multimodal Media Factory (Cohort 2026)</span>
+    <span>Evidence: <code>summary.json</code> · <code>summary_v2.json</code> · <code>events.jsonl</code> · <code>judge_v1_glm.json</code> · <code>judge_v2_glm.json</code></span>
+  </footer>
 </div>
+
+<script>
+const SECTORS = [
+  { name: "Renewable Energy",          v1_gemma_pass: 10, v1_glm_pass: 10, combined_glm_pass: 10, best_of_two_glm: 10 },
+  { name: "Cybersecurity",             v1_gemma_pass: 0,  v1_glm_pass: 9,  combined_glm_pass: 10, best_of_two_glm: 10 },
+  { name: "Enterprise Sustainability", v1_gemma_pass: 5,  v1_glm_pass: 6,  combined_glm_pass: 9,  best_of_two_glm: 9 },
+  { name: "Autonomous Logistics",      v1_gemma_pass: 3,  v1_glm_pass: 8,  combined_glm_pass: 5,  best_of_two_glm: 9 },
+  { name: "AI Developer Tools",        v1_gemma_pass: 7,  v1_glm_pass: 7,  combined_glm_pass: 8,  best_of_two_glm: 8 },
+  { name: "Biotech & Health",          v1_gemma_pass: 1,  v1_glm_pass: 0,  combined_glm_pass: 8,  best_of_two_glm: 8 },
+  { name: "Cloud Infrastructure",      v1_gemma_pass: 4,  v1_glm_pass: 4,  combined_glm_pass: 7,  best_of_two_glm: 7 },
+  { name: "Smart Manufacturing",       v1_gemma_pass: 6,  v1_glm_pass: 6,  combined_glm_pass: 6,  best_of_two_glm: 7 },
+  { name: "Financial Analytics",       v1_gemma_pass: 0,  v1_glm_pass: 5,  combined_glm_pass: 0,  best_of_two_glm: 5 },
+  { name: "Digital Payments",          v1_gemma_pass: 0,  v1_glm_pass: 0,  combined_glm_pass: 0,  best_of_two_glm: 0 }
+];
+const COLORS = { best_of_two_glm: "#22c55e", combined_glm_pass: "#38bdf8", v1_glm_pass: "#a78bfa", v1_gemma_pass: "#f59e0b" };
+
+function renderBars(mode) {
+  const el = document.getElementById("sector-bars");
+  const sorted = [...SECTORS].sort((a, b) => b[mode] - a[mode]);
+  el.innerHTML = sorted.map(s => {
+    const v = s[mode];
+    const pct = v * 10;
+    const col = v >= 8 ? "#22c55e" : v >= 5 ? COLORS[mode] : "#ef4444";
+    return `<div class="bar-row"><div>${s.name}</div><div class="bar-track"><div class="bar-fill" style="width:${pct}%;background:${col};"></div></div><div style="text-align:right;font-variant-numeric:tabular-nums;"><strong>${v}/10</strong> (${pct}%)</div></div>`;
+  }).join("");
+}
+
+document.querySelectorAll("button.tab").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("button.tab").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderBars(btn.dataset.mode);
+  });
+});
+renderBars("best_of_two_glm");
+
+function fmtUSD(x) { return "$" + Math.round(x).toLocaleString("en-US"); }
+function updateCalc() {
+  const n = +document.getElementById("c-n").value;
+  const v = +document.getElementById("c-v").value / 100;
+  const a = +document.getElementById("c-a").value;
+  document.getElementById("c-n-val").textContent = n.toLocaleString("en-US");
+  document.getElementById("c-v-val").textContent = Math.round(v * 100) + "%";
+  document.getElementById("c-a-val").textContent = "$" + a;
+  const gpu = n * (0.01666 + 0.00144) + (n * v * 0.0870);
+  const ag = n * a;
+  const sav = ag - gpu;
+  document.getElementById("out-gpu").textContent = fmtUSD(gpu);
+  document.getElementById("out-ag").textContent = fmtUSD(ag);
+  document.getElementById("out-sav").textContent = fmtUSD(sav);
+  document.getElementById("out-pct").textContent = ((sav / ag) * 100).toFixed(1) + "% gross compute reduction";
+}
+["c-n","c-v","c-a"].forEach(id => document.getElementById(id).addEventListener("input", updateCalc));
+updateCalc();
+</script>
 </body>
 </html>

@@ -15,17 +15,17 @@ Production engineering implementations, FinOps unit economics benchmarks, and mu
 | **01** | **Serverless GPU Unit Economics** | [Homework 1](cohorts/2026/homework/01-consistent-media-generation-on-serverless-gpus/) | Sana 1.6B (fp16) on L40S spot, latency telemetry, breakeven analysis ($N \ge 14$) | **SUBMITTED** |
 | **02** | **Autonomous GPU Tools & Quality Gates** | [Homework 2](cohorts/2026/homework/02-multi-agent-media-workflows/) | PydanticAI ephemeral Endpoints/Jobs (`nebius-serverless`), `ModelRetry` guardrails, LLM-as-a-Judge consistency | **SUBMITTED** |
 | **03** | **Batch Scaling & Spot Resilience** | [Homework 3](cohorts/2026/homework/03-batch-media-generation-at-scale/) | 8 parallel Spot H100 Jobs (200 records), interrupt/resume (`0` redrawn), `summary.json` (`$2.1587`) | **COMPLETED** |
-| **Capstone** | **Production Multimodal Factory** | [Capstone (Standard)](capstone/) | 100 Sana PNGs + 100 Kokoro WAVs + 10 Wan2.2 MP4s, Gemma 3 judge (`NO-GO` @ 36%), `0` redrawn (`$2.5685`) | **COMPLETED** |
+| **Capstone** | **Production Multimodal Factory** | [Capstone (Standard)](capstone/) | 100 PNG + 100 WAV + 10 MP4 + 64 v2 retries, dual-judge failover (`73%` best-of-2, `85%` non-UI), `0` redrawn (`$2.8427`) | **SUBMITTED** |
 
 ---
 
 ## Capstone Highlights: Enterprise Multimodal Media Factory
 
-* **3-Modality Live Execution (`cap-live-20261221-220833`)**: `100` Sana 1.6B keyframes (`$0.00769`/img, `0.789s` `p95`), `100` Kokoro-82M voiceovers (`$0.00144`/wav, `0.119s` `p95`), and `10` Wan2.2-I2V-A14B motion clips (`$0.0870`/clip warm on `vllm/vllm-omni:v0.24.0`, `66.33s` `p95`; `$1.6490` total incl. an earlier failed `100Gi` attempt). Total spend: **`$2.5685 USD`** (`$0.00` out-of-pocket, `0` idle GPUs).
+* **3-Modality Live Execution + Closed-Loop v2**: `100` Sana 1.6B keyframes (`$0.00769`/img, `0.789s` `p95`), `100` Kokoro-82M voiceovers (`$0.00144`/wav, `0.119s` `p95`), `10` Wan2.2-I2V-A14B clips (`$0.0870`/clip warm on `vllm/vllm-omni:v0.24.0`, `66.33s` `p95`; `$1.6490` incl. failed `100Gi` attempt), plus `64` v2 closed-loop retries (`$0.2742`, blended **`$0.01666`/accepted img**). Combined cost: **`$2.8427 USD`** (`$0.00` out-of-pocket, `0` idle GPUs).
 * **Spot Resilience**: Live cancellation of shard `img-s01` after `24` PNGs followed by checkpointed resume of `26` missing IDs with **`regenerated_count = 0`**.
-* **Honest Quality Gate (`NO-GO`, 5/6 SLOs PASS)**: `google/gemma-3-27b-it` caught real brand-safety issues (`cmp_007` Apple logo, `cmp_002` chart axis numbers) and exposed a sharp sector split (`Renewable Energy 10/10` vs `Cybersecurity/Payments/Financials 0/10`).
+* **Dual-Judge Failover & Honest Gate (`NO-GO`, 5/6 SLOs PASS)**: When `google/gemma-3-27b-it` returned `HTTP 404` on 25 Dec, auditing failed over to `zai-org/GLM-5.3-Flash` across all `100` v1 + `64` v2 PNGs (`73.0%` inter-judge agreement). Best-of-2 reached **`73%` overall / `85%` non-UI** while exposing true diffusion ceilings in `Digital Payments` (`0/10`) and `Financial Analytics` (`0–5/10`).
 
-For architecture, MIT license, rubric mapping, and sample bundle (`cmp_029`), see [Capstone README](capstone/README.md).
+For architecture, MIT license, interactive dashboard (`dashboard.html`), visual `v1 → v2` gallery, and sample bundle (`cmp_029`), see [Capstone README](capstone/README.md).
 
 ---
 

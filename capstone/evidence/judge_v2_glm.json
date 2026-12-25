@@ -1,0 +1,639 @@
+[
+  {
+    "id": "cmp_002",
+    "verdict": "RETRY",
+    "problems": [
+      "Monitor screen contains readable text: menu items on the left edge, a headline in the upper-right, and a data table with legible numbers/letters across the bottom",
+      "Small laptop/device on the desk shows visible text or logo markings on its lid",
+      "Shelf objects on the right wall appear to have small text/label details",
+      "Screen content reads as a text-based UI rather than the abstract glowing geometric charts the brief requires"
+    ],
+    "fix": "Regenerate the scene keeping the same desk, wall monitor, and neutral palette, but replace all on-screen content with purely abstract glowing geometric data visuals (orange waveforms, bar clusters, radial segments) with zero typography; specify 'textless interface, no letters, no numbers, no labels, no icons with glyphs anywhere including laptop lid and shelf objects; blank matte surfaces on all devices'.",
+    "tokens_in": 694,
+    "tokens_out": 728
+  },
+  {
+    "id": "cmp_004",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 1073
+  },
+  {
+    "id": "cmp_005",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 697,
+    "tokens_out": 683
+  },
+  {
+    "id": "cmp_006",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 1093
+  },
+  {
+    "id": "cmp_007",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 485
+  },
+  {
+    "id": "cmp_008",
+    "verdict": "RETRY",
+    "problems": [
+      "Keypad buttons contain readable text, letters, and characters (e.g., 'CTUB' label and inscriptions on keys), violating the no-text/no-letters rule",
+      "A yellow key with a symbol/logo-like mark appears on the keypad, violating the no-logos rule",
+      "Terminal renders as dark plastic rather than the required brushed titanium matte metal",
+      "Lighting is low-key/dark instead of the specified high-key minimalist look"
+    ],
+    "fix": "Regenerate the payment terminal with a completely blank, unmarked keypad (plain blank keys, no characters, no symbols, no logos, no screen content), rendered in brushed titanium matte metal, lit high-key with soft rim light on slate stone, crisp depth of field.",
+    "tokens_in": 692,
+    "tokens_out": 552
+  },
+  {
+    "id": "cmp_009",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "none",
+    "tokens_in": 689,
+    "tokens_out": 533
+  },
+  {
+    "id": "cmp_010",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 358
+  },
+  {
+    "id": "cmp_011",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 690,
+    "tokens_out": 814
+  },
+  {
+    "id": "cmp_012",
+    "verdict": "RETRY",
+    "problems": [
+      "Text-like elements are visible on the display: small paragraph-style text lines on the left side of the screen and label/tick-mark text along the bottom of the chart, violating the 'no text, no letters, no numbers' constraint",
+      "The chart reads as a flowing wave graphic rather than the 'glowing geometric charts' specified in the brief, weakening the executive financial dashboard requirement"
+    ],
+    "fix": "Regenerate with the wall display showing only abstract glowing geometric data visualizations (glowing bar columns, line graphs, circular gauges) on a dark or neutral screen, with explicitly no text, no labels, no axis markings, no tick marks, no typography, and no glyph-like shapes anywhere; keep the minimalist desk, soft rim light, and neutral palette unchanged.",
+    "tokens_in": 694,
+    "tokens_out": 688
+  },
+  {
+    "id": "cmp_014",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 679
+  },
+  {
+    "id": "cmp_015",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 697,
+    "tokens_out": 248
+  },
+  {
+    "id": "cmp_016",
+    "verdict": "RETRY",
+    "problems": [
+      "Main subject missing: no robotic shuttles are visible anywhere in the aisle \u2014 the scene shows an empty racking aisle with only light streaks on the floor, so the required subject (robotic shuttles gliding along the racks) is absent",
+      "The aisle reads as a generic empty warehouse rather than an 'automated' one, since no automation equipment (shuttles, AGVs, rails with vehicles) is depicted"
+    ],
+    "fix": "Regenerate with the robotic shuttles made the clear focal subject: 'symmetrical composition of two modern white-and-orange robotic shuttle vehicles gliding along guide rails in the center of a clean concrete warehouse aisle, one in the mid-ground and one deeper in the aisle, motion blur on the floor, tall pallet racking on both sides, bright diffused light, editorial corporate photography. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 695,
+    "tokens_out": 732
+  },
+  {
+    "id": "cmp_018",
+    "verdict": "RETRY",
+    "problems": [
+      "Tiny letter/text-like markings are visible on the terminal face just above the keypad",
+      "Buttons carry recognizable logo-style symbols (contactless payment waves, card icons, checkmark) which violate the no-logos/no-symbols constraint",
+      "Lighting is dark and moody (low-key), contradicting the specified high-key minimalist commercial look",
+      "Device body reads as dark charcoal plastic rather than brushed titanium matte metal"
+    ],
+    "fix": "Regenerate the payment terminal in light brushed titanium with a completely blank dark screen and totally blank, unmarked buttons \u2014 no text, letters, numbers, icons, or logos anywhere on the device. Use bright, high-key soft studio lighting with gentle rim light on slate stone, shallow depth of field, minimalist commercial product photography.",
+    "tokens_in": 692,
+    "tokens_out": 1019
+  },
+  {
+    "id": "cmp_021",
+    "verdict": "RETRY",
+    "problems": [
+      "Subject mismatch: image shows a photorealistic data-center corridor with solid metal server racks, not an isometric visualization of glass server nodes or a GPU compute cluster",
+      "Composition mismatch: one-point-perspective room interior instead of a clean isometric composition on a minimal background",
+      "Lighting mismatch: dark, moody artificial cyan corridor lighting instead of soft, natural editorial lighting"
+    ],
+    "fix": "Isometric 3D render of a serverless GPU compute cluster: translucent glass cube nodes with soft cyan inner glow, connected by thin luminous links, floating on a clean light background, editorial corporate style, soft natural lighting, minimal clean composition. No server room, no corridor, no people, no faces, no text, no letters, no numbers, no logos, no watermarks.",
+    "tokens_in": 690,
+    "tokens_out": 895
+  },
+  {
+    "id": "cmp_022",
+    "verdict": "RETRY",
+    "problems": [
+      "Readable text visible on the monitor screen: a title-like text block in the top-left corner and a time/number readout in the top-right corner",
+      "Letters and numbers visible on the screen: sidebar menu items on the left edge and small numeric characters top-right, violating the no-text/no-letters/no-numbers constraint",
+      "Screen content is a flowing orange wave rather than glowing geometric charts, and the strong orange glow breaks the required neutral palette"
+    ],
+    "fix": "Regenerate the executive dashboard workspace with the monitor displaying only abstract glowing geometric charts (bar graphs, line grids, circular gauges) rendered as pure shapes with no text, letters, numbers, UI labels, or menu items anywhere on the screen; keep the minimalist 3D desk scene, soft studio rim light, and shift the screen glow to a neutral cool white/amber-free palette.",
+    "tokens_in": 694,
+    "tokens_out": 665
+  },
+  {
+    "id": "cmp_024",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 565
+  },
+  {
+    "id": "cmp_025",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 697,
+    "tokens_out": 338
+  },
+  {
+    "id": "cmp_026",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 462
+  },
+  {
+    "id": "cmp_028",
+    "verdict": "RETRY",
+    "problems": [
+      "A small white logo/emblem is visible on the lower-left of the device's screen area, violating the 'no logos' rule",
+      "Lighting is low-key/dramatic with a dark background, contradicting the specified high-key minimalist style",
+      "Device reads as glossy dark plastic rather than brushed matte titanium"
+    ],
+    "fix": "Regenerate with: 'plain unmarked matte brushed titanium payment terminal, completely blank surfaces, no logos, no emblems, no icons, no markings of any kind, resting on slate stone, soft rim light, high-key bright minimalist commercial photography, crisp depth of field, no people, no text, no letters, no numbers, no watermarks'",
+    "tokens_in": 692,
+    "tokens_out": 480
+  },
+  {
+    "id": "cmp_032",
+    "verdict": "RETRY",
+    "problems": [
+      "Readable text is visible on the screen: timestamp-style labels (e.g., '01:00', '02:00') and small caption text run along the bottom edge of the display",
+      "Faint axis numbers/tick labels appear on the left side of the chart area",
+      "Warm orange/brown palette deviates from the requested neutral palette; scene reads as a wall-mounted monitor rather than a minimalist architectural desk with geometric charts"
+    ],
+    "fix": "Regenerate: 'minimalist 3D architectural render of an executive financial dashboard workspace, large sleek monitor on a clean desk showing an abstract glowing orange wave chart with completely blank axes, no labels, no timestamps, no captions, no tick marks, pure abstract data visualization only, neutral gray and beige palette, soft studio rim light, no people, no faces, no text, no letters, no numbers, no logos, no watermarks'",
+    "tokens_in": 694,
+    "tokens_out": 731
+  },
+  {
+    "id": "cmp_034",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 480
+  },
+  {
+    "id": "cmp_035",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 697,
+    "tokens_out": 289
+  },
+  {
+    "id": "cmp_038",
+    "verdict": "RETRY",
+    "problems": [
+      "Keypad buttons show faint engraved glyphs that read as numbers/characters, violating the 'no numbers, no letters' constraint",
+      "Scene is low-key/dark moody lighting, not the requested high-key minimalist look",
+      "Device finish is dark charcoal rather than brushed titanium as specified"
+    ],
+    "fix": "Regenerate with: 'brushed titanium minimalist matte metal payment terminal with completely blank unmarked keypad buttons and blank screen, no digits, no symbols, no engravings, resting on slate stone, soft rim light, bright high-key minimalist commercial photography, crisp depth of field, clean white-grey ambient background. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 692,
+    "tokens_out": 889
+  },
+  {
+    "id": "cmp_040",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 286
+  },
+  {
+    "id": "cmp_042",
+    "verdict": "RETRY",
+    "problems": [
+      "The wall display shows abstract flowing orange waves, not the geometric financial charts (bar/line/grid panels) required for an executive dashboard",
+      "Palette is dominated by saturated orange glow, violating the 'neutral palette' requirement",
+      "Desk is nearly empty and does not read as an executive financial dashboard workspace; no charts or data-visualization elements appear on the desk or screen",
+      "No forbidden content detected (no people, faces, text, letters, logos, or watermarks), but the must-show subject is not adequately represented"
+    ],
+    "fix": "Minimalist 3D architectural render of an executive financial dashboard workspace: light wooden desk against a neutral gray wall, large wall-mounted display showing abstract glowing geometric charts (bar graphs, line graphs, grid panels, circular gauges) in soft white and gray tones with a subtle cool accent glow, minimal desk objects (slim lamp, closed notebook, small secondary monitor with abstract chart shapes), soft studio rim light, strictly neutral palette of grays, whites, and warm wood tones; no people, no faces, no readable text, no letters, no numbers, no logos, no watermarks.",
+    "tokens_in": 694,
+    "tokens_out": 1019
+  },
+  {
+    "id": "cmp_044",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 312
+  },
+  {
+    "id": "cmp_048",
+    "verdict": "RETRY",
+    "problems": [
+      "Keypad buttons display readable characters \u2014 visible letters and number labels on the keys, violating the 'no text, no letters, no numbers' constraint",
+      "Small text-like markings near the top of the keypad area (icon/label cluster) are legible",
+      "Lighting is low-key with a dark/black background, contradicting the specified high-key minimalist commercial photography style"
+    ],
+    "fix": "Regenerate the payment terminal with a completely blank, unlabeled keypad (smooth blank keys, no digits, letters, or symbols anywhere on the device) and a blank unlit screen; switch to high-key lighting with a bright, clean light-gray/white background and soft rim light on the matte metal body resting on slate stone.",
+    "tokens_in": 692,
+    "tokens_out": 612
+  },
+  {
+    "id": "cmp_049",
+    "verdict": "RETRY",
+    "problems": [
+      "Small dark text/logo-like marking visible on the upper arm segment, violating the no-text/no-logos rule",
+      "Base platform renders as dark/black rather than the brushed aluminum frame specified in the brief",
+      "Composition is off-center, missing the balanced symmetry requested"
+    ],
+    "fix": "Regenerate with: clean white articulated industrial robot arm with completely blank, unmarked white surfaces (no labels, decals, text, or logos), mounted on a brushed aluminum base plate, centered symmetrical composition, soft cinematic studio lighting, subtle shadows, plain light gray background, no people, no faces, no text, no letters, no numbers, no logos, no watermarks.",
+    "tokens_in": 689,
+    "tokens_out": 1126
+  },
+  {
+    "id": "cmp_052",
+    "verdict": "RETRY",
+    "problems": [
+      "Readable text appears on the monitor screen: a headline reading 'A CLOSER LOOK AT TOUCHES' near the top of the display",
+      "Small readable labels/numbers are visible along the bottom edge of the screen, violating the no-text/no-letters/no-numbers rule",
+      "Screen shows a single glowing wave rather than the geometric charts/dashboard elements specified in the brief"
+    ],
+    "fix": "Regenerate with the monitor displaying only abstract glowing geometric chart shapes (bar charts, line graphs, grid panels) in orange/amber on a dark screen, with absolutely no typography of any kind. Add strong negative prompts: no text, no letters, no numbers, no words, no labels, no UI text, no headlines, no logos, no watermarks. Keep the minimalist desk, soft rim light, and neutral studio setting.",
+    "tokens_in": 694,
+    "tokens_out": 608
+  },
+  {
+    "id": "cmp_054",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 288
+  },
+  {
+    "id": "cmp_055",
+    "verdict": "RETRY",
+    "problems": [
+      "Faint graduation/scale tick marks and possible tiny numerals are visible on the vial glass (especially the fourth and third tubes), which violates the 'no numbers, no readable text' constraint",
+      "Surface reads as glossy white studio backdrop rather than the white marble specified in the brief"
+    ],
+    "fix": "Regenerate with completely blank, unmarked glass vials \u2014 explicitly 'no graduation marks, no scale lines, no etched numbers, no labels, plain smooth glass surfaces' \u2014 and set the vessels on a white marble slab with subtle grey veining to match the brief.",
+    "tokens_in": 697,
+    "tokens_out": 806
+  },
+  {
+    "id": "cmp_056",
+    "verdict": "RETRY",
+    "problems": [
+      "Main subject missing: no robotic shuttles are visible anywhere in the aisle; the scene shows only empty racks, floor, and ceiling, so the required focal subject from the brief is absent",
+      "Stored boxes on racks contain small dark label-like patches that could render as text on regeneration; not readable here but a risk factor"
+    ],
+    "fix": "Regenerate with the shuttles as the explicit focal point: 'Two symmetrical white robotic shuttle vehicles with glowing blue status lights gliding on floor-embedded rails down the center of a modern automated warehouse aisle, one shuttle large and sharp in the foreground, clean polished concrete floor, tall storage racks on both sides, bright diffused overhead light, editorial corporate photography, clean composition. No people, no faces, no text, no letters, no numbers, no logos, no watermarks, plain unmarked cargo boxes.'",
+    "tokens_in": 695,
+    "tokens_out": 1011
+  },
+  {
+    "id": "cmp_057",
+    "verdict": "RETRY",
+    "problems": [
+      "Keyboard keycaps show letter-like legends/markings, violating the 'no letters, no readable text' constraint",
+      "Small dark logo/text-like marking visible at the bottom center of the laptop screen bezel/hinge area",
+      "Composition reads more as a generic desk still-life than a 'developer workstation' (no secondary monitor, dock, or work-in-progress cues)"
+    ],
+    "fix": "Regenerate with: 'sleek matte gray laptop with completely blank keycaps (no letters, no symbols, no characters) and a blank dark screen, no branding or logo on lid or bezel, paired with a slim external monitor and minimal desk accessories to read as a minimalist developer workstation, warm brass desk lamp, quiet modern architectural studio, minimalist 3D architectural render, soft studio rim light, neutral palette. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 695,
+    "tokens_out": 1291
+  },
+  {
+    "id": "cmp_058",
+    "verdict": "RETRY",
+    "problems": [
+      "Keypad buttons contain tiny character-like markings that could read as numbers/letters, violating the no-text/no-numbers constraint",
+      "White oval mark on the screen reads as a possible logo/emblem",
+      "Lighting is low-key and moody rather than the high-key minimalist look specified in the brief"
+    ],
+    "fix": "Regenerate the payment terminal with a completely blank unmarked keypad (smooth blank keys, no digits, letters, or symbols) and a plain blank screen showing only a soft diffuse reflection; switch to high-key lighting with a bright light-gray seamless background and soft even illumination while keeping the slate stone surface and soft rim light.",
+    "tokens_in": 692,
+    "tokens_out": 1310
+  },
+  {
+    "id": "cmp_059",
+    "verdict": "RETRY",
+    "problems": [
+      "Small readable text/lettering (model designation) visible on the mid-section of the robot arm",
+      "Small text-like markings and label elements on the base platform near the red indicator dots",
+      "Base reads as a dark pedestal rather than the brushed aluminum frame specified in the brief"
+    ],
+    "fix": "Regenerate the white articulated industrial robot arm with completely blank, unmarked surfaces: add 'no decals, no model numbers, no labels, no engraved text, no panel markings, plain smooth white housing, brushed aluminum base plate instead of dark pedestal' to the prompt, and keep the clean gray studio background and subtle shadows.",
+    "tokens_in": 689,
+    "tokens_out": 575
+  },
+  {
+    "id": "cmp_060",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 476
+  },
+  {
+    "id": "cmp_061",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 690,
+    "tokens_out": 1119
+  },
+  {
+    "id": "cmp_062",
+    "verdict": "RETRY",
+    "problems": [
+      "Screen displays an abstract orange wave wallpaper instead of the required executive financial dashboard with glowing geometric charts",
+      "Palette is saturated warm orange/amber, violating the neutral palette requirement",
+      "Tiny UI elements (taskbar-like icons, corner glyphs) on the monitor risk readable text/letters/numbers",
+      "Lighting is a dramatic orange ambient glow rather than soft studio rim light",
+      "Scene reads as a home-entertainment setup, not a minimalist architectural workspace"
+    ],
+    "fix": "Minimalist 3D architectural render of an executive desk workspace: ultrawide monitor on a clean matte desk showing an abstract financial dashboard of glowing geometric charts (bar graphs, line curves, donut rings) rendered as pure shapes with zero text, letters, numbers, icons, taskbar, or OS UI; neutral palette of charcoal, warm gray, and off-white with subtle amber accent only; soft studio rim lighting, plain seamless background, no people, no faces, no logos, no watermarks.",
+    "tokens_in": 694,
+    "tokens_out": 671
+  },
+  {
+    "id": "cmp_064",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 258
+  },
+  {
+    "id": "cmp_065",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 697,
+    "tokens_out": 368
+  },
+  {
+    "id": "cmp_066",
+    "verdict": "RETRY",
+    "problems": [
+      "Main subject missing: no robotic shuttles are visible anywhere in the scene \u2014 the aisle and racks are completely empty of automation equipment",
+      "Must-show requirement only partially met: while a modern warehouse aisle is present, it does not read as 'automated' without any shuttles, AGVs, or robotic hardware"
+    ],
+    "fix": "Regenerate with sleek white robotic shuttle vehicles gliding on rails integrated into the rack levels and/or autonomous robots traveling along the polished concrete aisle floor, keeping the symmetrical one-point perspective, bright diffused lighting, and strict exclusion of people, text, letters, logos, and watermarks.",
+    "tokens_in": 695,
+    "tokens_out": 667
+  },
+  {
+    "id": "cmp_068",
+    "verdict": "RETRY",
+    "problems": [
+      "Keypad buttons contain small readable characters/legends (e.g., an 'OK'-style label and other glyph markings on the keys), violating the no-text/no-letters rule",
+      "Lighting is low-key/dark rather than the specified high-key minimalist look"
+    ],
+    "fix": "Regenerate the payment terminal with a completely blank, unlabeled keypad \u2014 plain smooth buttons with no letters, numbers, symbols, or icons \u2014 and a blank dark screen. Keep the matte metal terminal on slate stone with soft rim light, but raise overall exposure for a bright high-key minimalist look. Explicitly exclude all text, characters, logos, and watermarks.",
+    "tokens_in": 692,
+    "tokens_out": 668
+  },
+  {
+    "id": "cmp_071",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 690,
+    "tokens_out": 752
+  },
+  {
+    "id": "cmp_072",
+    "verdict": "RETRY",
+    "problems": [
+      "Readable text and numbers are visible on the monitor screen (a word resembling 'SOLARIS', numeric readouts like '0.7800.03' and '0.11.8.3.5', and small paragraph-like text lines on the left)",
+      "Screen shows a flowing wave rather than the glowing geometric charts specified in the brief"
+    ],
+    "fix": "Regenerate the same minimalist desk scene, but render the monitor display as purely abstract glowing geometric charts (bars, lines, grids) with no text, no numbers, no letters, no labels, no UI strings, and no logos anywhere in the frame; keep soft studio rim light and neutral palette.",
+    "tokens_in": 694,
+    "tokens_out": 650
+  },
+  {
+    "id": "cmp_074",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 410
+  },
+  {
+    "id": "cmp_075",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 697,
+    "tokens_out": 275
+  },
+  {
+    "id": "cmp_076",
+    "verdict": "RETRY",
+    "problems": [
+      "Main subject (robotic shuttles) is not clearly visible \u2014 only one tiny, ambiguous vehicle appears far down the aisle; the frame reads as an empty racking aisle rather than an automated shuttle scene",
+      "Small red label-like marks on some boxes could be perceived as logo/text elements at full resolution"
+    ],
+    "fix": "Regenerate with 1\u20132 large robotic shuttle vehicles prominently placed in the midground/foreground, gliding along the polished concrete aisle between the symmetrical racks, keeping the bright diffused light and clean editorial composition; specify plain unmarked boxes, no labels, no people, no text, no logos, no watermarks.",
+    "tokens_in": 695,
+    "tokens_out": 1031
+  },
+  {
+    "id": "cmp_078",
+    "verdict": "RETRY",
+    "problems": [
+      "The terminal's screen displays a grid of small text-like characters/numbers (upper-right of display), violating the 'no text, no letters, no numbers' constraint",
+      "Small icon-like UI buttons on the screen could be read as symbols/logos",
+      "Lighting is low-key/dramatic rather than the high-key minimalist look specified in the brief"
+    ],
+    "fix": "Regenerate with the payment terminal's screen powered off (blank matte dark glass, no UI, no icons, no characters) and brighter high-key studio lighting; prompt: 'minimalist matte brushed titanium payment terminal with blank dark screen, resting on slate stone, soft rim light, high-key minimalist commercial photography, crisp depth of field, screen off, no display content, no people, no faces, no text, no letters, no numbers, no logos, no watermarks, no icons, no UI elements'",
+    "tokens_in": 692,
+    "tokens_out": 823
+  },
+  {
+    "id": "cmp_079",
+    "verdict": "RETRY",
+    "problems": [
+      "Small white text/lettering is visible on the dark band of the robot's base, violating the 'no text, no letters' requirement",
+      "The base platform reads as dark composite rather than the brushed aluminum frame specified in the brief"
+    ],
+    "fix": "Regenerate with: 'clean white articulated industrial arm mounted on a brushed aluminum frame, cinematic modern product photography, balanced symmetry, subtle shadows, completely blank unmarked surfaces, plain featureless base with no labels, no text, no letters, no numbers, no logos, no watermarks, no branding'",
+    "tokens_in": 689,
+    "tokens_out": 683
+  },
+  {
+    "id": "cmp_080",
+    "verdict": "RETRY",
+    "problems": [
+      "At least one small human figure (dark silhouette) is visible standing near the tables in the mid-ground center of the image, violating the 'no people, no faces' constraint",
+      "Possible second figure adjacent to the first near the center-right tables"
+    ],
+    "fix": "Regenerate the same sunlit glass atrium with vertical green walls, warm oak furniture, and glass ceiling, but explicitly empty: add 'completely unoccupied interior, no people, no human figures, no silhouettes, no mannequins, empty lounge area' to the prompt and keep all other scene elements unchanged.",
+    "tokens_in": 695,
+    "tokens_out": 768
+  },
+  {
+    "id": "cmp_081",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 690,
+    "tokens_out": 655
+  },
+  {
+    "id": "cmp_082",
+    "verdict": "RETRY",
+    "problems": [
+      "Readable text and numbers are visible on the dashboard screen: a year-like label in the top-left corner, small header labels across the top, a numeric figure in the top-right, and numeric axis tick labels along the bottom edge \u2014 this violates the 'no readable text, no letters, no numbers' constraint",
+      "Palette is dominated by a saturated orange glow rather than the required neutral palette; the screen and its light spill overwhelm the neutral gray/wood tones"
+    ],
+    "fix": "Regenerate the minimalist 3D architectural desk scene keeping the glowing dashboard monitor, but specify: 'screen displays only abstract glowing geometric chart shapes and blurred, illegible placeholder marks \u2014 no letters, no digits, no axis labels, no legible characters of any kind'; restrict the palette to neutral grays, warm whites, and soft wood tones with at most a faint single-hue accent glow, soft studio rim light.",
+    "tokens_in": 694,
+    "tokens_out": 964
+  },
+  {
+    "id": "cmp_084",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 313
+  },
+  {
+    "id": "cmp_085",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 697,
+    "tokens_out": 388
+  },
+  {
+    "id": "cmp_086",
+    "verdict": "RETRY",
+    "problems": [
+      "Main subject missing: no robotic shuttles are visible anywhere in the aisle \u2014 the racks and floor are completely empty of automated vehicles",
+      "Image reads as a generic empty warehouse aisle, failing the 'must show modern automated warehouse aisle' requirement since no automation equipment appears"
+    ],
+    "fix": "Regenerate with the shuttles explicitly foregrounded: 'symmetrical white robotic shuttle vehicles with glowing blue status lights gliding on rails along both sides of a clean concrete warehouse aisle, one shuttle prominent in the center foreground and others receding into the distance, bright diffused light, editorial corporate photography, clean composition, natural lighting. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 695,
+    "tokens_out": 715
+  },
+  {
+    "id": "cmp_088",
+    "verdict": "RETRY",
+    "problems": [
+      "Readable text/letters visible on the keypad buttons (an 'OK' label and other character markings are legible), violating the no-text/no-letters constraint",
+      "Lighting is low-key/dark and moody instead of the specified high-key minimalist commercial style",
+      "Device body reads as glossy dark plastic rather than brushed matte titanium"
+    ],
+    "fix": "Regenerate with: 'brushed matte titanium payment terminal with completely blank, unmarked keypad buttons (no letters, no numbers, no symbols on any key), resting on slate stone, bright high-key minimalist commercial photography, soft even lighting with gentle rim light, light airy background, crisp depth of field. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 692,
+    "tokens_out": 616
+  },
+  {
+    "id": "cmp_091",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 690,
+    "tokens_out": 829
+  },
+  {
+    "id": "cmp_092",
+    "verdict": "RETRY",
+    "problems": [
+      "Readable text and letters are visible on the monitor screen (a title-like string in the top-left corner, several menu/list lines along the left edge, and small text on the right side), violating the no-text/no-letters constraint",
+      "The screen shows an abstract orange wave wallpaper instead of the required glowing geometric charts / executive financial dashboard",
+      "The palette is dominated by saturated orange, violating the required neutral palette"
+    ],
+    "fix": "Regenerate with the monitor displaying a minimalist abstract financial dashboard of glowing geometric bar and line charts rendered as pure shapes with no text, labels, numbers, or UI strings; keep the desk scene but shift the palette to neutral grays, whites, and soft wood tones with soft studio rim light.",
+    "tokens_in": 694,
+    "tokens_out": 552
+  },
+  {
+    "id": "cmp_094",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 282
+  },
+  {
+    "id": "cmp_095",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 697,
+    "tokens_out": 472
+  },
+  {
+    "id": "cmp_097",
+    "verdict": "RETRY",
+    "problems": [
+      "Small light-colored logo/text-like mark visible on the laptop deck just below the keyboard (forbidden branding)",
+      "Keyboard keys show faint letter-like legends, risking readable letters at higher resolution"
+    ],
+    "fix": "Regenerate with a fully unbranded laptop: blank keycaps with no legends (or a seamless blank keyboard), plain matte chassis with no logos, badges, or text anywhere, and keep the blank dark screen. Retain the warm brass desk lamp, potted plant, wooden desk, and neutral minimalist studio wall.",
+    "tokens_in": 695,
+    "tokens_out": 1497
+  },
+  {
+    "id": "cmp_098",
+    "verdict": "RETRY",
+    "problems": [
+      "Keypad buttons contain readable characters: visible digits and letter clusters (e.g., number rows and ABC/DEF-style labels) on the keys, violating the no-text/no-letters/no-numbers constraint",
+      "Orange/yellow key cluster includes small glyph/text-like markings that read as branding or labels",
+      "Style mismatch: image is low-key/dark moody lighting instead of the requested high-key minimalist look, and the body is matte black rather than brushed titanium"
+    ],
+    "fix": "Regenerate the payment terminal with a completely blank keypad: smooth unmarked keys with no digits, letters, symbols, or icons, and a blank dark screen. Render the body in brushed titanium with soft high-key studio lighting, soft rim light, resting on slate stone, shallow crisp depth of field, no people, no logos, no watermarks.",
+    "tokens_in": 692,
+    "tokens_out": 743
+  },
+  {
+    "id": "cmp_100",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 313
+  }
+]

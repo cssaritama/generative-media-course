@@ -1,8 +1,8 @@
 # Enterprise Multimodal Media Factory
 
-**Track:** Standard (22-point rubric) · **Live Run ID:** `cap-live-20261221-220833` · **License:** [MIT](LICENSE)  
-**Infrastructure:** Nebius AI Cloud (Serverless Spot H100 GPUs & S3-compatible Object Storage) · Nebius Token Factory (`google/gemma-3-27b-it`)  
-**Total Live Run Cost:** **`$2.5685 USD`** (`$0.00` out-of-pocket, promotional credits only; `0` idle GPUs left running)
+**Track:** Standard (22-point rubric) · **Live Runs:** `cap-live-20261221-220833` (v1) + `cap-v2-retry-20261225-205824` (v2 closed-loop) · **License:** [MIT](LICENSE)  
+**Infrastructure:** Nebius AI Cloud (Serverless Spot H100 GPUs & S3-compatible Object Storage) · Nebius Token Factory (`google/gemma-3-27b-it` v1 → failover `zai-org/GLM-5.3-Flash` v2)  
+**Combined Live Run Cost:** **`$2.8427 USD`** (`$2.5685` v1 + `$0.2742` v2 retry · `$0.00` out-of-pocket, `0` idle GPUs left running)
 
 Production multimodal pipeline built for [DataTalks.Club's Production AI Agents for Generative Media](https://github.com/DataTalksClub/production-ai-agents-for-media-generation) (Cohort 2026). It converts 100 structured B2B campaign briefs (`data/campaigns_100.csv`) into governed 3-modality media bundles—keyframe PNG, spoken voiceover WAV, and 5-second motion MP4—enforcing SHA-256 checkpoint resume, automated vision quality gating, `p95` latency and unit-cost telemetry, and an honest SLO release decision.
 
@@ -25,9 +25,11 @@ Production multimodal pipeline built for [DataTalks.Club's Production AI Agents 
 | **Audio** | `hexgrad/Kokoro-82M` (Apache-2.0) | `100` WAVs | `0.064s` | `0.119s` | `$0.1443` | **`$0.00144`** / wav |
 | **Video (warm Endpoint)** | `Wan-AI/Wan2.2-I2V-A14B-Diffusers` (Apache-2.0, `vllm/vllm-omni:v0.24.0`) | `10` MP4s | `64.39s` | `66.33s` | `$0.8696` | **`$0.0870`** / clip |
 | **Video (incl. failed 100Gi Job)** | `vid-s01` (`santa-worker:v0.1.0`, `disk=100Gi`) | — | — | — | `$1.6490` | `$0.1649` / clip |
-| **Total Run** | — | **210 assets** | — | — | **`$2.5685`** | — |
+| **Total Run (v1)** | — | **210 assets** | — | — | **`$2.5685`** | — |
+| **v2 Closed-Loop Retry** | `Sana 1.6B` + `GLM-5.3-Flash` (64 retried) | `64` PNGs + `64` audits | `0.744s` | `0.764s` | **`$0.2742`** | **`$0.01666`** blended/accepted |
+| **Combined (v1 + v2)** | — | **274 assets** | — | — | **`$2.8427`** | — |
 
-> **SLO Decision: `NO-GO` (`5/6 PASS`)** — Infrastructure latency, unit cost, and Spot interrupt/resume reliability all passed; the vision judge held the release gate at `36%` first-pass acceptance (`>= 90%` required) after catching real brand-safety and prompt-alignment defects. Full scorecard in [`evidence/slo_report.json`](evidence/slo_report.json) and [`evidence/dashboard.html`](evidence/dashboard.html).
+> **SLO Decision: `NO-GO` (`5/6 PASS` in both v1 and v2)** — Infrastructure latency, blended unit cost (`$0.01666` vs `≤ $0.025`), and Spot interrupt/resume reliability all passed. The closed-loop v2 retry lifted acceptance from **`36%` (Gemma v1) / `55%` (GLM v1)** to **`63%` replaced (`73%` best-of-2)**, reaching **`85%` (`68/80`) across non-UI sectors**, while honestly holding `NO-GO` due to diffusion limits in `Digital Payments` (`0/10`) and `Financial Analytics` (`0–5/10`). Interactive demo: [`evidence/dashboard.html`](evidence/dashboard.html) · Full scorecards: [`evidence/slo_report.json`](evidence/slo_report.json), [`evidence/summary_v2.json`](evidence/summary_v2.json).
 
 ---
 
@@ -54,12 +56,26 @@ Judge verdict: **`PASS`** (`problems: []`, `tokens_in: 406`, `tokens_out: 16`) �
 - Voiceover WAV: [`evidence/samples/cmp_029.wav`](evidence/samples/cmp_029.wav) (475,244 bytes)
 - Motion Clip MP4: [`evidence/samples/cmp_029.mp4`](evidence/samples/cmp_029.mp4) (1,399,646 bytes)
 
-### Judge-Rejected Samples (`RETRY`)
+### Visual Proof: Judge-Rejected (`v1`) vs Regenerated (`v2`)
 
-| `cmp_007` — Forbidden Logo Caught | `cmp_002` — Borderline Chart Axis Ticks |
-| :---: | :---: |
-| ![cmp_007 rejected](evidence/samples/cmp_007_rejected.png) | ![cmp_002 rejected](evidence/samples/cmp_002_rejected.png) |
-| Judge caught a real Apple logo centered on the laptop lid (forbidden under unbranded B2B rules). | Judge flagged *"readable x-axis labels (numbers)"* — visually faint/unreadable smudges; highlights why human golden-set calibration matters. |
+| Case | `v1` Rejected | `v2` Regenerated | Outcome |
+| :--- | :---: | :---: | :--- |
+| **`cmp_007`** (AI Dev Tools) | ![cmp_007 v1](evidence/samples/cmp_007_rejected.png) | ![cmp_007 v2](evidence/samples/cmp_007_v2.png) | **`RETRY` → `PASS`** — Apple logo eliminated (both Gemma & GLM caught v1; GLM approved v2). |
+| **`cmp_005`** (Biotech & Health) | ![cmp_005 v1](evidence/samples/cmp_005_v1.png) | ![cmp_005 v2](evidence/samples/cmp_005_v2.png) | **`RETRY` → `PASS`** — Vases replaced by cylindrical borosilicate lab vials (`0/10` → `8/10` sector). |
+| **`cmp_004`** (Cybersecurity) | ![cmp_004 v1](evidence/samples/cmp_004_v1.png) | ![cmp_004 v2](evidence/samples/cmp_004_v2.png) | **`PASS`** — Truss tunnel upgraded to glowing hexagonal shield (`10/10` sector). |
+| **`cmp_008`** (Digital Payments) | ![cmp_008 v1](evidence/samples/cmp_008_v1.png) | ![cmp_008 v2](evidence/samples/cmp_008_v2.png) | **`RETRY` → `RETRY`** — Terminal silhouette fixed, keypad symbols still garbled (diffusion limit). |
+| **`cmp_002`** (Financial Analytics) | ![cmp_002 v1](evidence/samples/cmp_002_rejected.png) | ![cmp_002 v2](evidence/samples/cmp_002_v2.png) | **`RETRY`** — Faint screen text/numerals persist despite `"zero numbers"` prompt (needs overlay). |
+
+---
+
+## Closed-Loop v2 Retry & Judge-Failover Experiment (`cap-v2-retry-20261225-205824`)
+
+Between **21 and 25 Dec 2026**, Nebius Token Factory retired `google/gemma-3-27b-it` (`HTTP 404`). To maintain strict A/B validity with zero judge drift, the pipeline failed over to **`zai-org/GLM-5.3-Flash`** and scored **all `100` v1 images AND all `64` v2 retried images** (`0` unparseable, `0` active GPUs after completion; [`evidence/summary_v2.json`](evidence/summary_v2.json), [`evidence/judge_v1_glm.json`](evidence/judge_v1_glm.json), [`evidence/judge_v2_glm.json`](evidence/judge_v2_glm.json)).
+
+- **Inter-judge agreement (`100/100` v1 PNGs):** **`73.0%`** (`both_pass=32`, `both_retry=41`, `gemma_only=4`, `glm_only=23` — Gemma 3 was stricter on abstract cues).
+- **Lift on the `64` retried items (same judge `GLM-5.3-Flash`):** **`23/64` (`35.9%`) → `31/64` (`48.4%`) = `+12.5 pp`**.
+- **Portfolio acceptance (`100` briefs):** `v1` Gemma `36%` / `v1` GLM `55%` → **`63%` replaced (`73%` best-of-2)**; **`85.0%` (`68/80`)** across the 8 non-UI sectors.
+- **Incremental v2 cost:** **`$0.2742 USD`** (`$0.2570` Spot H100 `aijob-e00kt0ew44j8pmsw86` + `$0.0172` GLM judge). Blended cost per accepted image dropped to **`$0.01666`** (SLO `≤ $0.025` **PASS**).
 
 ---
 

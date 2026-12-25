@@ -1,0 +1,960 @@
+[
+  {
+    "id": "cmp_001",
+    "verdict": "RETRY",
+    "problems": [
+      "Small white label/display panel on the right server node contains tiny dark marks resembling letters/numbers (pseudo-text)",
+      "Small yellow-green glyph-like marks on the central glass node read as miniature text/LED characters",
+      "Brief forbids all text, letters, and numbers \u2014 these panel markings violate that constraint even though the main subject (isometric glass server cluster) is clearly visible"
+    ],
+    "fix": "Regenerate with: 'clean isometric glass server nodes with soft cyan light on a glowing platform, editorial corporate photography, clean composition, natural lighting; all panels completely blank and unlabeled \u2014 no text, no letters, no numbers, no displays, no LED readouts, no labels, no stickers, no logos, no watermarks, no people; surfaces featureless except vents and glowing light strips'",
+    "tokens_in": 690,
+    "tokens_out": 1345
+  },
+  {
+    "id": "cmp_002",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 694,
+    "tokens_out": 676
+  },
+  {
+    "id": "cmp_003",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 693,
+    "tokens_out": 1191
+  },
+  {
+    "id": "cmp_004",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 427
+  },
+  {
+    "id": "cmp_005",
+    "verdict": "RETRY",
+    "problems": [
+      "Must-show subject missing: image shows wide cylindrical tumblers/vases, not precision laboratory glass vials (no narrow vial shapes, no rims/lip detail typical of lab glass)",
+      "Off-brief prop: dried flowers/branches in the right-hand vessel contradict the laboratory glass context",
+      "Vessels read as drinkware/decor rather than scientific glassware"
+    ],
+    "fix": "Replace scene with: 'A row of precision laboratory borosilicate glass vials, narrow cylindrical tubes with slightly flared rims, standing upright on white marble, soft emerald refraction through the glass, contemporary Scandinavian design studio aesthetic, calm diffused lighting, no plants, no flowers, no people, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 697,
+    "tokens_out": 565
+  },
+  {
+    "id": "cmp_006",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 462
+  },
+  {
+    "id": "cmp_007",
+    "verdict": "RETRY",
+    "problems": [
+      "Apple logo clearly visible on the laptop lid \u2014 logos are explicitly forbidden",
+      "Laptop is a recognizable branded MacBook design, making the brand identifiable"
+    ],
+    "fix": "Regenerate with a generic unbranded laptop: 'sleek matte gray laptop with completely blank lid, no logo, no brand marks, no Apple logo, blank keyboard keys without visible lettering, warm glowing desk lamp, quiet modern architectural studio, minimalist 3D architectural render, soft studio rim light, neutral palette. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 695,
+    "tokens_out": 848
+  },
+  {
+    "id": "cmp_008",
+    "verdict": "RETRY",
+    "problems": [
+      "Must-show subject missing: image shows an abstract faceted polyhedron, not a minimalist matte metal payment terminal",
+      "Lighting mismatch: brief requires high-key minimalist commercial photography, but image is low-key with a dark background",
+      "Material mismatch: object appears polished/reflective rather than brushed matte titanium"
+    ],
+    "fix": "Minimalist matte brushed titanium payment terminal, a sleek rounded rectangular card-reader device with a blank unmarked screen, resting on slate stone, soft rim light, high-key bright white studio background, crisp shallow depth of field, commercial product photography. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.",
+    "tokens_in": 692,
+    "tokens_out": 561
+  },
+  {
+    "id": "cmp_009",
+    "verdict": "RETRY",
+    "problems": [
+      "Readable text/lettering visible on the robot arm segment near the elbow and on the base plate, resembling brand markings/logos, violating the no-text/no-letters/no-logos rule",
+      "Required brushed aluminum frame is missing; the arm sits on a dark base plate against a plain gray backdrop",
+      "Composition is asymmetric (arm weighted to the right), not the balanced symmetry specified in the brief"
+    ],
+    "fix": "Regenerate with: 'clean white articulated industrial robotic assembly arm mounted over a brushed aluminum frame, centered balanced symmetry, cinematic modern product photography, subtle shadows, plain unmarked surfaces \u2014 absolutely no text, no letters, no numbers, no decals, no logos, no branding, no watermarks anywhere on the robot or background, no people, no faces.'",
+    "tokens_in": 689,
+    "tokens_out": 569
+  },
+  {
+    "id": "cmp_010",
+    "verdict": "RETRY",
+    "problems": [
+      "Must-show element missing: no modern glass atrium with indoor forest \u2014 greenery is limited to wall-mounted moss panels; there are no trees, planted beds, or a large glazed atrium volume",
+      "Glass is only a minor door/window on the left, not a defining atrium feature"
+    ],
+    "fix": "Regenerate with: 'sunlit modern glass atrium inside a sustainable headquarters, floor-to-ceiling glass walls and glass skylight, indoor forest of small trees and lush planted greenery filling the atrium floor, vertical green moss walls and warm oak slat ceiling, contemporary Scandinavian design studio aesthetic, matte textures, calm natural lighting. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 695,
+    "tokens_out": 1687
+  },
+  {
+    "id": "cmp_011",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 690,
+    "tokens_out": 951
+  },
+  {
+    "id": "cmp_012",
+    "verdict": "RETRY",
+    "problems": [
+      "The right chart panel contains a line of letter-like text (garbled title) across its top edge, violating the 'no text, no letters' rule",
+      "Both bar charts show axis tick marks and small label-like marks resembling numbers/letters along the axes and beneath the bars",
+      "Faint text-like caption rows appear under the chart plots, which read as pseudo-typography at campaign scale"
+    ],
+    "fix": "Regenerate with: 'minimalist 3D architectural render of an executive desk with a large wall-mounted dashboard of abstract glowing geometric bar charts, charts must be pure solid bars with completely blank axes, no tick marks, no labels, no titles, no captions, no typography of any kind anywhere in the image, soft studio rim light, neutral palette, no people, no faces, no logos, no watermarks.'",
+    "tokens_in": 694,
+    "tokens_out": 762
+  },
+  {
+    "id": "cmp_013",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 693,
+    "tokens_out": 261
+  },
+  {
+    "id": "cmp_014",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 1173
+  },
+  {
+    "id": "cmp_015",
+    "verdict": "RETRY",
+    "problems": [
+      "Must-show element missing: no precision laboratory glass vials appear; the image shows decorative household vases (round emerald vase, bulb vase, small tumbler) instead of cylindrical lab vials",
+      "Bulb vase contains branches/twigs, adding a floral-decor element inconsistent with the laboratory-glassware brief"
+    ],
+    "fix": "Regenerate with: 'A row of precision laboratory glass vials \u2014 slim cylindrical borosilicate test tubes with rounded bottoms and slightly flared rims \u2014 standing upright on white marble, soft emerald light refracting through the clear glass, contemporary Scandinavian design studio still life, matte textures, calm diffused lighting. No plants, no branches, no flowers, no decorative vases, no people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 697,
+    "tokens_out": 551
+  },
+  {
+    "id": "cmp_016",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 726
+  },
+  {
+    "id": "cmp_017",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 429
+  },
+  {
+    "id": "cmp_018",
+    "verdict": "RETRY",
+    "problems": [
+      "Main subject mismatch: the image shows an abstract faceted geometric polyhedron, not the required minimalist matte metal payment terminal \u2014 no terminal body, screen, keypad, or card-reader form factor is visible",
+      "Lighting mismatch: brief specifies high-key minimalist commercial photography, but the render is low-key with a dark navy background and heavy shadows",
+      "Object reads as decorative sculpture rather than a recognizable product"
+    ],
+    "fix": "Regenerate with: 'minimalist matte brushed titanium payment terminal, slim rounded-rectangle body with blank dark screen, subtle unmarked keypad grid and contactless tap zone, resting on slate stone, soft rim light, high-key light gray seamless studio background, commercial product photography, crisp depth of field. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.' Emphasize the terminal device silhouette over abstract geometry and switch to a bright high-key set.",
+    "tokens_in": 692,
+    "tokens_out": 732
+  },
+  {
+    "id": "cmp_019",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 689,
+    "tokens_out": 657
+  },
+  {
+    "id": "cmp_020",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 661
+  },
+  {
+    "id": "cmp_021",
+    "verdict": "RETRY",
+    "problems": [
+      "Small glyph-like white marks on the server blades (middle and right racks) resemble tiny letters/numbers, violating the no-text/no-numbers constraint",
+      "Some blade details read as pseudo-labels/decals rather than plain abstract components"
+    ],
+    "fix": "Regenerate with: 'clean isometric glass server nodes with soft cyan light, abstract unmarked hardware, completely blank surfaces, plain glowing indicator dots and bars only, no labels, no decals, no glyphs, no text, no letters, no numbers, no logos, no watermarks, editorial corporate photography, clean composition, natural lighting'",
+    "tokens_in": 690,
+    "tokens_out": 1545
+  },
+  {
+    "id": "cmp_022",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 694,
+    "tokens_out": 1123
+  },
+  {
+    "id": "cmp_023",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 693,
+    "tokens_out": 350
+  },
+  {
+    "id": "cmp_024",
+    "verdict": "RETRY",
+    "problems": [
+      "Required subject missing: no abstract shield element is visible; the image renders only the lattice vault environment/interior, so the zero-trust network shield (the main subject) is not clearly depicted",
+      "Composition reads as an empty architectural space rather than a product-style shot with a focal shield object"
+    ],
+    "fix": "Regenerate with the shield as the central focal object, e.g.: 'a glowing translucent cobalt shield formed from a triangular geometric lattice, floating centered in a dark studio, cinematic modern product photography, balanced symmetry, subtle shadows and reflections on a dark floor, no people, no faces, no text, no letters, no numbers, no logos, no watermarks'",
+    "tokens_in": 691,
+    "tokens_out": 655
+  },
+  {
+    "id": "cmp_025",
+    "verdict": "RETRY",
+    "problems": [
+      "Required subject 'precision laboratory glass vials' is missing: the image shows decorative teardrop vases/carafes and bud vases, not laboratory vials",
+      "Vessel shapes (broad-bellied flasks with narrow necks) read as home decor rather than precision lab glassware",
+      "Dark green wall panel and plant foliage deviate from the calm, all-light Scandinavian studio aesthetic described in the brief"
+    ],
+    "fix": "Regenerate with: 'row of small precision laboratory glass vials, thin-walled cylindrical borosilicate test tubes with rounded bottoms and slightly flared rims, some filled with clear emerald-green liquid, standing upright and clustered on a white marble surface, soft emerald light refraction through the glass, bright minimal Scandinavian studio background in white and pale grey, calm diffused lighting, matte textures, no graduation marks, no labels, no text, no people, no logos'",
+    "tokens_in": 697,
+    "tokens_out": 629
+  },
+  {
+    "id": "cmp_026",
+    "verdict": "RETRY",
+    "problems": [
+      "Small text-like markings/decals are visible on the sides of the foreground robotic shuttles (both left and right units), which read as lettering/labels and violate the no-text/no-letters requirement",
+      "The dark dash-like marks on the shuttle bodies could be interpreted as logos or labels even if not fully legible"
+    ],
+    "fix": "Regenerate keeping the same composition but add: 'plain unmarked white shuttle bodies, completely blank smooth surfaces, no labels, no decals, no lettering, no markings, no logos on any machine or surface'. Keep the rest of the scene prompt unchanged (symmetrical shuttles, warehouse aisle, bright diffused light, no people).",
+    "tokens_in": 695,
+    "tokens_out": 1094
+  },
+  {
+    "id": "cmp_027",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 397
+  },
+  {
+    "id": "cmp_028",
+    "verdict": "RETRY",
+    "problems": [
+      "Required subject missing: image shows an abstract twisted metal ring/torus, not a payment terminal (no terminal body, screen, keypad, or card-slot form factor)",
+      "Object finish is polished/highly reflective rather than the required matte metal",
+      "Lighting is low-key with a dark background, contradicting the specified high-key minimalist look"
+    ],
+    "fix": "Regenerate with: 'minimalist matte brushed titanium payment terminal, compact rectangular device with blank unmarked screen and blank keypad, no visible text or symbols, resting on slate stone, soft rim light, high-key bright minimalist commercial photography, crisp depth of field. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.' Emphasize 'payment terminal device' as the subject and 'matte, non-reflective finish' to avoid another abstract ring.",
+    "tokens_in": 692,
+    "tokens_out": 622
+  },
+  {
+    "id": "cmp_029",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 689,
+    "tokens_out": 244
+  },
+  {
+    "id": "cmp_030",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 612
+  },
+  {
+    "id": "cmp_031",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 690,
+    "tokens_out": 609
+  },
+  {
+    "id": "cmp_032",
+    "verdict": "RETRY",
+    "problems": [
+      "Left screen shows readable text-like elements: header lines, axis labels, and legend text near the line chart",
+      "Right screen displays numeric y-axis values along its right edge",
+      "Small tick labels/numerals appear along chart axes on both panels, violating the no-text/no-numbers constraint"
+    ],
+    "fix": "Regenerate with: 'minimalist 3D architectural desk, two glowing abstract data-visualization panels showing only pure geometric line and bar charts with completely blank axes, no labels, no numerals, no tick marks, no legends, no text of any kind, soft studio rim light, neutral palette, no people, no logos, no watermarks' \u2014 emphasize 'charts must be purely graphical shapes with empty axis lines'.",
+    "tokens_in": 694,
+    "tokens_out": 598
+  },
+  {
+    "id": "cmp_033",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 693,
+    "tokens_out": 628
+  },
+  {
+    "id": "cmp_034",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 517
+  },
+  {
+    "id": "cmp_035",
+    "verdict": "RETRY",
+    "problems": [
+      "Required subject missing: image shows wide cylindrical tumblers/bowls, not precision laboratory glass vials \u2014 no narrow vial shapes, thin walls, or vial rims are present",
+      "Vessel proportions are too large and open-topped to read as laboratory glassware"
+    ],
+    "fix": "Regenerate with: 'precision laboratory glass vials, small narrow cylindrical borosilicate glass tubes with thin walls and slightly rolled rims, several vials of varying heights standing upright on white marble, soft emerald refraction through clear glass, contemporary Scandinavian design studio aesthetic, matte textures, calm diffused lighting. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.' Emphasize 'narrow vial shape, small diameter, laboratory glassware' to avoid tumblers or bowls.",
+    "tokens_in": 697,
+    "tokens_out": 529
+  },
+  {
+    "id": "cmp_036",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 576
+  },
+  {
+    "id": "cmp_037",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 391
+  },
+  {
+    "id": "cmp_038",
+    "verdict": "RETRY",
+    "problems": [
+      "Must-show element missing: the object is an abstract folded polyhedron, not a recognizable minimalist matte metal payment terminal",
+      "Lighting mismatch: scene is low-key with a dark moody background, not the high-key minimalist look specified in the brief",
+      "Surface finish mismatch: object appears polished/reflective rather than matte brushed titanium"
+    ],
+    "fix": "A minimalist matte brushed titanium payment terminal \u2014 a sleek low-profile rectangular card-reader device with a smooth blank face and unmarked keypad, no screen text \u2014 resting on a slate stone slab, soft rim light, bright high-key minimalist commercial photography with a light airy background and crisp depth of field. No people, no faces, no readable text, no letters, no numbers, no logos, no watermarks.",
+    "tokens_in": 692,
+    "tokens_out": 616
+  },
+  {
+    "id": "cmp_039",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 689,
+    "tokens_out": 482
+  },
+  {
+    "id": "cmp_040",
+    "verdict": "RETRY",
+    "problems": [
+      "A person is clearly visible seated at a desk in the center-left of the image, violating the 'no people, no faces' requirement"
+    ],
+    "fix": "Regenerate with explicit emptiness constraints: 'empty office interior, completely unoccupied, no people, no humans, no figures, no silhouettes, vacant workspace' added to the prompt, and add 'people, person, human, figure, silhouette, worker' to the negative prompt. Keep the existing description: sunlit sustainable headquarters interior, vertical green moss walls, warm oak furniture, modern glass atrium with indoor forest, Scandinavian design aesthetic, matte textures, calm lighting, no text, no logos, no watermarks.",
+    "tokens_in": 695,
+    "tokens_out": 396
+  },
+  {
+    "id": "cmp_041",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 690,
+    "tokens_out": 302
+  },
+  {
+    "id": "cmp_042",
+    "verdict": "RETRY",
+    "problems": [
+      "The large chart panel contains small readable text-like labels along the left edge (y-axis labels) and bottom edge (x-axis tick labels), violating the 'no text, no letters, no numbers' constraint",
+      "Axis lines and tick marks make the chart read as a labeled data plot rather than an abstract glowing geometric graphic"
+    ],
+    "fix": "Regenerate the chart as a fully abstract, axis-free graphic: glowing multicolor line curves on a plain backlit panel with no axes, no gridline labels, no tick marks, no text, no numbers, no letters. Keep the minimalist desk, soft studio rim light, and neutral palette unchanged.",
+    "tokens_in": 694,
+    "tokens_out": 786
+  },
+  {
+    "id": "cmp_043",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 693,
+    "tokens_out": 429
+  },
+  {
+    "id": "cmp_044",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 552
+  },
+  {
+    "id": "cmp_045",
+    "verdict": "RETRY",
+    "problems": [
+      "Main subject mismatch: the image shows two rounded, bulbous glass bowls/pitchers with pouring spouts, not precision laboratory glass vials \u2014 no cylindrical vial shapes, narrow necks, or lab-glassware forms are present",
+      "The vessels read as decorative tableware rather than laboratory glassware, failing the 'must show' requirement"
+    ],
+    "fix": "Regenerate with: 'several tall cylindrical precision laboratory glass vials made of clear borosilicate glass, thin walls, narrow open tops, some filled with emerald green liquid, soft emerald refraction, standing on white marble surface, contemporary Scandinavian design studio aesthetic, matte textures, calm soft lighting, no people, no faces, no text, no letters, no numbers, no logos, no watermarks, no measurement markings'",
+    "tokens_in": 697,
+    "tokens_out": 556
+  },
+  {
+    "id": "cmp_046",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 375
+  },
+  {
+    "id": "cmp_047",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 283
+  },
+  {
+    "id": "cmp_048",
+    "verdict": "RETRY",
+    "problems": [
+      "Main subject is an abstract faceted polyhedron, not a recognizable payment terminal \u2014 no screen, keypad, card slot, or terminal form factor is visible, so the 'must show' requirement fails",
+      "Object surface reads as glossy/polished rather than the matte metal finish specified in the brief"
+    ],
+    "fix": "Rewrite prompt: 'Minimalist matte brushed titanium payment terminal with a blank dark screen and unmarked keypad, resting on slate stone, soft rim light, high-key minimalist commercial photography, crisp depth of field. No people, no faces, no readable text, no letters, no numbers, no logos, no watermarks, no branding.' Explicitly describe the terminal silhouette (flat rectangular body, angled screen face, keypad grid) so the model renders a device rather than an abstract geometric shape, and specify 'matte, non-reflective finish' to avoid the glossy look.",
+    "tokens_in": 692,
+    "tokens_out": 571
+  },
+  {
+    "id": "cmp_049",
+    "verdict": "RETRY",
+    "problems": [
+      "Small yellow circular manufacturer logo visible on the upper arm joint",
+      "Small model designation text/characters (e.g., 'M-10iA'-style marking) readable on the base plate",
+      "Base/frame renders dark black rather than the brushed aluminum specified in the brief"
+    ],
+    "fix": "Regenerate with: 'clean white articulated industrial robotic arm with completely unmarked smooth surfaces, no decals, no badges, no emblems, blank base plate with no model numbers or engravings, mounted on a brushed aluminum frame, cinematic modern product photography, balanced symmetry, subtle shadows. No people, no faces, no text, no letters, no numbers, no logos, no watermarks, no branding of any kind.'",
+    "tokens_in": 689,
+    "tokens_out": 692
+  },
+  {
+    "id": "cmp_050",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 564
+  },
+  {
+    "id": "cmp_051",
+    "verdict": "RETRY",
+    "problems": [
+      "Small display panels on the server nodes contain digit-like glyphs (e.g., '888'-style numerals on the right node's screen and text-like markings near the top of the central tower), violating the no-numbers/no-letters rule",
+      "Render style reads as CGI product visualization rather than the requested editorial corporate photography look"
+    ],
+    "fix": "Regenerate with all screens and display panels removed or replaced with blank glowing strips and solid frosted glass surfaces. Add negative prompt: no text, no letters, no numbers, no digits, no screens with characters, no labels, no signage. Shift styling toward photorealistic editorial corporate photography with natural soft lighting and shallower depth of field.",
+    "tokens_in": 690,
+    "tokens_out": 975
+  },
+  {
+    "id": "cmp_052",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 694,
+    "tokens_out": 658
+  },
+  {
+    "id": "cmp_053",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 693,
+    "tokens_out": 429
+  },
+  {
+    "id": "cmp_054",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 427
+  },
+  {
+    "id": "cmp_055",
+    "verdict": "RETRY",
+    "problems": [
+      "Must-show subject missing: image shows wide cylindrical tumblers/vases, not precision laboratory glass vials (no narrow vial shapes, no rims/lip detail typical of lab glass)",
+      "Off-brief prop: dried flowers/branches in the right-hand vessel contradict the laboratory glass context",
+      "Vessels read as drinkware/decor rather than scientific glassware"
+    ],
+    "fix": "Replace scene with: 'A row of precision laboratory borosilicate glass vials, narrow cylindrical tubes with slightly flared rims, standing upright on white marble, soft emerald refraction through the glass, contemporary Scandinavian design studio aesthetic, calm diffused lighting, no plants, no flowers, no people, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 697,
+    "tokens_out": 565
+  },
+  {
+    "id": "cmp_056",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 444
+  },
+  {
+    "id": "cmp_057",
+    "verdict": "RETRY",
+    "problems": [
+      "Visible Apple logo on the laptop lid \u2014 logos are explicitly forbidden",
+      "Laptop is recognizable as a branded MacBook instead of a generic unbranded device",
+      "Keyboard keys are exposed and may render as lettered keys, risking a text/letters violation"
+    ],
+    "fix": "Regenerate with: 'sleek matte dark-gray generic laptop, completely blank lid with no logos or emblems, viewed from behind or with lid closed, keyboard hidden from view; warm desk lamp, small potted plant, minimalist 3D architectural render, soft studio rim light, neutral palette. No people, no faces, no text, no letters, no numbers, no logos, no brand marks, no watermarks.'",
+    "tokens_in": 695,
+    "tokens_out": 765
+  },
+  {
+    "id": "cmp_058",
+    "verdict": "RETRY",
+    "problems": [
+      "Required subject missing: the object is an abstract faceted polyhedron, not a payment terminal \u2014 no screen, keypad, card-reader slot, or terminal form factor is visible",
+      "Lighting contradicts the brief: the scene is low-key with a dark background instead of the specified high-key minimalist look",
+      "Material reads as polished/reflective chrome rather than matte brushed titanium"
+    ],
+    "fix": "Regenerate with: 'minimalist matte brushed titanium payment terminal, upright rectangular device with blank dark screen and subtle unmarked keypad grid, no text or symbols, resting on a slate stone slab, soft rim light, high-key bright seamless white-grey background, crisp shallow depth of field, commercial product photography. No people, no faces, no readable text, no letters, no numbers, no logos, no watermarks.' Emphasize 'payment terminal device' over 'geometric object' and add 'matte finish, diffuse reflections' to avoid the chrome polyhedron look.",
+    "tokens_in": 692,
+    "tokens_out": 737
+  },
+  {
+    "id": "cmp_059",
+    "verdict": "RETRY",
+    "problems": [
+      "Small text/lettering is visible on the arm: a dark label strip with characters on the upper arm segment near the elbow and additional markings on the base, violating the no-text/no-letters rule",
+      "The required brushed aluminum frame is missing; the arm sits on a dark platform against a plain gray studio backdrop",
+      "Composition is not symmetric as specified in the brief; the arm sweeps horizontally from right to left rather than a balanced centered arrangement"
+    ],
+    "fix": "Regenerate with: 'clean white articulated industrial robotic assembly arm mounted over a brushed aluminum frame, arm centered and mirrored for balanced symmetry, cinematic modern product photography, subtle soft shadows, plain unmarked white surfaces with no labels, no decals, no text, no letters, no numbers, no logos, no watermarks, no people'. Add negative prompt: 'text, letters, numbers, labels, stickers, logos, watermarks, people, faces'.",
+    "tokens_in": 689,
+    "tokens_out": 726
+  },
+  {
+    "id": "cmp_060",
+    "verdict": "RETRY",
+    "problems": [
+      "Must-show element 'modern glass atrium with indoor forest' is not clearly depicted: the space reads as a wood-lined lobby/corridor with only a small glass door on the left, not a glass atrium",
+      "Greenery appears as flat moss accent walls rather than an indoor forest with trees or large plantings",
+      "Minor risk: small objects on the right-hand shelf could render as book spines with illegible text at higher resolution"
+    ],
+    "fix": "Regenerate with: 'double-height modern glass atrium with floor-to-ceiling glass walls and glass roof, sunlight flooding in, indoor forest of tall trees and lush plantings filling the atrium floor, warm oak slat ceiling and wall panels, vertical green living walls, Scandinavian design studio aesthetic, matte textures, calm lighting. No people, no faces, no text, no letters, no numbers, no logos, no watermarks, no signage, no books.'",
+    "tokens_in": 695,
+    "tokens_out": 1246
+  },
+  {
+    "id": "cmp_061",
+    "verdict": "RETRY",
+    "problems": [
+      "Several glass node faces contain small white text-like markings/labels (e.g., left-center node and right-center node) that resemble letters or tiny printed labels, violating the no-text/no-letters constraint",
+      "These faint glyph-like artifacts are borderline readable and would fail strict brand-safety review"
+    ],
+    "fix": "Regenerate keeping the same isometric cyan glass cluster composition but add explicit exclusions: 'blank smooth glass surfaces, no labels, no stickers, no text-like markings, no glyphs, no engraved patterns on cube faces'. Emphasize 'pure reflective glass with only light refractions and glow, completely unmarked surfaces'.",
+    "tokens_in": 690,
+    "tokens_out": 1242
+  },
+  {
+    "id": "cmp_062",
+    "verdict": "RETRY",
+    "problems": [
+      "Readable title text visible at the top of the right chart panel (appears to spell out words like 'CITY')",
+      "Small text labels visible beneath both charts on the dashboard panel",
+      "Axis tick marks and possible numbers visible along the chart axes",
+      "Brief forbids all letters, numbers, and readable text, but the dashboard mockup includes a title line and label rows"
+    ],
+    "fix": "Regenerate the dashboard panel as purely abstract geometric bar/area charts with blank axes: add 'charts contain no titles, no axis labels, no tick numbers, no captions, no lettering of any kind \u2014 only unlabeled colored bar and line shapes on plain panels' to the prompt, and emphasize 'textless UI mockup, blurred/illegible-free abstract data visualization'.",
+    "tokens_in": 694,
+    "tokens_out": 621
+  },
+  {
+    "id": "cmp_063",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 693,
+    "tokens_out": 250
+  },
+  {
+    "id": "cmp_064",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 838
+  },
+  {
+    "id": "cmp_065",
+    "verdict": "RETRY",
+    "problems": [
+      "Required subject missing: image shows decorative glass vases (round vase, teardrop vase with branches, tumbler) instead of precision laboratory glass vials",
+      "No cylindrical vial shapes, rims, or lab-glassware forms visible anywhere in frame"
+    ],
+    "fix": "Regenerate with prompt: 'A cluster of precision laboratory glass vials \u2014 small cylindrical borosilicate tubes with rounded rims and thin necks, unmarked with no graduations \u2014 standing upright on white marble, soft emerald refraction through the glass, contemporary Scandinavian design studio aesthetic, matte textures, calm diffused lighting. No people, no faces, no text, no letters, no numbers, no logos, no watermarks, no plants or branches.'",
+    "tokens_in": 697,
+    "tokens_out": 513
+  },
+  {
+    "id": "cmp_066",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 509
+  },
+  {
+    "id": "cmp_067",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 469
+  },
+  {
+    "id": "cmp_068",
+    "verdict": "RETRY",
+    "problems": [
+      "Required main subject missing: the image shows an abstract faceted polyhedron, not a minimalist matte metal payment terminal",
+      "Lighting mismatch: brief calls for high-key minimalist photography but the image is low-key with a dark background and dramatic contrast",
+      "Object reads as decorative sculpture rather than a functional payment device"
+    ],
+    "fix": "Regenerate with: 'minimalist matte brushed-titanium payment terminal, rounded rectangular countertop card-reader device with blank unmarked face and subtle contactless symbol-free surface, resting on slate stone slab, soft rim light, high-key bright seamless light-gray studio background, commercial product photography, crisp depth of field. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.' Emphasize 'payment terminal device' as the primary subject and 'bright high-key background' to avoid the dark low-key rendering.",
+    "tokens_in": 692,
+    "tokens_out": 608
+  },
+  {
+    "id": "cmp_069",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 689,
+    "tokens_out": 679
+  },
+  {
+    "id": "cmp_070",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 785
+  },
+  {
+    "id": "cmp_071",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 690,
+    "tokens_out": 752
+  },
+  {
+    "id": "cmp_072",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 694,
+    "tokens_out": 861
+  },
+  {
+    "id": "cmp_073",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 693,
+    "tokens_out": 375
+  },
+  {
+    "id": "cmp_074",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 736
+  },
+  {
+    "id": "cmp_075",
+    "verdict": "RETRY",
+    "problems": [
+      "Must-show element missing: the image shows two rounded stemless tumblers/bowls, not precision laboratory glass vials \u2014 no narrow cylindrical vial form is present",
+      "Surface reads as plain light gray rather than clearly white marble, weakening the brief's material requirement"
+    ],
+    "fix": "Regenerate with: 'a row of small precision laboratory glass vials, narrow cylindrical borosilicate tubes with slightly flared rims, standing upright on a white marble surface with subtle veining, soft emerald green light refracting through the clear glass, contemporary Scandinavian design studio aesthetic, matte textures, calm diffused lighting, shallow depth of field. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.' Emphasize 'narrow cylindrical vials' and 'laboratory glassware' to avoid rounded tumbler shapes.",
+    "tokens_in": 697,
+    "tokens_out": 584
+  },
+  {
+    "id": "cmp_076",
+    "verdict": "RETRY",
+    "problems": [
+      "Environment does not read as a warehouse aisle: there are no storage racks, shelving, pallets, or totes \u2014 it looks like a futuristic transit corridor or train station",
+      "The vehicles resemble passenger pods/trains rather than warehouse robotic shuttles, weakening the 'automated warehouse' subject",
+      "Brief specifies 'concrete racks' but no rack structures are visible, only a polished floor and ceiling light strips"
+    ],
+    "fix": "Regenerate with: 'symmetrical robotic shuttle carts with flat cargo platforms gliding along tall industrial steel storage racks stacked with uniform boxes and pallets, modern automated warehouse aisle, polished concrete floor, bright diffused overhead lighting, editorial corporate photography, clean composition. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.'",
+    "tokens_in": 695,
+    "tokens_out": 1102
+  },
+  {
+    "id": "cmp_077",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 455
+  },
+  {
+    "id": "cmp_078",
+    "verdict": "RETRY",
+    "problems": [
+      "Main subject is an abstract polished disc/wedge shape, not the required minimalist matte metal payment terminal",
+      "Scene is low-key with a dark background, contradicting the brief's high-key minimalist lighting",
+      "Object surface is glossy/reflective rather than matte brushed titanium"
+    ],
+    "fix": "Regenerate with: 'minimalist matte brushed titanium payment terminal, rounded rectangular handheld device with blank screen and blank keypad, no markings, resting on slate stone, soft rim light, high-key bright white studio background, commercial product photography, crisp depth of field. No people, no faces, no text, no letters, no numbers, no logos, no watermarks, no engravings on device.'",
+    "tokens_in": 692,
+    "tokens_out": 553
+  },
+  {
+    "id": "cmp_079",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 689,
+    "tokens_out": 705
+  },
+  {
+    "id": "cmp_080",
+    "verdict": "RETRY",
+    "problems": [
+      "People visible: at least two human figures appear in the scene \u2014 one seated at a desk near the center-left and one seated on an office chair at center, violating the 'no people, no faces' constraint",
+      "The required glass atrium with indoor forest is present, but the forbidden content disqualifies the image"
+    ],
+    "fix": "Regenerate with explicit emptiness enforcement: 'sunlit sustainable headquarters interior, modern glass atrium with indoor forest, tall vertical green walls, warm oak wood, contemporary Scandinavian design studio aesthetic, matte textures, calm soft lighting, completely empty room, unoccupied workspace, no people, no humans, no silhouettes, no faces, no text, no letters, no numbers, no logos, no watermarks' \u2014 and add negative prompt: 'people, person, human, figure, crowd, worker, sitting, faces, text, letters, numbers, logos, watermark'.",
+    "tokens_in": 695,
+    "tokens_out": 565
+  },
+  {
+    "id": "cmp_081",
+    "verdict": "RETRY",
+    "problems": [
+      "Faint letter-like glyphs and pseudo-text markings are visible on the top face of the central glass cube",
+      "Several cube side faces contain text-like data-line patterns that read as letters/characters, violating the no-text/no-letters constraint"
+    ],
+    "fix": "Regenerate with: clean isometric glass server nodes with soft cyan light, smooth featureless glass surfaces containing only abstract glowing circuit-line patterns, strictly no text, no letters, no numbers, no glyphs, no labels, no markings, no engravings, editorial corporate photography, clean composition, natural lighting.",
+    "tokens_in": 690,
+    "tokens_out": 1578
+  },
+  {
+    "id": "cmp_082",
+    "verdict": "RETRY",
+    "problems": [
+      "Small text-like glyphs are visible on the dashboard: axis labels and tick marks along the line chart, a legend-like block at the top, and label rows under the bar chart \u2014 this violates the 'no text, no letters, no numbers' constraint",
+      "The scene is dominated by a strong orange/amber glow, deviating from the required neutral palette"
+    ],
+    "fix": "Regenerate keeping the same composition (minimalist desk, large backlit dashboard panel) but render the charts as pure abstract geometry: 'glowing geometric charts made of solid bars, smooth lines, and area fills only, no axis labels, no tick marks, no legends, no numbers, no glyph-like marks, blank chart margins'. Use a neutral white/gray studio rim light with soft warm accent only, preserving the clean 3D architectural render style.",
+    "tokens_in": 694,
+    "tokens_out": 1651
+  },
+  {
+    "id": "cmp_083",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 693,
+    "tokens_out": 200
+  },
+  {
+    "id": "cmp_084",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 374
+  },
+  {
+    "id": "cmp_085",
+    "verdict": "RETRY",
+    "problems": [
+      "Must-show subject missing: the image shows three decorative bulbous vases/bowls, not precision laboratory glass vials \u2014 no narrow cylindrical vial forms are present",
+      "Middle vessel contains marble-like veining rendered inside the glass, an artifact inconsistent with clear borosilicate lab glassware"
+    ],
+    "fix": "Regenerate with: 'a row of precision laboratory glass vials, narrow cylindrical borosilicate tubes with slightly flared rims, standing upright on a white marble surface, soft emerald green refraction glowing through the clear glass, contemporary Scandinavian design studio aesthetic, calm diffused lighting, matte textures, shallow depth of field. No people, no faces, no text, no letters, no numbers, no logos, no watermarks.' Emphasize 'small cylindrical vials' and 'laboratory glassware' over 'vessels' to avoid decorative vase shapes.",
+    "tokens_in": 697,
+    "tokens_out": 648
+  },
+  {
+    "id": "cmp_086",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 384
+  },
+  {
+    "id": "cmp_087",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 624
+  },
+  {
+    "id": "cmp_088",
+    "verdict": "RETRY",
+    "problems": [
+      "Main subject is an abstract geometric polyhedron, not the required minimalist matte metal payment terminal \u2014 the must-show element is missing",
+      "Object surface is highly polished/reflective with strong specular highlights, contradicting the 'matte metal' requirement",
+      "Scene is low-key with a dark background, not the specified high-key minimalist lighting"
+    ],
+    "fix": "Replace the abstract polyhedron with a sleek minimalist payment terminal: 'a compact rectangular brushed-titanium payment terminal with a blank dark screen and subtle keypad grid, matte finish, resting on a slate stone slab, soft rim light, bright high-key minimalist commercial studio photography, crisp depth of field. No people, no faces, no text, no letters, no numbers, no logos, no watermarks, no branding on the device.'",
+    "tokens_in": 692,
+    "tokens_out": 742
+  },
+  {
+    "id": "cmp_089",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 689,
+    "tokens_out": 397
+  },
+  {
+    "id": "cmp_090",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 732
+  },
+  {
+    "id": "cmp_091",
+    "verdict": "RETRY",
+    "problems": [
+      "A small white badge with a letter-like glyph ('H') is visible on the left edge of the frame, violating the no-letters/no-logos rule",
+      "Faint label-like markings and text-shaped details appear on the background server rack panels"
+    ],
+    "fix": "Regenerate the same isometric glass server-node cluster with soft cyan light, but add strict negatives: no letters, no numbers, no badges, no labels, no symbols, no icons, no markings or decals on any panel; keep surfaces as plain glass and metal with only abstract glowing LED dots, no people, no text anywhere.",
+    "tokens_in": 690,
+    "tokens_out": 978
+  },
+  {
+    "id": "cmp_092",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 694,
+    "tokens_out": 1554
+  },
+  {
+    "id": "cmp_093",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 693,
+    "tokens_out": 399
+  },
+  {
+    "id": "cmp_094",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 691,
+    "tokens_out": 401
+  },
+  {
+    "id": "cmp_095",
+    "verdict": "RETRY",
+    "problems": [
+      "Must-show subject not satisfied: the image shows four bulbous, rounded decorative glass vessels (vase/tumbler shapes), not precision laboratory glass vials",
+      "Laboratory vials require small cylindrical form with straight vertical walls and narrow diameter; none of the vessels match this morphology",
+      "No forbidden content detected (no people, faces, text, letters, logos, or watermarks) \u2014 those constraints pass"
+    ],
+    "fix": "Regenerate with explicit vial morphology: 'a row of small precision borosilicate laboratory glass vials, thin cylindrical tubes with straight vertical walls, narrow diameter, slightly flared rolled rims, standing upright on white marble, soft emerald green refraction through clear glass, contemporary Scandinavian design studio aesthetic, matte textures, calm diffused lighting, shallow depth of field. No people, no faces, no text, no letters, no numbers, no measurement markings, no labels, no logos, no watermarks.' Emphasize 'cylindrical test-tube shape' and 'tall thin proportions' to prevent the model from defaulting to rounded vase forms.",
+    "tokens_in": 697,
+    "tokens_out": 645
+  },
+  {
+    "id": "cmp_096",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 410
+  },
+  {
+    "id": "cmp_097",
+    "verdict": "RETRY",
+    "problems": [
+      "Small white text/letter-like glyphs are visible on the laptop's lower screen bezel (center of the screen area), violating the 'no text, no letters' requirement",
+      "The laptop screen is not clearly blank \u2014 the garbled markings read as pseudo-text and could be perceived as a logo or branding"
+    ],
+    "fix": "Regenerate with the laptop screen and bezel completely blank and uniform: 'sleek matte laptop with a fully blank dark screen and clean blank bezel, no text, no letters, no numbers, no logos, no keyboard markings, warm desk lamp, quiet modern architectural studio, minimalist 3D architectural render, soft studio rim light, neutral palette, no people, no faces, no watermarks.' Emphasize 'blank screen, blank bezel, no typography anywhere in frame.'",
+    "tokens_in": 695,
+    "tokens_out": 605
+  },
+  {
+    "id": "cmp_098",
+    "verdict": "RETRY",
+    "problems": [
+      "Must-show subject missing: image shows an abstract folded metal geometric shape, not a minimalist matte metal payment terminal (no terminal body, screen, or card-reader form factor)",
+      "Lighting mismatch: brief calls for high-key minimalist commercial photography, but the image is low-key with a dark background and dramatic contrast",
+      "Object reads as polished/reflective metal rather than the specified matte brushed titanium finish"
+    ],
+    "fix": "Regenerate with prompt: 'Minimalist matte brushed titanium payment terminal with a blank dark screen and clean buttonless face, standing upright on a slate stone slab, soft rim light, high-key bright white studio background, shallow depth of field, commercial product photography. No people, no faces, no text, no letters, no numbers, no logos, no watermarks, no screen content.'",
+    "tokens_in": 692,
+    "tokens_out": 570
+  },
+  {
+    "id": "cmp_099",
+    "verdict": "RETRY",
+    "problems": [
+      "Small dark text/logo-like lettering is visible on the upper arm segment near the elbow joint, violating the no-text/no-logos constraint",
+      "Minor stray markings/dots on the arm surface read as printed labels rather than clean unbranded hardware"
+    ],
+    "fix": "Regenerate with: 'clean white articulated industrial robotic arm over a brushed aluminum frame, cinematic modern product photography, balanced symmetry, subtle shadows, completely blank unbranded matte white surfaces, no decals, no labels, no printed markings, no text, no letters, no numbers, no logos, no watermarks, no people'. Emphasize 'plain unmarked white panels' on the arm body.",
+    "tokens_in": 689,
+    "tokens_out": 885
+  },
+  {
+    "id": "cmp_100",
+    "verdict": "PASS",
+    "problems": [],
+    "fix": "",
+    "tokens_in": 695,
+    "tokens_out": 764
+  }
+]

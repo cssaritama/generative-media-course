@@ -1,0 +1,193 @@
+{
+  "v2_run_id": "cap-v2-retry-20261225-205824",
+  "v1_run_id": "cap-live-20261221-220833",
+  "s3_prefix": "s3://hw2-mediagen-eu-north1/runs/capstone/cap-v2-retry-20261225-205824",
+  "job_id": "aijob-e00kt0ew44j8pmsw86",
+  "job_state": "COMPLETED",
+  "retried_count": 64,
+  "generated_count": 64,
+  "gpu_seconds": 446.9,
+  "gpu_cost_usd": 0.257,
+  "judge_tokens_in": 44364,
+  "judge_tokens_out": 42681,
+  "judge_cost_usd": 0.0172,
+  "v2_incremental_cost_usd": 0.2742,
+  "latency_p50_s": 0.744,
+  "latency_p95_s": 0.764,
+  "v1_accepted": 36,
+  "v1_pass_rate": 0.36,
+  "v2_verdicts": {
+    "RETRY": 33,
+    "PASS": 31
+  },
+  "v2_recovered": 0,
+  "combined_accepted": 36,
+  "combined_pass_rate": 0.36,
+  "lift_pct_points": 0.0,
+  "blended_image_and_judge_usd": 1.0494,
+  "blended_cost_per_accepted_image_usd": 0.01666,
+  "combined_total_capstone_cost_usd": 2.8427,
+  "sector_breakdown": {
+    "Cloud Infrastructure": {
+      "total": 10,
+      "v1_gemma_pass": 4,
+      "v1_glm_pass": 4,
+      "retried_n": 6,
+      "v2_glm_pass_on_retried": 5,
+      "combined_glm_pass": 7,
+      "best_of_two_glm": 7
+    },
+    "Financial Analytics": {
+      "total": 10,
+      "v1_gemma_pass": 0,
+      "v1_glm_pass": 5,
+      "retried_n": 10,
+      "v2_glm_pass_on_retried": 0,
+      "combined_glm_pass": 0,
+      "best_of_two_glm": 5
+    },
+    "Renewable Energy": {
+      "total": 10,
+      "v1_gemma_pass": 10,
+      "v1_glm_pass": 10,
+      "retried_n": 0,
+      "v2_glm_pass_on_retried": 0,
+      "combined_glm_pass": 10,
+      "best_of_two_glm": 10
+    },
+    "Cybersecurity": {
+      "total": 10,
+      "v1_gemma_pass": 0,
+      "v1_glm_pass": 9,
+      "retried_n": 10,
+      "v2_glm_pass_on_retried": 10,
+      "combined_glm_pass": 10,
+      "best_of_two_glm": 10
+    },
+    "Biotech & Health": {
+      "total": 10,
+      "v1_gemma_pass": 1,
+      "v1_glm_pass": 0,
+      "retried_n": 9,
+      "v2_glm_pass_on_retried": 8,
+      "combined_glm_pass": 8,
+      "best_of_two_glm": 8
+    },
+    "Autonomous Logistics": {
+      "total": 10,
+      "v1_gemma_pass": 3,
+      "v1_glm_pass": 8,
+      "retried_n": 7,
+      "v2_glm_pass_on_retried": 2,
+      "combined_glm_pass": 5,
+      "best_of_two_glm": 9
+    },
+    "AI Developer Tools": {
+      "total": 10,
+      "v1_gemma_pass": 7,
+      "v1_glm_pass": 7,
+      "retried_n": 3,
+      "v2_glm_pass_on_retried": 1,
+      "combined_glm_pass": 8,
+      "best_of_two_glm": 8
+    },
+    "Digital Payments": {
+      "total": 10,
+      "v1_gemma_pass": 0,
+      "v1_glm_pass": 0,
+      "retried_n": 10,
+      "v2_glm_pass_on_retried": 0,
+      "combined_glm_pass": 0,
+      "best_of_two_glm": 0
+    },
+    "Smart Manufacturing": {
+      "total": 10,
+      "v1_gemma_pass": 6,
+      "v1_glm_pass": 6,
+      "retried_n": 4,
+      "v2_glm_pass_on_retried": 1,
+      "combined_glm_pass": 6,
+      "best_of_two_glm": 7
+    },
+    "Enterprise Sustainability": {
+      "total": 10,
+      "v1_gemma_pass": 5,
+      "v1_glm_pass": 6,
+      "retried_n": 5,
+      "v2_glm_pass_on_retried": 4,
+      "combined_glm_pass": 9,
+      "best_of_two_glm": 9
+    }
+  },
+  "slo_v2": {
+    "decision": "NO-GO",
+    "checks": {
+      "image_success_rate": {
+        "target": ">= 0.9",
+        "measured": 0.63,
+        "pass": false
+      },
+      "p95_image_time_s": {
+        "target": "<= 15.0s",
+        "measured": 0.789,
+        "pass": true
+      },
+      "p95_speech_time_s": {
+        "target": "<= 10.0s",
+        "measured": 0.119,
+        "pass": true
+      },
+      "cost_per_accepted_image_usd": {
+        "target": "<= $0.025",
+        "measured": 0.01666,
+        "pass": true
+      },
+      "cost_per_video_usd": {
+        "target": "<= $0.35",
+        "measured": 0.087,
+        "pass": true
+      },
+      "regenerated_on_resume": {
+        "target": "<= 0",
+        "measured": 0,
+        "pass": true
+      }
+    }
+  },
+  "cleanup_check": {
+    "active_endpoints": [],
+    "non_terminal_jobs": []
+  },
+  "judge_model_failover": {
+    "retired_v1_model": "google/gemma-3-27b-it",
+    "error_observed": "HTTP 404 - model does not exist (25 Dec 2026)",
+    "active_v2_model": "zai-org/GLM-5.3-Flash"
+  },
+  "v1_gemma_accepted": 36,
+  "v1_glm_accepted_all_100": 55,
+  "retried_64_v1_glm_pass": 23,
+  "retried_64_v2_glm_pass": 31,
+  "retried_64_lift_pp": 12.5,
+  "combined_accepted_glm": 63,
+  "combined_pass_rate_glm": 0.63,
+  "best_of_two_glm": 73,
+  "gemma_kept_plus_v2_glm": 67,
+  "lift_vs_v1_glm_pp": 8.0,
+  "lift_vs_v1_gemma_pp": 27.0,
+  "inter_judge_agreement_v1": {
+    "compared_count": 100,
+    "agreement_pct": 73.0,
+    "matrix": {
+      "both_pass": 32,
+      "both_retry": 41,
+      "gemma_pass_glm_retry": 4,
+      "gemma_retry_glm_pass": 23
+    }
+  },
+  "v1_glm_verdicts": {
+    "RETRY": 45,
+    "PASS": 55
+  },
+  "judge_v1_recheck_cost_usd": 0.0272,
+  "updated_at": "2026-12-25T21:21:00.245589+00:00"
+}
