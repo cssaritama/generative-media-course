@@ -1,0 +1,198 @@
+{
+  "run_id": "board-brief-v3",
+  "s3_prefix": "s3://hw2-mediagen-eu-north1/runs/capstone/board-brief-v3",
+  "audio": {
+    "bb_01": {
+      "bytes": 308444,
+      "sha256": "82f193bb0a295136c85146d49ec1e8d3c7db9e8147f39b85384f4fd4e4010e44",
+      "receipt": {
+        "id": "bb_01",
+        "modality": "speech",
+        "model": "hexgrad/Kokoro-82M",
+        "voice": "af_bella",
+        "status": "completed",
+        "latency_s": 2.408,
+        "duration_s": 6.42,
+        "bytes": 308444,
+        "sha256": "82f193bb0a295136c85146d49ec1e8d3c7db9e8147f39b85384f4fd4e4010e44",
+        "finished_at": "2026-12-26T20:15:17.232925+00:00"
+      }
+    },
+    "bb_02": {
+      "bytes": 322844,
+      "sha256": "a6403e154006a8e075bf88428eb30c4144bebded0601204a0bec995b7184881b",
+      "receipt": {
+        "id": "bb_02",
+        "modality": "speech",
+        "model": "hexgrad/Kokoro-82M",
+        "voice": "af_bella",
+        "status": "completed",
+        "latency_s": 0.114,
+        "duration_s": 6.72,
+        "bytes": 322844,
+        "sha256": "a6403e154006a8e075bf88428eb30c4144bebded0601204a0bec995b7184881b",
+        "finished_at": "2026-12-26T20:15:17.450902+00:00"
+      }
+    },
+    "bb_03": {
+      "bytes": 369644,
+      "sha256": "175a34649ea713b820c2ff15ee9302944dbf2ccf43931b4fc863bbfdeab66fd1",
+      "receipt": {
+        "id": "bb_03",
+        "modality": "speech",
+        "model": "hexgrad/Kokoro-82M",
+        "voice": "af_bella",
+        "status": "completed",
+        "latency_s": 0.117,
+        "duration_s": 7.7,
+        "bytes": 369644,
+        "sha256": "175a34649ea713b820c2ff15ee9302944dbf2ccf43931b4fc863bbfdeab66fd1",
+        "finished_at": "2026-12-26T20:15:17.648375+00:00"
+      }
+    },
+    "bb_04": {
+      "bytes": 424844,
+      "sha256": "45c09f0e3b012610a3ef2d37a545f02eba0a0f9febdcc09419ce8deabd2b14be",
+      "receipt": {
+        "id": "bb_04",
+        "modality": "speech",
+        "model": "hexgrad/Kokoro-82M",
+        "voice": "af_bella",
+        "status": "completed",
+        "latency_s": 0.121,
+        "duration_s": 8.85,
+        "bytes": 424844,
+        "sha256": "45c09f0e3b012610a3ef2d37a545f02eba0a0f9febdcc09419ce8deabd2b14be",
+        "finished_at": "2026-12-26T20:15:17.856805+00:00"
+      }
+    },
+    "bb_05": {
+      "bytes": 404444,
+      "sha256": "0747c405bcbf47be6ad3e8080dab740fc856743338e5048876343a1b90fef80f",
+      "receipt": {
+        "id": "bb_05",
+        "modality": "speech",
+        "model": "hexgrad/Kokoro-82M",
+        "voice": "af_bella",
+        "status": "completed",
+        "latency_s": 0.114,
+        "duration_s": 8.43,
+        "bytes": 404444,
+        "sha256": "0747c405bcbf47be6ad3e8080dab740fc856743338e5048876343a1b90fef80f",
+        "finished_at": "2026-12-26T20:15:18.067205+00:00"
+      }
+    },
+    "bb_06": {
+      "bytes": 194444,
+      "sha256": "09dbb949b1ce5237e01503acf2b3bc88e07d27e621b96618d920921efb6af862",
+      "receipt": {
+        "id": "bb_06",
+        "modality": "speech",
+        "model": "hexgrad/Kokoro-82M",
+        "voice": "af_bella",
+        "status": "completed",
+        "latency_s": 0.105,
+        "duration_s": 4.05,
+        "bytes": 194444,
+        "sha256": "09dbb949b1ce5237e01503acf2b3bc88e07d27e621b96618d920921efb6af862",
+        "finished_at": "2026-12-26T20:15:18.273374+00:00"
+      }
+    }
+  },
+  "video": {
+    "bb_01": {
+      "id": "bb_01",
+      "modality": "video",
+      "model": "Wan-AI/Wan2.2-I2V-A14B-Diffusers",
+      "workload_id": "aiendpoint-e00r38dg54hpdq8f2s",
+      "request_id": "video_gen_241f12f931de410b9e76001a055611ee",
+      "status": "completed",
+      "latency_s": 62.86,
+      "bytes": 1587639,
+      "sha256": "0d109a67f8ac92a3a99b81f37e4cd2c333653530f072e61b7333d3336cbfac4b",
+      "width": 832,
+      "height": 480,
+      "fps": 16,
+      "finished_at": "2026-12-26T20:29:41.024480+00:00"
+    },
+    "bb_02": {
+      "id": "bb_02",
+      "modality": "video",
+      "model": "Wan-AI/Wan2.2-I2V-A14B-Diffusers",
+      "workload_id": "aiendpoint-e00r38dg54hpdq8f2s",
+      "request_id": "video_gen_ccc08e282f994668b935b5b652e1d01a",
+      "status": "completed",
+      "latency_s": 62.66,
+      "bytes": 1425818,
+      "sha256": "20b81f8694e594381f96e962693c229cfadbaec62c6479ea5e72d0c10c154e6b",
+      "width": 832,
+      "height": 480,
+      "fps": 16,
+      "finished_at": "2026-12-26T20:30:45.036000+00:00"
+    },
+    "bb_03": {
+      "id": "bb_03",
+      "modality": "video",
+      "model": "Wan-AI/Wan2.2-I2V-A14B-Diffusers",
+      "workload_id": "aiendpoint-e00r38dg54hpdq8f2s",
+      "request_id": "video_gen_5f6658cb0a2f481789d2d230d1f95ffb",
+      "status": "completed",
+      "latency_s": 63.2,
+      "bytes": 5369001,
+      "sha256": "944821d845ca5679186d79c6ecbdc7e1dffbe559187f3b10fb3a1d68296dbc39",
+      "width": 832,
+      "height": 480,
+      "fps": 16,
+      "finished_at": "2026-12-26T20:31:50.027492+00:00"
+    },
+    "bb_04": {
+      "id": "bb_04",
+      "modality": "video",
+      "model": "Wan-AI/Wan2.2-I2V-A14B-Diffusers",
+      "workload_id": "aiendpoint-e00r38dg54hpdq8f2s",
+      "request_id": "video_gen_a80316a3db484deda4fc063977743539",
+      "status": "completed",
+      "latency_s": 57.89,
+      "bytes": 7816902,
+      "sha256": "93f77e18cd6e592d72fbd2731056b98be9ee971cea640774c7311e9b9e016834",
+      "width": 832,
+      "height": 480,
+      "fps": 16,
+      "finished_at": "2026-12-26T20:32:49.122705+00:00"
+    },
+    "bb_05": {
+      "id": "bb_05",
+      "modality": "video",
+      "model": "Wan-AI/Wan2.2-I2V-A14B-Diffusers",
+      "workload_id": "aiendpoint-e00r38dg54hpdq8f2s",
+      "request_id": "video_gen_01eaabbf0bd7469f94503e4d97976866",
+      "status": "completed",
+      "latency_s": 63.33,
+      "bytes": 3437456,
+      "sha256": "253d01ac92cc718ef45dc162dafafbf35c905fad652d7a72292fd81c343fad0b",
+      "width": 832,
+      "height": 480,
+      "fps": 16,
+      "finished_at": "2026-12-26T20:33:53.993880+00:00"
+    }
+  },
+  "costs": {
+    "speech_job_id": "aijob-e00xxxahz7zwg721g7",
+    "speech_s": 232.0,
+    "speech_usd": 0.1334,
+    "video_endpoint_id": "aiendpoint-e00r38dg54hpdq8f2s",
+    "video_s": 1153.5,
+    "video_usd": 0.6633,
+    "total_v3_usd": 0.7967
+  },
+  "cleanup_check": {
+    "active_endpoints": [
+      [
+        "bbv3-wan-20261226-201537",
+        "6"
+      ]
+    ],
+    "non_terminal_jobs": []
+  },
+  "completed_at": "2026-12-26T20:34:51.438792+00:00"
+}

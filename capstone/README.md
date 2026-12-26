@@ -1,8 +1,21 @@
-# Enterprise Multimodal Media Factory
+# The Board Brief — Enterprise Multimodal Media Factory
 
-**Track:** Standard (22-point rubric) · **Live Runs:** `cap-live-20261221-220833` (v1) + `cap-v2-retry-20261225-205824` (v2 closed-loop) · **License:** [MIT](LICENSE)  
+**Track:** Standard (22-point rubric) · **Live Runs:** `cap-live-20261221-220833` (v1) + `cap-v2-retry-20261225-205824` (v2 closed-loop) + `board-brief-v3` (flagship film) · **License:** [MIT](LICENSE)  
 **Infrastructure:** Nebius AI Cloud (Serverless Spot H100 GPUs & S3-compatible Object Storage) · Nebius Token Factory (`google/gemma-3-27b-it` v1 → failover `zai-org/GLM-5.3-Flash` v2)  
-**Combined Live Run Cost:** **`$2.8427 USD`** (`$2.5685` v1 + `$0.2742` v2 retry · `$0.00` out-of-pocket, `0` idle GPUs left running)
+**Combined Live Run Cost (`v1 + v2 + v3`):** **`$3.6394 USD`** (`$2.5685` v1 + `$0.2742` v2 + `$0.7967` v3 film · `$0.00` out-of-pocket, `0` idle GPUs left running)
+
+---
+
+## Flagship Keynote Film (`v3`): *The Board Brief* (47.7s · `1280×720`)
+
+[![The Board Brief v3 — Play Flagship Film](evidence/board_brief_v3/the_board_brief_v3_poster.png)](evidence/board_brief_v3/the_board_brief_v3.mp4)
+
+- **Watch / Download Master MP4:** [`evidence/board_brief_v3/the_board_brief_v3.mp4`](evidence/board_brief_v3/the_board_brief_v3.mp4) (`47.67s`, `24 fps`, `11.2 MB`, `H.264 + AAC`)
+- **Interactive Executive Demo (built-in video + FinOps calculator):** [`evidence/dashboard.html`](evidence/dashboard.html)
+- **What makes it different:** Solves the exact defect exposed in `v2` (diffusion hallucinates numbers/text in UI & financial screens) by pairing **cinematic Nebius GPU motion & narration** with **100% deterministic Python/Pillow vector overlays** carrying real measured metrics—zero hallucinated numbers, zero brand-logo leaks.
+- **Honest Provenance (`$0.7967 USD` on Nebius Spot H100):** `5` motion clips (`Wan-AI/Wan2.2-I2V-A14B-Diffusers` on `vllm/vllm-omni:v0.24.0`, **`$0.6633`**) + `6` executive narration tracks (`hexgrad/Kokoro-82M`, **`$0.1334`**), plus curated concept base plates, synthesized copyright-free D-minor ambient pad (NumPy), and FFmpeg 9.1 assembly. Code: [`board_brief_v3/`](board_brief_v3/) · Manifests: [`media_manifest.json`](evidence/board_brief_v3/media_manifest.json), [`film_manifest.json`](evidence/board_brief_v3/film_manifest.json).
+
+---
 
 Production multimodal pipeline built for [DataTalks.Club's Production AI Agents for Generative Media](https://github.com/DataTalksClub/production-ai-agents-for-media-generation) (Cohort 2026). It converts 100 structured B2B campaign briefs (`data/campaigns_100.csv`) into governed 3-modality media bundles—keyframe PNG, spoken voiceover WAV, and 5-second motion MP4—enforcing SHA-256 checkpoint resume, automated vision quality gating, `p95` latency and unit-cost telemetry, and an honest SLO release decision.
 
@@ -28,6 +41,8 @@ Production multimodal pipeline built for [DataTalks.Club's Production AI Agents 
 | **Total Run (v1)** | — | **210 assets** | — | — | **`$2.5685`** | — |
 | **v2 Closed-Loop Retry** | `Sana 1.6B` + `GLM-5.3-Flash` (64 retried) | `64` PNGs + `64` audits | `0.744s` | `0.764s` | **`$0.2742`** | **`$0.01666`** blended/accepted |
 | **Combined (v1 + v2)** | — | **274 assets** | — | — | **`$2.8427`** | — |
+| **v3 Flagship Film (*The Board Brief*)** | `Wan2.2` + `Kokoro-82M` + FFmpeg | `5` MP4 + `6` WAV → `1` master | `62.9s` video | `63.3s` video | **`$0.7967`** | `$0.133`/clip + voice |
+| **Grand Total (`v1 + v2 + v3`)** | — | **285 live assets + master** | — | — | **`$3.6394`** | — |
 
 > **SLO Decision: `NO-GO` (`5/6 PASS` in both v1 and v2)** — Infrastructure latency, blended unit cost (`$0.01666` vs `≤ $0.025`), and Spot interrupt/resume reliability all passed. The closed-loop v2 retry lifted acceptance from **`36%` (Gemma v1) / `55%` (GLM v1)** to **`63%` replaced (`73%` best-of-2)**, reaching **`85%` (`68/80`) across non-UI sectors**, while honestly holding `NO-GO` due to diffusion limits in `Digital Payments` (`0/10`) and `Financial Analytics` (`0–5/10`). Interactive demo: [`evidence/dashboard.html`](evidence/dashboard.html) · Full scorecards: [`evidence/slo_report.json`](evidence/slo_report.json), [`evidence/summary_v2.json`](evidence/summary_v2.json).
 

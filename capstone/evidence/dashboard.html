@@ -76,17 +76,25 @@
     </div>
     <div style="text-align:right;">
       <div class="lbl" style="color:var(--muted);font-size:11px;text-transform:uppercase;">Combined Live Run Cost</div>
-      <div style="font-size:32px;font-weight:800;">$2.8427</div>
-      <div class="sub">v1 ($2.5685) + v2 retry ($0.2742)</div>
+      <div style="font-size:32px;font-weight:800;">$3.6394</div>
+      <div class="sub">v1 ($2.5685) + v2 ($0.2742) + v3 film ($0.7967)</div>
     </div>
   </header>
 
   <div class="kpis">
-    <div class="kpi"><div class="lbl">Generated Assets</div><div class="val">100 / 100 / 10</div><div class="note">PNG + WAV + MP4 (+64 v2 retries)</div></div>
+    <div class="kpi"><div class="lbl">Generated Assets</div><div class="val">100 / 100 / 10</div><div class="note">PNG + WAV + MP4 (+64 v2, +11 v3 film)</div></div>
     <div class="kpi"><div class="lbl">Closed-Loop Lift (GLM)</div><div class="val">55% → 63%</div><div class="note">73% best-of-2 · +12.5 pp on 64 retried</div></div>
     <div class="kpi"><div class="lbl">Inter-Judge Agreement</div><div class="val">73.0%</div><div class="note">Gemma 3 vs GLM-5.3-Flash (100/100 v1)</div></div>
     <div class="kpi"><div class="lbl">Cost / Accepted Img</div><div class="val">$0.01666</div><div class="note">Blended v1+v2 (SLO ≤ $0.025 PASS)</div></div>
     <div class="kpi"><div class="lbl">Spot Interrupt Recovery</div><div class="val">0 redrawn</div><div class="note">24 pre-cancel · 26 resumed · SHA-256</div></div>
+  </div>
+
+  <h2>Flagship Keynote Film — <em>The Board Brief</em> (v3, 47.7s · $0.7967 Nebius Compute)</h2>
+  <div class="panel" style="padding:14px;">
+    <video controls preload="metadata" poster="board_brief_v3/the_board_brief_v3_poster.png" src="board_brief_v3/the_board_brief_v3.mp4" style="width:100%;border-radius:10px;border:1px solid var(--border);display:block;background:#080c14;"></video>
+    <div class="sub" style="margin-top:10px;">
+      <strong>Provenance:</strong> <code>5</code> cinematic motion shots rendered via <code>Wan-AI/Wan2.2-I2V-A14B-Diffusers</code> (<code>$0.6633</code>) + <code>6</code> executive narrations via <code>hexgrad/Kokoro-82M</code> (<code>$0.1334</code>) on Nebius Spot H100s · 100% deterministic Python/Pillow data overlays (zero hallucinated text) · synthesized D-minor ambient pad (NumPy) · stitched with FFmpeg 9.1 (<code>1280×720</code>, 24 fps, <code>+faststart</code>). Base concept stills curated separately to anchor art direction.
+    </div>
   </div>
 
   <div class="alert">

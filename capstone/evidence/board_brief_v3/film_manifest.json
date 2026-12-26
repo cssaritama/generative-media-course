@@ -1,0 +1,15 @@
+{
+  "film": "the_board_brief_v3.mp4",
+  "resolution": "1280x720",
+  "fps": 24,
+  "duration_s": 47.67,
+  "bytes": 11219391,
+  "shot_durations_s": {
+    "bb_01": 7.92,
+    "bb_02": 8.22,
+    "bb_03": 9.2,
+    "bb_04": 10.35,
+    "bb_05": 9.93,
+    "bb_06": 5.55
+  }
+}
